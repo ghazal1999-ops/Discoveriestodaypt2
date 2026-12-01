@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "last_updated": "2026-11-30 03:55 UTC",
+  "date": "2026-12-01",
+  "last_updated": "2026-12-01 11:28 UTC",
   "categories": {
     "science": [
       {
@@ -26,6 +26,17 @@
         "impact": 5
       },
       {
+        "title": "Ancient skulls challenge decades of thinking about human evolution",
+        "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 30 Nov 2026 20:32:12 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
+        "impact": 5
+      },
+      {
         "title": "For decades, scientists may have misunderstood how brain cells work",
         "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functi",
         "category": "Science",
@@ -46,20 +57,31 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/australia-nullarbor-plain-caves.webp",
         "impact": 5
-      },
-      {
-        "title": "Earth's next ice age may have already begun. Global warming stopped it",
-        "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the remnants of a massive ice sheet began expanding again about 2,000 ",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Tue, 24 Nov 2026 04:29:15 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/new-ice-age-frozen-planet-earth.webp",
-        "impact": 5
       }
     ],
     "tech": [
+      {
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previou",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Mon, 30 Nov 2026 16:40:30 +0000",
+        "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+        "impact": 4
+      },
+      {
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will c",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 01 Dec 2026 10:25:16 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "impact": 4
+      },
       {
         "title": "Our 2027 Innovators Under 35 competition is now open",
         "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engi",
@@ -72,104 +94,82 @@
         "impact": 4
       },
       {
-        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "title": "China’s new export rules may block US access to robotics hardware",
+        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sun, 29 Nov 2026 21:54:57 +0000",
-        "source_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Mon, 30 Nov 2026 22:07:30 +0000",
+        "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
         "impact": 3
       },
       {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Thu, 26 Nov 2026 20:03:54 +0000",
-        "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=1024",
-        "impact": 3
-      },
-      {
-        "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
-        "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-11-29T12:46:36-05:00",
-        "source_url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "impact": 3
-      },
-      {
-        "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-        "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There [&#8230;]",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-11-29T12:17:00-05:00",
-        "source_url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Mon, 30 Nov 2026 20:13:36 +0000",
+        "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "In a first, ultrasound maps blood flow through an entire human kidney in 3D",
-        "summary": "For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney. This breakthrough opens up promising clinical prospects: improving our understanding and diagnosis of kidn",
+        "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
+        "summary": "Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate ",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 27 Nov 2026 13:20:08 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-ultrasound-blood-entire-human-kidney.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/kidney-as-youve-never.jpg",
+        "published_at": "Mon, 30 Nov 2026 17:20:04 EST",
+        "source_url": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-university-of-minn.jpg",
         "impact": 5
       },
       {
-        "title": "New approach could make curative lung cancer treatment possible for more patients",
-        "summary": "Despite significant advances in treatment, lung cancer remains the leading cause of cancer-related deaths worldwide. A clinical trial recently published in Nature Medicine suggests that a more flexible approach to treating locally advanced non-small-cell lung cancer could open up new treatment options for patients. By ",
+        "title": "Volunteers get Ebola candidate vaccine in DR Congo as trial begins",
+        "summary": "Volunteers rolled up their sleeves in the Democratic Republic of Congo on Monday to receive a trial vaccine for Ebola that health authorities hope will be a breakthrough in the fight against the country's spiraling epidemic.",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 27 Nov 2026 10:40:17 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-approach-curative-lung-cancer-treatment.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-approach-could-mak.jpg",
+        "published_at": "Tue, 01 Dec 2026 05:20:04 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-volunteers-ebola-candidate-vaccine-dr.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-dr-congos-current.jpg",
         "impact": 4
       },
       {
-        "title": "Ebola data from West Africa suggest potential benefit of the antidiarrheal drug loperamide",
-        "summary": "Ebola virus disease causes severe diarrhea and vomiting in the majority of affected patients. In resource-limited settings, some patients receive the antidiarrheal agent loperamide during the early stages of illness, when oral intake remains possible. An international research team has now systematically evaluated the ",
+        "title": "AI can predict a patient's risk of death simply by looking at a photograph",
+        "summary": "A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 27 Nov 2026 07:40:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-ebola-west-africa-potential-benefit.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ebola.jpg",
+        "published_at": "Mon, 30 Nov 2026 17:40:11 EST",
+        "source_url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-can-predict-a-patie.jpg",
         "impact": 4
       },
       {
-        "title": "An RNA therapy approach to treat heart damage in Fabry disease",
-        "summary": "Fabry disease, also known as Morbus Fabry, is an inherited metabolic disorder in which certain fatty substances cannot be broken down sufficiently. These substances then accumulate in various organs, where they can cause serious damage.",
+        "title": "Number of missing or replaced teeth tied to chronic kidney disease risk",
+        "summary": "There is a significant dose-response relationship between the number of missing or replaced teeth and chronic kidney disease (CKD) risk, according to a study recently published in BMC Oral Health.",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 27 Nov 2026 08:40:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-rna-therapy-approach-heart-fabry.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-rna-therapy-approac.jpg",
+        "published_at": "Mon, 30 Nov 2026 17:20:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-11-teeth-chronic-kidney-disease.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/teeth.jpg",
         "impact": 4
       },
       {
-        "title": "This anti-aging supplement improved blood vessel function in just 60 minutes",
-        "summary": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could",
+        "title": "Global lung cancer trial shows potential path to reduce recurrence after surgery",
+        "summary": "Promising results from a global clinical trial co-led by Trinity College Dublin professor Patrick Forde show a potential new path to reducing cancer recurrence in lung cancer patients after surgery.",
         "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sun, 29 Nov 2026 19:19:07 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/man-holding-supplement-capsule.webp",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Mon, 30 Nov 2026 16:40:17 EST",
+        "source_url": "https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/clinical-trial-shows-p.jpg",
         "impact": 4
       }
     ],
@@ -254,14 +254,14 @@
         "impact": 4
       },
       {
-        "title": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
-        "summary": "Atmos Space Cargo will fly its first Phoenix cargo-return capsule on SpaceX's Bandwagon 3 rideshare mission, which is scheduled to launch this spring.",
+        "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+        "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
         "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 27 Nov 2026 19:00:00 +0000",
-        "source_url": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ihTDar3HRcfjgiC5bDXJbU-1920-80.jpg",
+        "source": "science.nasa.gov",
+        "journal": "science.nasa.gov",
+        "published_at": "Mon, 30 Nov 2026 05:05:00 +0000",
+        "source_url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
         "impact": 4
       },
       {
@@ -276,14 +276,14 @@
         "impact": 4
       },
       {
-        "title": "APOD: 2026 November 27 – The Moon Watchers",
-        "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+        "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
+        "summary": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
         "category": "Space",
-        "source": "science.nasa.gov",
-        "journal": "science.nasa.gov",
-        "published_at": "Fri, 27 Nov 2026 05:05:00 +0000",
-        "source_url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Mon, 30 Nov 2026 23:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/vtuposh7JAUeyada7tuqgG-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -301,13 +301,13 @@
       },
       {
         "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-        "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
+        "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and this Cyber Monday deal price of $221 is still live.",
         "category": "Astronomy",
         "source": "space.com",
         "journal": "space.com",
         "published_at": "Sun, 29 Nov 2026 20:00:00 +0000",
         "source_url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/YdG4fibkvWtqLHRPRieeYk-1920-80.jpg",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/mxbSmzD9ZnwbRzb3J7b4hX-1920-80.jpg",
         "impact": 4
       },
       {
@@ -322,49 +322,71 @@
         "impact": 4
       },
       {
-        "title": "All the Gaps We See in Protoplanetary Disks Aren't From Planets",
-        "summary": "Astronomers have observed dozens of protoplanetary disks around young stars. ALMA has proven to be especially effective at this task. It's found rings and gaps, and they signify young planets forming in the disks. But not all of these disk features are from planets, according to new research.",
+        "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
+        "summary": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed e",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Fri, 27 Nov 2026 22:54:51 +0000",
-        "source_url": "https://www.universetoday.com/articles/all-the-gaps-we-see-in-protoplanetary-disks-arent-from-planets",
-        "image_url": "https://www.universetoday.com/article_images/20261124_Yamaguchi_Fig.1_20261126_235908.jpg",
+        "published_at": "Tue, 01 Dec 2026 06:58:39 +0000",
+        "source_url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
+        "image_url": "https://www.universetoday.com/article_images/image_1657_1e-GJ-1214b.jpg_750_20261201_065824.jpg",
         "impact": 4
       },
       {
-        "title": "Detection of Vaporized Rock Reveals the Birth of a Solar System",
-        "summary": "Astronomers have detected titanium oxide in gas form for the first time around a young, massive star. The detection offers a rare glimpse into the very earliest stages of solar system formation, before the formation of planets and asteroids.",
+        "title": "Water Vapor Reveals Black Hole Characteristics",
+        "summary": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in the form of X-rays a",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Thu, 26 Nov 2026 16:40:33 +0000",
-        "source_url": "https://www.universetoday.com/articles/detection-of-vaporized-rock-reveals-the-birth-of-a-solar-system",
-        "image_url": "https://www.universetoday.com/article_images/nrao19cb1_AI_V3_SD_1_20261126_163908.jpg",
+        "published_at": "Mon, 30 Nov 2026 23:21:29 +0000",
+        "source_url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
+        "image_url": "https://www.universetoday.com/article_images/STScI-01EVT0H99TZK40KGNK18M6EK9E_20261130_231357.jpeg",
         "impact": 4
       }
     ],
     "architecture": [
       {
-        "title": "Halabja Commercial Building / Zêd Architects",
-        "summary": "Historical Context &amp; Urban Psyche – Halabja, geographically positioned along the volatile border between Iraq and Iran, has endured decades of geopolitical conflict, culminating in the chemical bombardment of 1988. In the aftermath, rapid and emergency-driven reconstruction reshaped the city without architectural g",
+        "title": "The Lodge House / MM++ architects",
+        "summary": "The Lodge Villa is a project designed to evoke an uplifting mood, blending brutalist architecture with picturesque natural surroundings to materialize a space centered on relaxation. The building's facade features a flexible wooden slat system that can be opened and closed, creating dynamic visual impressions from the ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Sun, 29 Nov 2026 17:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189366/halabja-commercial-building-zed-architects",
-        "image_url": "https://images.adsttc.com/media/images/6b09/b3b3/3a16/4b00/0109/32cd/large_jpg/01.jpg?1795797973",
+        "published_at": "Tue, 01 Dec 2026 03:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
+        "image_url": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/large_jpg/0576.jpg?1796036378",
         "impact": 4
       },
       {
-        "title": "Argentine Media Library / CONTINUO ARCHITECTURE",
-        "summary": "Located in the Argentine neighbourhood of Beauvais, France, the new Argentine Media Library is part of a major urban regeneration programme. Designed by CONTINUO ARCHITECTURE, the project aims to create a new cultural landmark, strengthening the relationship between architecture, public space and community life.",
+        "title": "Ayujidda Nubian Guesthouse / Farah Faheem Studio",
+        "summary": "Conceptualized as an interpretation of early-migratory Nubian architecture, the 4-room guesthouse extension was designed to disappear into the urban fabric of the island, subtly mirroring the historic Nubian mud homes scattered around the village. Many of these homes and structures had been abandoned since the early '6",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Fri, 27 Nov 2026 10:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189058/argentine-media-library-continuo-architecture",
-        "image_url": "https://images.adsttc.com/media/images/6b04/3611/94d7/ea00/019d/0140/large_jpg/DSCF11000_11.jpg?1795438112",
+        "published_at": "Tue, 01 Dec 2026 02:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189353/ayujidda-nubian-guesthouse-farah-faheem-studio",
+        "image_url": "https://images.adsttc.com/media/images/6b09/a251/3a16/4b00/0109/3202/large_jpg/18.jpg?1795793606",
+        "impact": 4
+      },
+      {
+        "title": "Kanal - Centre Pompidou / Atelier Kanal",
+        "summary": "A THIRD PLACE - The former Citroën garage, built in 1933-34 and composed of an iconic showroom with a large factory space behind it, has been transformed into Kanal: a generous public interior dedicated to cultural production, bringing together visual arts and architecture, dance, drama, film and music. Kanal will be a",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Mon, 30 Nov 2026 06:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal",
+        "image_url": "https://images.adsttc.com/media/images/6b0c/ddaf/098c/a801/8ad3/45e7/large_jpg/kanal-atelier-kanal_7.jpg?1796005350",
+        "impact": 4
+      },
+      {
+        "title": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
+        "summary": "Australian architecture studio Foomann Architects has completed Taranaki Avenue, a family home in Melbourne clad in silvery spruce planks. The post Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot; appeared first on Dezeen.",
+        "category": "Architecture",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
         "impact": 4
       },
       {
@@ -375,29 +397,7 @@
         "journal": "dezeen.com",
         "published_at": "Mon, 23 Nov 2026 11:30:00 +0000",
         "source_url": "https://www.dezeen.com/2026/11/23/kidbrooke-park-road-hta-design/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/kidbrooke-park-road-hta-design-council-housing-hero_dezeen_2364_col_0.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Upside-down cantilever cracks open timber hotel by BIG",
-        "summary": "BIG has unveiled a hotel building with a stepped, zigzagging design that will function as a “gateway” to the Siegenthalergut urban district in Thun, Switzerland. The post Upside-down cantilever cracks open timber hotel by BIG appeared first on Dezeen.",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Fri, 20 Nov 2026 09:30:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/11/20/big-hotel-siegenthalergut-thun-switzerland/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/Nachwachsende-Stadt-big-thun-switzerland_dezeen_2364_col_sq1.jpg",
-        "impact": 4
-      },
-      {
-        "title": "podcast: how to create utopia for everyone when architecture scales to the metropolis",
-        "summary": "from resident-voted skyscrapers in mumbai to adaptive structural grids, the final episode of the room for utopias podcast series explores what happens when ideals scale up. The post podcast: how to create utopia for everyone when architecture scales to the metropolis appeared first on designboom | architecture &amp; de",
-        "category": "Architecture",
-        "source": "designboom.com",
-        "journal": "designboom.com",
-        "published_at": "Thu, 26 Nov 2026 09:30:13 +0000",
-        "source_url": "https://www.designboom.com/architecture/podcast-room-for-utopias-11/",
-        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/11/indx-global-room-for-utopias-06-designboom-1200.jpg",
+        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
         "impact": 4
       }
     ],
@@ -425,94 +425,94 @@
         "impact": 4
       },
       {
-        "title": "NY AG extends workers’ comp deadline in $1.4M construction firm settlement",
-        "summary": "The case, which included alleged sexual harassment and retaliation by Alba Services, can serves as a reminder for contractors to have robust claims insurance, lawyers said.",
+        "title": "Movers and shakers: Biggest construction and engineering appointments November 2026",
+        "summary": "Construction and engineering businesses have continued to strengthen their leadership teams with a series of senior appointments across the sector. The post Movers and shakers: Biggest construction and engineering appointments November 2026 appeared first on New Civil Engineer.",
+        "category": "Construction",
+        "source": "newcivilengineer.com",
+        "journal": "newcivilengineer.com",
+        "published_at": "Tue, 01 Dec 2026 06:30:44 +0000",
+        "source_url": "https://www.newcivilengineer.com/latest/movers-and-shakers-biggest-construction-and-engineering-appointments-november-2026-01-12-2026/",
+        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/11/groupshot-560x315.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Business Matters: Construction has a leadership development problem",
+        "summary": "Contractors often promote leaders from within the organization, but many firms don&rsquo;t do enough to map out the future for the CEOs of tomorrow, writes a consultant.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Wed, 25 Nov 2026 11:43:53 -0500",
-        "source_url": "https://www.constructiondive.com/news/ny-ag-workers-comp-deadline-construction-settlement/875765/",
-        "image_url": "https://imgproxy.divecdn.com/uMLGexkRja78OND7uoWhhPSVZne5KJ9k7PyayEahosw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAxNDkxMTExLmpwZw==.webp",
+        "published_at": "Mon, 30 Nov 2026 09:33:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/business-matters-construction-leadership-development-problem/875496/",
+        "image_url": "https://imgproxy.divecdn.com/v2Gk4sMOJspU5uRBlVgcUAnKcIxMWoVk-HiJJF8Spe0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1NTY2MDg3LmpwZw==.webp",
         "impact": 3
       },
       {
-        "title": "3 apartment projects start construction",
-        "summary": "An office-to-residential conversion in New Jersey, hospital-adjacent units in Minnesota and a long-awaited affordable redevelopment in New York broke ground last week.",
+        "title": "Settlement often starts before the pavement goes down: where polyurethane grouting fits",
+        "summary": "How polyurethane grouting treats weak ground before construction and repairs settlement after.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Wed, 25 Nov 2026 09:02:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/apartment-projects-start-construction/875718/",
-        "image_url": "https://imgproxy.divecdn.com/Qe_ikK19JD9PScYWfeQnRvnk6ik90sA4JSWRFQsE8vA/g:nowe:0:67/c:626:353/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaXR5V2Fsa19Sb2NoZXN0ZXJNTl9FU0dfV2lkc2V0aC0zLWUxNzc4MTc5MDQxOTE2LnBuZw==.webp",
-        "impact": 3
-      },
-      {
-        "title": "DPR exec details how tech is changing healthcare builds",
-        "summary": "Hamilton Espinosa, the co-leader of DPR Construction&rsquo;s healthcare segment, spoke about how artificial intelligence is impacting projects in a tough healthcare construction market.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Wed, 25 Nov 2026 09:01:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/dpr-exec-healthcare-builds-tech-ai-robots/875678/",
-        "image_url": "https://imgproxy.divecdn.com/XalRB__3_LEhNvb0_OeN9S2eC_sHTsg5DJEETO8Ltcc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9LYWlzZXJfUGVybWFuZW50ZV9XZXN0bWluc3Rlcl9yZW5kZXJpbmcuanBn.webp",
+        "published_at": "Mon, 30 Nov 2026 05:00:00 -0500",
+        "source_url": "https://www.constructiondive.com/spons/settlement-often-starts-before-the-pavement-goes-down-where-polyurethane-g/875802/",
+        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Building AI that can work across the enterprise",
-        "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: reth",
+        "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+        "summary": "arXiv:2611.38498v1 Announce Type: new Abstract: The fast-evolving field of Artificial Intelligence for Science (AI4S) has shown the critical role of scientific data in driving breakthroughs. This trend has led to various data-sharing services. As these platforms accumulate datasets, their role is moving beyond hosting ",
         "category": "AI",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Mon, 16 Nov 2026 13:00:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/10/MITTRInfosysSAP-social-card.png?resize=1200,600",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2611.38498",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Richpanel helps companies automate 50% of support in 30 days",
-        "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+        "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+        "summary": "arXiv:2611.38183v1 Announce Type: new Abstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components. To",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2611.38183",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Perplexity and Intelligence",
-        "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+        "title": "TesseraKV: KV Paging via Co-retrieval",
+        "summary": "arXiv:2611.38220v1 Announce Type: new Abstract: Agentic workloads increasingly operate over long contexts, causing KV caches to grow rapidly and making memory bandwidth a major bottleneck during generation. KV paging alleviates this cost by retaining the cache while retrieving only the pages needed at each decoding ste",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Sun, 22 Nov 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/perplexity-and-intelligence",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2611.38220",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Combatting adversarial distillation",
-        "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+        "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+        "summary": "arXiv:2611.38305v1 Announce Type: new Abstract: Risk negotiations require stakeholders to translate heterogeneous, plain-text arguments into agreements that balance conflicting interests, yet these agreements are not necessarily checked against more formal benchmarks. We present a large language model (LLM)-based pipel",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 20 Nov 2026 10:00:00 GMT",
-        "source_url": "https://openai.com/index/combatting-adversarial-distillation",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2611.38305",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Can AI help scientists identify promising drug candidates?",
-        "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+        "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+        "summary": "arXiv:2611.38349v1 Announce Type: new Abstract: When probing the activations of a Large Language Model (LLM), several design decisions arise. Besides the probe design itself, one must choose which layer(s) and token position(s) to probe. These choices are often made heuristically or through expensive sweeps over candid",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 20 Nov 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/introducing-medchembench",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2611.38349",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       }
     ]
   }
