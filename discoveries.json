@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-01",
-  "last_updated": "2026-12-01 11:28 UTC",
+  "date": "2026-12-02",
+  "last_updated": "2026-12-02 18:00 UTC",
   "categories": {
     "science": [
       {
-        "title": "After Nearly 50 Years of Failed Attempts, Scientists Finally Create an Elusive Silicon Molecule",
-        "summary": "After nearly half a century of speculation and failed attempts, scientists have achieved a breakthrough in silicon-based chemistry. Chemists have created a silicon-based version of one of organic chemistry’s most familiar molecular structures, solving a problem that has challenged researchers for nearly half a century.",
+        "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+        "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovere",
         "category": "Science",
-        "source": "scitechdaily.com",
-        "journal": "scitechdaily.com",
-        "published_at": "Mon, 30 Nov 2026 02:12:56 +0000",
-        "source_url": "https://scitechdaily.com/after-nearly-50-years-of-failed-attempts-scientists-finally-create-an-elusive-silicon-molecule/",
-        "image_url": "https://scitechdaily.com/images/Pentasilacyclopentadienide-777x510.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 02 Dec 2026 06:57:59 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
         "impact": 5
       },
       {
@@ -23,6 +23,17 @@
         "published_at": "Fri, 27 Nov 2026 04:52:24 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/connor-thompson-engine-oil-sample.webp",
+        "impact": 5
+      },
+      {
+        "title": "Scientists Crack a Long-Standing Quantum Mystery Hidden Inside Silicon Carbide",
+        "summary": "Scientists have uncovered the atomic origins of unusually stable quantum defects in silicon carbide. Scientists have discovered how to dramatically increase the production of exceptionally stable quantum defects in silicon carbide, a semiconductor with potential applications in ultrasensitive sensors and quantum photon",
+        "category": "Science",
+        "source": "scitechdaily.com",
+        "journal": "scitechdaily.com",
+        "published_at": "Tue, 01 Dec 2026 12:42:50 +0000",
+        "source_url": "https://scitechdaily.com/scientists-crack-a-long-standing-quantum-mystery-hidden-inside-silicon-carbide/",
+        "image_url": "https://picsum.photos/seed/sciencefallback/1200/800",
         "impact": 5
       },
       {
@@ -46,20 +57,20 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
         "impact": 5
-      },
-      {
-        "title": "Deep beneath Australia, hidden caves could unlock the secrets of alien worlds",
-        "summary": "Scientists have solved the mystery of strange trenches scattered across Australia’s vast Nullarbor Plain, revealing an extensive hidden world beneath the surface. These subtle landscape features are created as deeply buried cave systems slowly collapse upward over millions of years. The discovery could help researchers",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 26 Nov 2026 06:06:15 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/australia-nullarbor-plain-caves.webp",
-        "impact": 5
       }
     ],
     "tech": [
+      {
+        "title": "The Download: AI’s impacts on cryptography and medicine",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential i",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 01 Dec 2026 13:10:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "impact": 4
+      },
       {
         "title": "Here’s what you need to know about AI’s potential threat to encryption",
         "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previou",
@@ -72,104 +83,93 @@
         "impact": 4
       },
       {
+        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang ye",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Wed, 02 Dec 2026 13:10:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP26289708196110.jpg?resize=1200,600",
+        "impact": 4
+      },
+      {
+        "title": "Building the next cognitive network",
+        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 01 Dec 2026 15:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
+        "impact": 4
+      },
+      {
         "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will c",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, wil",
         "category": "Tech",
         "source": "technologyreview.com",
         "journal": "technologyreview.com",
         "published_at": "Tue, 01 Dec 2026 10:25:16 +0000",
         "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
         "impact": 4
-      },
-      {
-        "title": "Our 2027 Innovators Under 35 competition is now open",
-        "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engi",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Fri, 27 Nov 2026 10:48:47 +0000",
-        "source_url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/IU35-2027-SA.jpg?resize=1200,600",
-        "impact": 4
-      },
-      {
-        "title": "China’s new export rules may block US access to robotics hardware",
-        "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Mon, 30 Nov 2026 22:07:30 +0000",
-        "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-        "impact": 3
-      },
-      {
-        "title": "Amazon takes another shot at productivity software, this time with AI agents",
-        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Mon, 30 Nov 2026 20:13:36 +0000",
-        "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-        "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
-        "summary": "Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate ",
+        "title": "NASA launches foundation model to support medical research",
+        "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth. BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, stud",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 30 Nov 2026 17:20:04 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-university-of-minn.jpg",
-        "impact": 5
-      },
-      {
-        "title": "Volunteers get Ebola candidate vaccine in DR Congo as trial begins",
-        "summary": "Volunteers rolled up their sleeves in the Democratic Republic of Congo on Monday to receive a trial vaccine for Ebola that health authorities hope will be a breakthrough in the fight against the country's spiraling epidemic.",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Tue, 01 Dec 2026 05:20:04 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-volunteers-ebola-candidate-vaccine-dr.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-dr-congos-current.jpg",
+        "published_at": "Wed, 02 Dec 2026 11:40:22 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-launches-foundati.jpg",
         "impact": 4
       },
       {
-        "title": "AI can predict a patient's risk of death simply by looking at a photograph",
-        "summary": "A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.",
+        "title": "Researchers uncover risk factors for brain bleeding, swelling after lecanemab",
+        "summary": "Brain bleeding and swelling are known side effects associated with lecanemab, the first disease-modifying drug for Alzheimer's disease approved by the U.S. Food and Drug Administration (FDA). In a real-world analysis of patients taking lecanemab, investigators from Mass General Brigham have uncovered new risk factors f",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 30 Nov 2026 17:40:11 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-can-predict-a-patie.jpg",
+        "published_at": "Wed, 02 Dec 2026 11:00:41 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-uncover-factors-brain-lecanemab.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2019/8-brain.jpg",
         "impact": 4
       },
       {
-        "title": "Number of missing or replaced teeth tied to chronic kidney disease risk",
-        "summary": "There is a significant dose-response relationship between the number of missing or replaced teeth and chronic kidney disease (CKD) risk, according to a study recently published in BMC Oral Health.",
+        "title": "Pancreatic cancer cells tap a backup supply route to survive targeted drug therapy",
+        "summary": "Pancreatic cancer cells can switch to a backup supply route to survive a targeted drug that cuts off their main source of growth materials, according to new preclinical research from The Ohio State University Comprehensive Cancer Center—Arthur G. James Cancer Hospital and Richard J. Solove Research Institute (OSUCCC—Ja",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 30 Nov 2026 17:20:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-teeth-chronic-kidney-disease.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/teeth.jpg",
+        "published_at": "Wed, 02 Dec 2026 10:20:03 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-pancreatic-cancer-cells-backup-route.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-pancreatic-cance.jpg",
         "impact": 4
       },
       {
-        "title": "Global lung cancer trial shows potential path to reduce recurrence after surgery",
-        "summary": "Promising results from a global clinical trial co-led by Trinity College Dublin professor Patrick Forde show a potential new path to reducing cancer recurrence in lung cancer patients after surgery.",
+        "title": "New drug burns fat even on a diet packed with fat and sugar",
+        "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discove",
         "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Mon, 30 Nov 2026 16:40:17 EST",
-        "source_url": "https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/clinical-trial-shows-p.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Tue, 01 Dec 2026 07:56:20 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
+        "impact": 4
+      },
+      {
+        "title": "A common vitamin could help fight fatty liver disease at its roots",
+        "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists foun",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 02 Dec 2026 05:58:12 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
         "impact": 4
       }
     ],
@@ -232,25 +232,47 @@
     ],
     "space": [
       {
-        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-        "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying appr",
+        "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+        "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Sun, 29 Nov 2026 20:17:39 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 02 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/oSCmejQ37ro76pjvJtz8uB-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-        "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage ",
+        "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
+        "summary": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. Here's why the Chang'e-3 lander and Yutu rover mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 27 Nov 2026 15:01:00 +0000",
-        "source_url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 01 Dec 2026 19:29:31 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/gZUZ4fEr4Waci5tFgBmgWV-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
+        "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 01 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/imDS9PFBXeyCh9pHYKrrsD-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+        "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and ",
+        "category": "Space",
+        "source": "science.nasa.gov",
+        "journal": "science.nasa.gov",
+        "published_at": "Tue, 01 Dec 2026 17:00:05 +0000",
+        "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+        "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
         "impact": 4
       },
       {
@@ -262,28 +284,6 @@
         "published_at": "Mon, 30 Nov 2026 05:05:00 +0000",
         "source_url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
         "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
-        "impact": 4
-      },
-      {
-        "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-        "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life o",
-        "category": "Space",
-        "source": "science.nasa.gov",
-        "journal": "science.nasa.gov",
-        "published_at": "Fri, 27 Nov 2026 14:22:00 +0000",
-        "source_url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-        "image_url": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Private Cygnus XL spacecraft delivers 11,000 pounds of cargo to the International Space Station",
-        "summary": "Northrop Grumman's robotic Cygnus XL freighter arrived at the International Space Station early Tuesday morning (Dec. 1), two days after it launched atop a SpaceX rocket.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 30 Nov 2026 23:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/vtuposh7JAUeyada7tuqgG-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -300,6 +300,17 @@
         "impact": 4
       },
       {
+        "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+        "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 02 Dec 2026 05:05:00 +0000",
+        "source_url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
         "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and this Cyber Monday deal price of $221 is still live.",
         "category": "Astronomy",
@@ -308,17 +319,6 @@
         "published_at": "Sun, 29 Nov 2026 20:00:00 +0000",
         "source_url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
         "image_url": "https://cdn.mos.cms.futurecdn.net/mxbSmzD9ZnwbRzb3J7b4hX-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Want to explore the cosmos from your backyard? Our best budget telescope is $75 off this Black Friday weekend",
-        "summary": "Our expert thinks the Celestron StarSense Explorer DX 130AZ is the best budget telescope for galaxies, star clusters and other cosmic wonders. Now it's even cheaper with this Black Friday deal.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sun, 29 Nov 2026 11:00:00 +0000",
-        "source_url": "https://www.space.com/stargazing/skywatching-kit/want-to-explore-the-cosmos-from-your-backyard-our-best-budget-telescope-is-usd75-off-this-black-friday-weekend",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XvxoJrCbJaFrnQsaPmfZpg-1920-80.jpg",
         "impact": 4
       },
       {
@@ -346,36 +346,47 @@
     ],
     "architecture": [
       {
-        "title": "The Lodge House / MM++ architects",
-        "summary": "The Lodge Villa is a project designed to evoke an uplifting mood, blending brutalist architecture with picturesque natural surroundings to materialize a space centered on relaxation. The building's facade features a flexible wooden slat system that can be opened and closed, creating dynamic visual impressions from the ",
+        "title": "Bethesda Residence / Desai Chia Architecture",
+        "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Maryland, and public transportation. Designed to rethink suburban living through a modern lens, the project balances proximity to city life with privacy, daylight, indoor-outdoor con",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 01 Dec 2026 03:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189408/the-lodge-house-mm-plus-plus-architects",
-        "image_url": "https://images.adsttc.com/media/images/6b0d/56fc/3a16/4b00/0109/3562/large_jpg/0576.jpg?1796036378",
+        "published_at": "Wed, 02 Dec 2026 12:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
+        "image_url": "https://images.adsttc.com/media/images/6b10/2af6/c1e6/c900/01d6/3bad/large_jpg/26.008.004AA_JB_CROP.jpg?1796221736",
         "impact": 4
       },
       {
-        "title": "Ayujidda Nubian Guesthouse / Farah Faheem Studio",
-        "summary": "Conceptualized as an interpretation of early-migratory Nubian architecture, the 4-room guesthouse extension was designed to disappear into the urban fabric of the island, subtly mirroring the historic Nubian mud homes scattered around the village. Many of these homes and structures had been abandoned since the early '6",
+        "title": "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism",
+        "summary": "Aurelia Institute, a nonprofit space architecture R&amp;D firm based in Cambridge, MA, just announced our 2027 Aurelia Prize in Design for Space Urbanism. This year's challenge asks architects, designers, and engineers around the world to submit design concepts for lunar settlements, with a grand prize of $100,000. Mor",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 01 Dec 2026 02:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189353/ayujidda-nubian-guesthouse-farah-faheem-studio",
-        "image_url": "https://images.adsttc.com/media/images/6b09/a251/3a16/4b00/0109/3202/large_jpg/18.jpg?1795793606",
+        "published_at": "Wed, 02 Dec 2026 09:20:00 +0000",
+        "source_url": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
+        "image_url": "https://images.adsttc.com/media/images/6b0f/f403/c1e6/c900/01d6/3994/large_jpg/2.jpg?1796207627",
         "impact": 4
       },
       {
-        "title": "Kanal - Centre Pompidou / Atelier Kanal",
-        "summary": "A THIRD PLACE - The former Citroën garage, built in 1933-34 and composed of an iconic showroom with a large factory space behind it, has been transformed into Kanal: a generous public interior dedicated to cultural production, bringing together visual arts and architecture, dance, drama, film and music. Kanal will be a",
+        "title": "Almajara House / Annona",
+        "summary": "Designed under the Low Energy Building (Passivhaus) standard, this single-family residence bases its spatial logic on a strong structural duality that simultaneously addresses thermal sustainability requirements and the dynamics of daily living.",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Mon, 30 Nov 2026 06:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal",
-        "image_url": "https://images.adsttc.com/media/images/6b0c/ddaf/098c/a801/8ad3/45e7/large_jpg/kanal-atelier-kanal_7.jpg?1796005350",
+        "published_at": "Tue, 01 Dec 2026 19:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189575/almajara-house-annona",
+        "image_url": "https://images.adsttc.com/media/images/6b0f/05aa/c1e6/c900/01d6/3628/large_jpg/Annona-06.jpg?1796146634",
+        "impact": 4
+      },
+      {
+        "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
+        "summary": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen.",
+        "category": "Architecture",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Wed, 02 Dec 2026 11:00:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_1.jpg",
         "impact": 4
       },
       {
@@ -388,20 +399,20 @@
         "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
         "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
         "impact": 4
-      },
-      {
-        "title": "HTA Design unveils \"UK's largest council housing development\"",
-        "summary": "A collection of brick-clad buildings containing over 450 homes forms Kidbrooke Park Road in London, which architecture studio HTA Design claims is the largest council housing development in the UK. The post HTA Design unveils &quot;UK&#039;s largest council housing development&quot; appeared first on Dezeen.",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Mon, 23 Nov 2026 11:30:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/11/23/kidbrooke-park-road-hta-design/",
-        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
-        "impact": 4
       }
     ],
     "construction": [
+      {
+        "title": "Construction CEOs highlight risk in data centers, get bullish on infrastructure",
+        "summary": "During recent earnings calls, executives said they see more opportunities outside of the artificial intelligence buildout and expect public work to continue to pad backlogs.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Tue, 01 Dec 2026 08:52:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/construction-ceos-risk-data-centers-bullish-on-infrastructure/875952/",
+        "image_url": "https://imgproxy.divecdn.com/qr8ZdpIJ09Z6G-A8EDo1HOGgwoNhjacR4Wu_yO-6Plc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA2NjE4NzI3LmpwZw==.webp",
+        "impact": 4
+      },
       {
         "title": "Letter to the Editor: There's Nothing New Under the Sun for Bridges",
         "summary": "I get a bit amused by articles on “new” construction methods for bridges, such as the following one in Ohio.",
@@ -425,92 +436,81 @@
         "impact": 4
       },
       {
-        "title": "Movers and shakers: Biggest construction and engineering appointments November 2026",
-        "summary": "Construction and engineering businesses have continued to strengthen their leadership teams with a series of senior appointments across the sector. The post Movers and shakers: Biggest construction and engineering appointments November 2026 appeared first on New Civil Engineer.",
-        "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Tue, 01 Dec 2026 06:30:44 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/movers-and-shakers-biggest-construction-and-engineering-appointments-november-2026-01-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/11/groupshot-560x315.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Business Matters: Construction has a leadership development problem",
-        "summary": "Contractors often promote leaders from within the organization, but many firms don&rsquo;t do enough to map out the future for the CEOs of tomorrow, writes a consultant.",
+        "title": "Construction’s labor market turnover sped up in October",
+        "summary": "Openings, hires, quits and layoffs were all up year-over-year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Mon, 30 Nov 2026 09:33:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/business-matters-construction-leadership-development-problem/875496/",
-        "image_url": "https://imgproxy.divecdn.com/v2Gk4sMOJspU5uRBlVgcUAnKcIxMWoVk-HiJJF8Spe0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY1NTY2MDg3LmpwZw==.webp",
+        "published_at": "Wed, 02 Dec 2026 08:54:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/constructions-labor-market-october-hirings-turnover/876105/",
+        "image_url": "https://imgproxy.divecdn.com/ud17hgkAz9Gt-g0h2O1iTunt7A9x4YDvgAh8UIpjORI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAzNTExNTY1LmpwZw==.webp",
         "impact": 3
       },
       {
-        "title": "Settlement often starts before the pavement goes down: where polyurethane grouting fits",
-        "summary": "How polyurethane grouting treats weak ground before construction and repairs settlement after.",
+        "title": "Construction spending spiked on data centers in October, fell for manufacturing",
+        "summary": "Despite data center and power demand, other construction projects are &ldquo;being held back,&rdquo; said Ken Simonson, chief economist at Associated General Contractors of America.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Mon, 30 Nov 2026 05:00:00 -0500",
-        "source_url": "https://www.constructiondive.com/spons/settlement-often-starts-before-the-pavement-goes-down-where-polyurethane-g/875802/",
-        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
+        "published_at": "Tue, 01 Dec 2026 17:51:43 -0500",
+        "source_url": "https://www.constructiondive.com/news/construction-spending-data-centers-october-2026-manufactu/876088/",
+        "image_url": "https://imgproxy.divecdn.com/7MzgSGcJIE5pa-v4FwXO--NJ_iL7kgSGnl1mhOJXX1E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAyNjMwMDk0X2FmajRURU4uanBn.webp",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
-        "summary": "arXiv:2611.38498v1 Announce Type: new Abstract: The fast-evolving field of Artificial Intelligence for Science (AI4S) has shown the critical role of scientific data in driving breakthroughs. This trend has led to various data-sharing services. As these platforms accumulate datasets, their role is moving beyond hosting ",
+        "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+        "summary": "arXiv:2612.00339v1 Announce Type: new Abstract: Efficiency is the key to making agentic systems built on large language models (LLMs) affordable at scale. In this paper, we tackle a combination that is crucial to this goal: routing each request to a suitable LLM, and loading the right knowledge into its prompt, such as",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2611.38498",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.00339",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
-        "summary": "arXiv:2611.38183v1 Announce Type: new Abstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components. To",
+        "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+        "summary": "arXiv:2612.00384v1 Announce Type: new Abstract: How can we transform an existing scientific laboratory into an autonomous one without the need to replace all current equipment and restructure the physical space? Most established laboratories are brownfield environments, meaning they contain a variety of legacy devices ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2611.38183",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.00384",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "TesseraKV: KV Paging via Co-retrieval",
-        "summary": "arXiv:2611.38220v1 Announce Type: new Abstract: Agentic workloads increasingly operate over long contexts, causing KV caches to grow rapidly and making memory bandwidth a major bottleneck during generation. KV paging alleviates this cost by retaining the cache while retrieving only the pages needed at each decoding ste",
+        "title": "Benchmarking Continual Learning in Orchestration Agents",
+        "summary": "arXiv:2612.00604v1 Announce Type: new Abstract: Enterprise LLM agents complete requests by orchestrating across services that different teams own. Many of those requests repeat a similar workflow with different inputs, so an agent that continually learns from its past requests can complete tasks faster and more reliabl",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2611.38220",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.00604",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
-        "summary": "arXiv:2611.38305v1 Announce Type: new Abstract: Risk negotiations require stakeholders to translate heterogeneous, plain-text arguments into agreements that balance conflicting interests, yet these agreements are not necessarily checked against more formal benchmarks. We present a large language model (LLM)-based pipel",
+        "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+        "summary": "arXiv:2612.00610v1 Announce Type: new Abstract: The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretabl",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2611.38305",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.00610",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
-        "summary": "arXiv:2611.38349v1 Announce Type: new Abstract: When probing the activations of a Large Language Model (LLM), several design decisions arise. Besides the probe design itself, one must choose which layer(s) and token position(s) to probe. These choices are often made heuristically or through expensive sweeps over candid",
+        "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
+        "summary": "arXiv:2612.00613v1 Announce Type: new Abstract: Data-driven emulators of NWP, such as Pangu-Weather, FuXi, the ECMWF AIFS and Google WeatherNext2, now rival operational physics-based systems at a fraction of the inference cost, and Aurora extends the approach to particulate air pollution. Their outputs, however, are gl",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 01 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2611.38349",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.00613",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
