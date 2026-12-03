@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "last_updated": "2026-12-02 18:00 UTC",
+  "date": "2026-12-03",
+  "last_updated": "2026-12-03 21:58 UTC",
   "categories": {
     "science": [
       {
@@ -15,6 +15,17 @@
         "impact": 5
       },
       {
+        "title": "Lab-grown human embryo models have a surprising problem",
+        "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 03 Dec 2026 03:18:01 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/human-embryo-cell-with-nucleus.webp",
+        "impact": 5
+      },
+      {
         "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
         "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic",
         "category": "Science",
@@ -26,14 +37,14 @@
         "impact": 5
       },
       {
-        "title": "Scientists Crack a Long-Standing Quantum Mystery Hidden Inside Silicon Carbide",
-        "summary": "Scientists have uncovered the atomic origins of unusually stable quantum defects in silicon carbide. Scientists have discovered how to dramatically increase the production of exceptionally stable quantum defects in silicon carbide, a semiconductor with potential applications in ultrasensitive sensors and quantum photon",
+        "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+        "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
         "category": "Science",
-        "source": "scitechdaily.com",
-        "journal": "scitechdaily.com",
-        "published_at": "Tue, 01 Dec 2026 12:42:50 +0000",
-        "source_url": "https://scitechdaily.com/scientists-crack-a-long-standing-quantum-mystery-hidden-inside-silicon-carbide/",
-        "image_url": "https://picsum.photos/seed/sciencefallback/1200/800",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 03 Dec 2026 05:12:00 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
         "impact": 5
       },
       {
@@ -45,17 +56,6 @@
         "published_at": "Mon, 30 Nov 2026 20:32:12 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
-        "impact": 5
-      },
-      {
-        "title": "For decades, scientists may have misunderstood how brain cells work",
-        "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicated to specific functi",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 26 Nov 2026 16:36:09 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/brain-neurons-complex-structure.webp",
         "impact": 5
       }
     ],
@@ -69,17 +69,6 @@
         "published_at": "Tue, 01 Dec 2026 13:10:00 +0000",
         "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
         "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
-        "impact": 4
-      },
-      {
-        "title": "Here’s what you need to know about AI’s potential threat to encryption",
-        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previou",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Mon, 30 Nov 2026 16:40:30 +0000",
-        "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
         "impact": 4
       },
       {
@@ -105,51 +94,29 @@
         "impact": 4
       },
       {
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, wil",
+        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+        "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
         "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Tue, 01 Dec 2026 10:25:16 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
-        "impact": 4
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Thu, 03 Dec 2026 19:50:34 +0000",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-2560x1440.jpg",
+        "impact": 3
+      },
+      {
+        "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+        "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Thu, 03 Dec 2026 12:15:38 +0000",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
+        "impact": 3
       }
     ],
     "medicine": [
-      {
-        "title": "NASA launches foundation model to support medical research",
-        "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth. BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, stud",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Wed, 02 Dec 2026 11:40:22 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-launches-foundati.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Researchers uncover risk factors for brain bleeding, swelling after lecanemab",
-        "summary": "Brain bleeding and swelling are known side effects associated with lecanemab, the first disease-modifying drug for Alzheimer's disease approved by the U.S. Food and Drug Administration (FDA). In a real-world analysis of patients taking lecanemab, investigators from Mass General Brigham have uncovered new risk factors f",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Wed, 02 Dec 2026 11:00:41 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-uncover-factors-brain-lecanemab.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2019/8-brain.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Pancreatic cancer cells tap a backup supply route to survive targeted drug therapy",
-        "summary": "Pancreatic cancer cells can switch to a backup supply route to survive a targeted drug that cuts off their main source of growth materials, according to new preclinical research from The Ohio State University Comprehensive Cancer Center—Arthur G. James Cancer Hospital and Richard J. Solove Research Institute (OSUCCC—Ja",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Wed, 02 Dec 2026 10:20:03 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-pancreatic-cancer-cells-backup-route.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-pancreatic-cance.jpg",
-        "impact": 4
-      },
       {
         "title": "New drug burns fat even on a diet packed with fat and sugar",
         "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discove",
@@ -170,6 +137,39 @@
         "published_at": "Wed, 02 Dec 2026 05:58:12 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
+        "impact": 4
+      },
+      {
+        "title": "Heart stents may not prevent heart attacks or help patients live longer",
+        "summary": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for pa",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 02 Dec 2026 22:57:17 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-coronary-artery-with-metallic-stent.webp",
+        "impact": 4
+      },
+      {
+        "title": "Nanoparticle boosts delivery of gene-silencing RNA and an antioxidant in early psoriasis research",
+        "summary": "Skin acts as a natural shield, designed to keep external substances from invading the body. In psoriasis, a chronic inflammatory disease that causes thick, reddish, scaly patches, getting a drug through that barrier to act in the right place is an even greater challenge. To get around this obstacle, researchers at the ",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Thu, 03 Dec 2026 16:40:07 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-nanoparticle-boosts-delivery-gene-silencing.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticle-combines.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG",
+        "summary": "A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Intelligence Laboratory",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Thu, 03 Dec 2026 16:00:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-the-brains-own.jpg",
         "impact": 4
       }
     ],
@@ -265,29 +265,40 @@
         "impact": 4
       },
       {
-        "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-        "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and ",
+        "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+        "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA retu",
         "category": "Space",
-        "source": "science.nasa.gov",
-        "journal": "science.nasa.gov",
-        "published_at": "Tue, 01 Dec 2026 17:00:05 +0000",
-        "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-        "image_url": "https://assets.science.nasa.gov/content/dam/science/psd/solar-system/skywatching/2026/december/Geminids_Composite_Kevin%20Key%20via%20Flickr_CC%20BY-NC-SA.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Thu, 03 Dec 2026 21:14:28 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
         "impact": 4
       },
       {
-        "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-        "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+        "title": "I Am Artemis: Patricia Ortiz",
+        "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space P",
         "category": "Space",
-        "source": "science.nasa.gov",
-        "journal": "science.nasa.gov",
-        "published_at": "Mon, 30 Nov 2026 05:05:00 +0000",
-        "source_url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-        "image_url": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg/jcr:content/renditions/cq5dam.web.1280.1280.jpeg",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Thu, 03 Dec 2026 17:00:00 +0000",
+        "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
         "impact": 4
       }
     ],
     "astronomy": [
+      {
+        "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
+        "summary": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great i",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Wed, 02 Dec 2026 17:55:33 +0000",
+        "source_url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
+        "image_url": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
+        "impact": 4
+      },
       {
         "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
         "summary": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible studies, we now explore ",
@@ -308,17 +319,6 @@
         "published_at": "Wed, 02 Dec 2026 05:05:00 +0000",
         "source_url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
         "image_url": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-        "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and this Cyber Monday deal price of $221 is still live.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sun, 29 Nov 2026 20:00:00 +0000",
-        "source_url": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/mxbSmzD9ZnwbRzb3J7b4hX-1920-80.jpg",
         "impact": 4
       },
       {
@@ -346,6 +346,28 @@
     ],
     "architecture": [
       {
+        "title": "\"My Solutions Are Not Polite:\" Liam Young on Architecture in the Age of Polycrisis in Louisiana Channel Interview",
+        "summary": "Australian artist, director, and BAFTA-nominated producer Liam Young creates imaginary worlds as a way of thinking through the futures we fear, desire, and are already making. As a creator and designer of atmospheres, he proposes speculative landscapes reflecting the possibilities of a world to come, whether ideal or t",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Thu, 03 Dec 2026 05:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview",
+        "image_url": "https://images.adsttc.com/media/images/6a26/1a8f/54de/fb01/89c8/f6bd/large_jpg/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview_1.jpg?1780882070",
+        "impact": 4
+      },
+      {
+        "title": "Estoril 3 House / Fragmentos",
+        "summary": "At the eastern edge of Estoril, on a residential street that steps down, in terraces, toward Cascais bay, Fragmentos designed Estoril 3, a single-family house that began as a rehabilitation project, designed to make the most of the existing construction. Already at an advanced stage of the process, structural fragiliti",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Wed, 02 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
+        "image_url": "https://images.adsttc.com/media/images/6b0d/a66a/3a16/4b00/0109/3858/large_jpg/2026_Fragmentos_Estoril_3_F_bio_Cunha_13.jpg?1796056719",
+        "impact": 4
+      },
+      {
         "title": "Bethesda Residence / Desai Chia Architecture",
         "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Maryland, and public transportation. Designed to rethink suburban living through a modern lens, the project balances proximity to city life with privacy, daylight, indoor-outdoor con",
         "category": "Architecture",
@@ -354,28 +376,6 @@
         "published_at": "Wed, 02 Dec 2026 12:00:00 +0000",
         "source_url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
         "image_url": "https://images.adsttc.com/media/images/6b10/2af6/c1e6/c900/01d6/3bad/large_jpg/26.008.004AA_JB_CROP.jpg?1796221736",
-        "impact": 4
-      },
-      {
-        "title": "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism",
-        "summary": "Aurelia Institute, a nonprofit space architecture R&amp;D firm based in Cambridge, MA, just announced our 2027 Aurelia Prize in Design for Space Urbanism. This year's challenge asks architects, designers, and engineers around the world to submit design concepts for lunar settlements, with a grand prize of $100,000. Mor",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 02 Dec 2026 09:20:00 +0000",
-        "source_url": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
-        "image_url": "https://images.adsttc.com/media/images/6b0f/f403/c1e6/c900/01d6/3994/large_jpg/2.jpg?1796207627",
-        "impact": 4
-      },
-      {
-        "title": "Almajara House / Annona",
-        "summary": "Designed under the Low Energy Building (Passivhaus) standard, this single-family residence bases its spatial logic on a strong structural duality that simultaneously addresses thermal sustainability requirements and the dynamics of daily living.",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Tue, 01 Dec 2026 19:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189575/almajara-house-annona",
-        "image_url": "https://images.adsttc.com/media/images/6b0f/05aa/c1e6/c900/01d6/3628/large_jpg/Annona-06.jpg?1796146634",
         "impact": 4
       },
       {
@@ -403,17 +403,6 @@
     ],
     "construction": [
       {
-        "title": "Construction CEOs highlight risk in data centers, get bullish on infrastructure",
-        "summary": "During recent earnings calls, executives said they see more opportunities outside of the artificial intelligence buildout and expect public work to continue to pad backlogs.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Tue, 01 Dec 2026 08:52:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/construction-ceos-risk-data-centers-bullish-on-infrastructure/875952/",
-        "image_url": "https://imgproxy.divecdn.com/qr8ZdpIJ09Z6G-A8EDo1HOGgwoNhjacR4Wu_yO-6Plc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjA2NjE4NzI3LmpwZw==.webp",
-        "impact": 4
-      },
-      {
         "title": "Letter to the Editor: There's Nothing New Under the Sun for Bridges",
         "summary": "I get a bit amused by articles on “new” construction methods for bridges, such as the following one in Ohio.",
         "category": "Construction",
@@ -436,8 +425,30 @@
         "impact": 4
       },
       {
+        "title": "Clayco launches sports construction arm quarterbacked by former AECOM Hunt execs",
+        "summary": "The contractor is bringing on board a new team of pros under former AECOM Hunt President Bob Hart, as sports franchises pour billions into new venues.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Thu, 03 Dec 2026 15:59:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/clayco-launches-sports-construction-arm-aecom-hunt-execs/876358/",
+        "image_url": "https://imgproxy.divecdn.com/Qi2tiZ6mmkTHFzSVGtfc1grou4HhEmb1-QzeXGEna3s/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5Mjk0OTEwLmpwZw==.webp",
+        "impact": 3
+      },
+      {
+        "title": "Construction groups applaud passage of bipartisan permitting act",
+        "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act Thursday, a law that industry groups said would benefit project timelines while preserving environmental protections.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Wed, 02 Dec 2026 15:57:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/construction-groups-applaud-bipartisan-permitting-act/876211/",
+        "image_url": "https://imgproxy.divecdn.com/a47rJwP4TvfMp5Q5nxjRro8VBju_0adLIzHG-BJ6kps/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzA2MTkxODguanBn.webp",
+        "impact": 3
+      },
+      {
         "title": "Construction’s labor market turnover sped up in October",
-        "summary": "Openings, hires, quits and layoffs were all up year-over-year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
+        "summary": "Openings, hires, quits and layoffs were all up year over year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
@@ -445,72 +456,61 @@
         "source_url": "https://www.constructiondive.com/news/constructions-labor-market-october-hirings-turnover/876105/",
         "image_url": "https://imgproxy.divecdn.com/ud17hgkAz9Gt-g0h2O1iTunt7A9x4YDvgAh8UIpjORI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAzNTExNTY1LmpwZw==.webp",
         "impact": 3
-      },
-      {
-        "title": "Construction spending spiked on data centers in October, fell for manufacturing",
-        "summary": "Despite data center and power demand, other construction projects are &ldquo;being held back,&rdquo; said Ken Simonson, chief economist at Associated General Contractors of America.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Tue, 01 Dec 2026 17:51:43 -0500",
-        "source_url": "https://www.constructiondive.com/news/construction-spending-data-centers-october-2026-manufactu/876088/",
-        "image_url": "https://imgproxy.divecdn.com/7MzgSGcJIE5pa-v4FwXO--NJ_iL7kgSGnl1mhOJXX1E/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAyNjMwMDk0X2FmajRURU4uanBn.webp",
-        "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
-        "summary": "arXiv:2612.00339v1 Announce Type: new Abstract: Efficiency is the key to making agentic systems built on large language models (LLMs) affordable at scale. In this paper, we tackle a combination that is crucial to this goal: routing each request to a suitable LLM, and loading the right knowledge into its prompt, such as",
+        "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+        "summary": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their gua",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.00339",
+        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.02770",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
-        "summary": "arXiv:2612.00384v1 Announce Type: new Abstract: How can we transform an existing scientific laboratory into an autonomous one without the need to replace all current equipment and restructure the physical space? Most established laboratories are brownfield environments, meaning they contain a variety of legacy devices ",
+        "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+        "summary": "arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.00384",
+        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.03065",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Benchmarking Continual Learning in Orchestration Agents",
-        "summary": "arXiv:2612.00604v1 Announce Type: new Abstract: Enterprise LLM agents complete requests by orchestrating across services that different teams own. Many of those requests repeat a similar workflow with different inputs, so an agent that continually learns from its past requests can complete tasks faster and more reliabl",
+        "title": "$\\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+        "summary": "arXiv:2612.03181v1 Announce Type: new Abstract: As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $\\rho$-bench, a benchmark of goal-directed initiative with 150 task families across three business domains. Five interaction conditions vary the available info",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.00604",
+        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.03181",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
-        "summary": "arXiv:2612.00610v1 Announce Type: new Abstract: The main research question of this work is: Within a structured organizational change benchmark (EChO), to what extent can category-level rules discovered through higher-order induction systematically guide a state-aligned neural executor to achieve faithful, interpretabl",
+        "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+        "summary": "arXiv:2612.03187v1 Announce Type: new Abstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without pooling local training data, but a shared solution may not meet these ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.00610",
+        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.03187",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "A Multi-Agent Artificial Intelligence Platform for Integrating State-of-the-Art AI Forecasting Models in the Atmospheric Sciences",
-        "summary": "arXiv:2612.00613v1 Announce Type: new Abstract: Data-driven emulators of NWP, such as Pangu-Weather, FuXi, the ECMWF AIFS and Google WeatherNext2, now rival operational physics-based systems at a fraction of the inference cost, and Aurora extends the approach to particulate air pollution. Their outputs, however, are gl",
+        "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+        "summary": "arXiv:2612.03206v1 Announce Type: new Abstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This oversimplificat",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.00613",
+        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.03206",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
