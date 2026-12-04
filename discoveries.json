@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "last_updated": "2026-12-03 21:58 UTC",
+  "date": "2026-12-04",
+  "last_updated": "2026-12-04 11:26 UTC",
   "categories": {
     "science": [
       {
@@ -118,6 +118,28 @@
     ],
     "medicine": [
       {
+        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
+        "summary": "Researchers at the National Institutes of Health (NIH) have shown that cancer models developed directly from patient tumor tissue responded to various anticancer drugs at rates similar to those observed in human clinical trials. This new analysis provides evidence that NIH's Patient-Derived Models Repository (PDMR) mod",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 04 Dec 2026 05:00:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-patient-derived-cancer-mirror-drug.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2023/cancer-tumor.jpg",
+        "impact": 5
+      },
+      {
+        "title": "Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges",
+        "summary": "As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate whether these tools actua",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Thu, 03 Dec 2026 22:20:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2020/healthrecords.jpg",
+        "impact": 4
+      },
+      {
         "title": "New drug burns fat even on a diet packed with fat and sugar",
         "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discove",
         "category": "Medicine",
@@ -148,28 +170,6 @@
         "published_at": "Wed, 02 Dec 2026 22:57:17 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-coronary-artery-with-metallic-stent.webp",
-        "impact": 4
-      },
-      {
-        "title": "Nanoparticle boosts delivery of gene-silencing RNA and an antioxidant in early psoriasis research",
-        "summary": "Skin acts as a natural shield, designed to keep external substances from invading the body. In psoriasis, a chronic inflammatory disease that causes thick, reddish, scaly patches, getting a drug through that barrier to act in the right place is an even greater challenge. To get around this obstacle, researchers at the ",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Thu, 03 Dec 2026 16:40:07 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-nanoparticle-boosts-delivery-gene-silencing.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/nanoparticle-combines.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Reading the brain's own language: AI model learns to spot diseases and drug effects directly from EEG",
-        "summary": "A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn't reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT's Computer Science and Artificial Intelligence Laboratory",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Thu, 03 Dec 2026 16:00:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-the-brains-own.jpg",
         "impact": 4
       }
     ],
@@ -265,25 +265,25 @@
         "impact": 4
       },
       {
-        "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-        "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA retu",
+        "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
+        "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Thu, 03 Dec 2026 21:14:28 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Thu, 03 Dec 2026 20:54:01 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/kMWP9JCc8ge4Y4sB9h43gL-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "I Am Artemis: Patricia Ortiz",
-        "summary": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space P",
+        "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
+        "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Thu, 03 Dec 2026 17:00:00 +0000",
-        "source_url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/afrc2026-207-05-copy.jpeg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Thu, 03 Dec 2026 20:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/qmrgKGTC5Hh2bdgtm9KqbF-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -297,17 +297,6 @@
         "published_at": "Wed, 02 Dec 2026 17:55:33 +0000",
         "source_url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
         "image_url": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
-        "impact": 4
-      },
-      {
-        "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
-        "summary": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible studies, we now explore ",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Mon, 30 Nov 2026 02:17:39 +0000",
-        "source_url": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
-        "image_url": "https://www.universetoday.com/article_images/20261120-Liao-et-al-header.png_750_20261130_021223.png",
         "impact": 4
       },
       {
@@ -342,42 +331,20 @@
         "source_url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
         "image_url": "https://www.universetoday.com/article_images/STScI-01EVT0H99TZK40KGNK18M6EK9E_20261130_231357.jpeg",
         "impact": 4
+      },
+      {
+        "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
+        "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 02 Dec 2026 16:14:31 +0000",
+        "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/P5Q63ZcGDnAP9SkGtm8ek5-1920-80.png",
+        "impact": 4
       }
     ],
     "architecture": [
-      {
-        "title": "\"My Solutions Are Not Polite:\" Liam Young on Architecture in the Age of Polycrisis in Louisiana Channel Interview",
-        "summary": "Australian artist, director, and BAFTA-nominated producer Liam Young creates imaginary worlds as a way of thinking through the futures we fear, desire, and are already making. As a creator and designer of atmospheres, he proposes speculative landscapes reflecting the possibilities of a world to come, whether ideal or t",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Thu, 03 Dec 2026 05:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview",
-        "image_url": "https://images.adsttc.com/media/images/6a26/1a8f/54de/fb01/89c8/f6bd/large_jpg/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview_1.jpg?1780882070",
-        "impact": 4
-      },
-      {
-        "title": "Estoril 3 House / Fragmentos",
-        "summary": "At the eastern edge of Estoril, on a residential street that steps down, in terraces, toward Cascais bay, Fragmentos designed Estoril 3, a single-family house that began as a rehabilitation project, designed to make the most of the existing construction. Already at an advanced stage of the process, structural fragiliti",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 02 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
-        "image_url": "https://images.adsttc.com/media/images/6b0d/a66a/3a16/4b00/0109/3858/large_jpg/2026_Fragmentos_Estoril_3_F_bio_Cunha_13.jpg?1796056719",
-        "impact": 4
-      },
-      {
-        "title": "Bethesda Residence / Desai Chia Architecture",
-        "summary": "The Bethesda Residence is set within an established suburban-urban hybrid neighborhood within easy walking distance to downtown Bethesda, Maryland, and public transportation. Designed to rethink suburban living through a modern lens, the project balances proximity to city life with privacy, daylight, indoor-outdoor con",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 02 Dec 2026 12:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
-        "image_url": "https://images.adsttc.com/media/images/6b10/2af6/c1e6/c900/01d6/3bad/large_jpg/26.008.004AA_JB_CROP.jpg?1796221736",
-        "impact": 4
-      },
       {
         "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
         "summary": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen.",
@@ -398,6 +365,39 @@
         "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
         "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
         "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
+        "impact": 4
+      },
+      {
+        "title": "PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters",
+        "summary": "the building features a serrated glass and anodized aluminum facade modeled on a ship’s bow and an open street-level stone colonnade linking three central streets. The post PLP Architecture&#8217;s maritime-inspired facade shapes NYK&#8217;s new tokyo headquarters appeared first on designboom | architecture &amp; desig",
+        "category": "Architecture",
+        "source": "designboom.com",
+        "journal": "designboom.com",
+        "published_at": "Wed, 02 Dec 2026 19:10:39 +0000",
+        "source_url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/",
+        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-1200-1.jpg",
+        "impact": 4
+      },
+      {
+        "title": "who gets to move freely through the city?",
+        "summary": "from accessible public spaces and pedestrian networks to transport infrastructure and wildlife corridors, a different approach to urban mobility questions who cities are designed for and how different forms of life can coexist. The post who gets to move freely through the city? appeared first on designboom | architectu",
+        "category": "Architecture",
+        "source": "designboom.com",
+        "journal": "designboom.com",
+        "published_at": "Wed, 02 Dec 2026 15:50:31 +0000",
+        "source_url": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
+        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/11/freely-city-urban-mobility-right-designboom-1200.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
+        "summary": "Japanese architect Sou Fujimoto has chosen Chinese architect Tiantian Xu as his pick for Dezeen’s 20×20 project, in partnership with Kohler. In this interview, Xu discusses how sensitive architectural interventions can serve as “a remedy” to society's social issues. Articulated largely with medical terminology, Xu desc",
+        "category": "Architecture",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Thu, 03 Dec 2026 11:30:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/tiantian-xu-20-20-interview-hero_dezeen_2364_col_1.jpg",
         "impact": 4
       }
     ],
@@ -460,57 +460,57 @@
     ],
     "ai": [
       {
-        "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-        "summary": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their gua",
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user require",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.02770",
+        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.04441",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-        "summary": "arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using ",
+        "title": "A Game-Integrated On-Device Gaming Assistant",
+        "summary": "arXiv:2612.04595v1 Announce Type: new Abstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but they are often static and expensive to maintain as the game evolves. Recen",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.03065",
+        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.04595",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "$\\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
-        "summary": "arXiv:2612.03181v1 Announce Type: new Abstract: As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $\\rho$-bench, a benchmark of goal-directed initiative with 150 task families across three business domains. Five interaction conditions vary the available info",
+        "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+        "summary": "arXiv:2612.04598v1 Announce Type: new Abstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.03181",
+        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.04598",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
-        "summary": "arXiv:2612.03187v1 Announce Type: new Abstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without pooling local training data, but a shared solution may not meet these ",
+        "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+        "summary": "arXiv:2612.04639v1 Announce Type: new Abstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.03187",
+        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.04639",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
-        "summary": "arXiv:2612.03206v1 Announce Type: new Abstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This oversimplificat",
+        "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+        "summary": "arXiv:2612.04688v1 Announce Type: new Abstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and mai",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.03206",
+        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.04688",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
