@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "last_updated": "2026-12-04 11:26 UTC",
+  "date": "2026-12-05",
+  "last_updated": "2026-12-05 04:03 UTC",
   "categories": {
     "science": [
       {
@@ -37,6 +37,17 @@
         "impact": 5
       },
       {
+        "title": "Human gut microbiomes may be simpler than we thought",
+        "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought.",
+        "category": "Science",
+        "source": "phys.org",
+        "journal": "phys.org",
+        "published_at": "Fri, 04 Dec 2026 15:20:02 EST",
+        "source_url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-gut-not-so-compli.jpg",
+        "impact": 5
+      },
+      {
         "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
         "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
         "category": "Science",
@@ -46,31 +57,9 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
         "impact": 5
-      },
-      {
-        "title": "Ancient skulls challenge decades of thinking about human evolution",
-        "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 30 Nov 2026 20:32:12 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
-        "impact": 5
       }
     ],
     "tech": [
-      {
-        "title": "The Download: AI’s impacts on cryptography and medicine",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential i",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Tue, 01 Dec 2026 13:10:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
-        "impact": 4
-      },
       {
         "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang ye",
@@ -94,6 +83,17 @@
         "impact": 4
       },
       {
+        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+        "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Fri, 04 Dec 2026 17:37:42 +0000",
+        "source_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+        "impact": 3
+      },
+      {
         "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
         "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
         "category": "Tech",
@@ -105,38 +105,27 @@
         "impact": 3
       },
       {
-        "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-        "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Thu, 03 Dec 2026 12:15:38 +0000",
-        "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Fri, 04 Dec 2026 22:07:35 +0000",
+        "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
-        "summary": "Researchers at the National Institutes of Health (NIH) have shown that cancer models developed directly from patient tumor tissue responded to various anticancer drugs at rates similar to those observed in human clinical trials. This new analysis provides evidence that NIH's Patient-Derived Models Repository (PDMR) mod",
+        "title": "Conflicts accelerate the rise of multidrug-resistant pathogens",
+        "summary": "Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 04 Dec 2026 05:00:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-patient-derived-cancer-mirror-drug.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2023/cancer-tumor.jpg",
-        "impact": 5
-      },
-      {
-        "title": "Health systems must stop evaluating clinical AI in silos to unlock shared learning, new editorial urges",
-        "summary": "As clinical artificial intelligence (AI) rapidly enters routine medical care—exemplified by Canada's national AI Scribe Program, which scaled to over 12,000 primary care clinicians and 1.22 million monthly patient encounters by early 2026—individual hospitals and clinics are racing to evaluate whether these tools actua",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Thu, 03 Dec 2026 22:20:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-health-clinical-ai-silos-editorial.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2020/healthrecords.jpg",
+        "published_at": "Fri, 04 Dec 2026 18:30:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/conflicts-accelerate-t.jpg",
         "impact": 4
       },
       {
@@ -170,6 +159,17 @@
         "published_at": "Wed, 02 Dec 2026 22:57:17 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-coronary-artery-with-metallic-stent.webp",
+        "impact": 4
+      },
+      {
+        "title": "Lifestyle-linked disease rates are dropping among First Nations people",
+        "summary": "The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 04 Dec 2026 21:20:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-linked-disea.jpg",
         "impact": 4
       }
     ],
@@ -232,6 +232,17 @@
     ],
     "space": [
       {
+        "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+        "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successf",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Fri, 04 Dec 2026 15:01:22 +0000",
+        "source_url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg",
+        "impact": 4
+      },
+      {
         "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
         "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
         "category": "Space",
@@ -265,25 +276,14 @@
         "impact": 4
       },
       {
-        "title": "On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth",
-        "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
+        "title": "Artemis III Crew Inspects Orion",
+        "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c",
         "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Thu, 03 Dec 2026 20:54:01 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/kMWP9JCc8ge4Y4sB9h43gL-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-        "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Thu, 03 Dec 2026 20:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/qmrgKGTC5Hh2bdgtm9KqbF-1920-80.jpg",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Fri, 04 Dec 2026 17:19:39 +0000",
+        "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
         "impact": 4
       }
     ],
@@ -333,18 +333,29 @@
         "impact": 4
       },
       {
-        "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
-        "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
+        "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+        "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
         "category": "Astronomy",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Wed, 02 Dec 2026 16:14:31 +0000",
-        "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/P5Q63ZcGDnAP9SkGtm8ek5-1920-80.png",
+        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
+        "source_url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
         "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Torrey View Buildings / Flad Architects",
+        "summary": "Offering exceptional views of the Pacific Ocean and its surrounding natural landscape from every point on the site, Breakthrough Properties' Torrey View Development works in tandem with its environment to express its own character while echoing the site's layered geologic formations in its coffered façade. The steeply ",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Fri, 04 Dec 2026 11:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects",
+        "image_url": "https://images.adsttc.com/media/images/66a7/970b/c91a/f900/016e/2e4d/large_jpg/8_Torrey_View_Photos_by_Jason_ORear_indesign.jpg?1722259294",
+        "impact": 4
+      },
       {
         "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
         "summary": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen.",
@@ -388,17 +399,6 @@
         "source_url": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
         "image_url": "https://www.designboom.com/twitterimages/uploads/2026/11/freely-city-urban-mobility-right-designboom-1200.jpg",
         "impact": 4
-      },
-      {
-        "title": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
-        "summary": "Japanese architect Sou Fujimoto has chosen Chinese architect Tiantian Xu as his pick for Dezeen’s 20×20 project, in partnership with Kohler. In this interview, Xu discusses how sensitive architectural interventions can serve as “a remedy” to society's social issues. Articulated largely with medical terminology, Xu desc",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Thu, 03 Dec 2026 11:30:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/tiantian-xu-20-20-interview-hero_dezeen_2364_col_1.jpg",
-        "impact": 4
       }
     ],
     "construction": [
@@ -425,36 +425,36 @@
         "impact": 4
       },
       {
-        "title": "Clayco launches sports construction arm quarterbacked by former AECOM Hunt execs",
-        "summary": "The contractor is bringing on board a new team of pros under former AECOM Hunt President Bob Hart, as sports franchises pour billions into new venues.",
+        "title": "Breakthrough champions: New Civil Engineer Tunnelling Awards 2026 winners celebrated",
+        "summary": "From a rectangular TBM to a novel, systems-based approach to waterproofing and frost insulation, an impressive lineup of winners was hailed at the New Civil Engineer Tunnelling Awards on 3 December in London. The post Breakthrough champions: New Civil Engineer Tunnelling Awards 2026 winners celebrated appeared first on",
+        "category": "Construction",
+        "source": "newcivilengineer.com",
+        "journal": "newcivilengineer.com",
+        "published_at": "Fri, 04 Dec 2026 14:51:47 +0000",
+        "source_url": "https://www.newcivilengineer.com/latest/breakthrough-champions-new-civil-engineer-tunnelling-awards-2026-winners-celebrated-04-12-2026/",
+        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/UPSCALER-JPEG-tunnelling-winner-under-150M_2026-12-04_14_32_19.133561-560x315.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Jacobs appoints new chief operating officer",
+        "summary": "Mark Fallon, a former chair and CEO of infrastructure services firm APTIM, assumed the role of COO and president effective Dec. 1, according to the company.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Thu, 03 Dec 2026 15:59:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/clayco-launches-sports-construction-arm-aecom-hunt-execs/876358/",
-        "image_url": "https://imgproxy.divecdn.com/Qi2tiZ6mmkTHFzSVGtfc1grou4HhEmb1-QzeXGEna3s/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk5Mjk0OTEwLmpwZw==.webp",
+        "published_at": "Fri, 04 Dec 2026 13:55:21 -0500",
+        "source_url": "https://www.constructiondive.com/news/jacobs-chief-operating-officer-mark-fallon/876460/",
+        "image_url": "https://imgproxy.divecdn.com/SXxZPtQH7KJZCrB6cNj556ZslsuYe_TIMcoM1b2v8Kg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk4MzQwOTY3LmpwZw==.webp",
         "impact": 3
       },
       {
-        "title": "Construction groups applaud passage of bipartisan permitting act",
-        "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act Thursday, a law that industry groups said would benefit project timelines while preserving environmental protections.",
+        "title": "Cities and developers want different things. A new playbook helps them find common ground.",
+        "summary": "A New York county created a framework for working with developers, coordinating infrastructure and streamlining projects. Its AI-powered database could serve municipalities nationwide.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Wed, 02 Dec 2026 15:57:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/construction-groups-applaud-bipartisan-permitting-act/876211/",
-        "image_url": "https://imgproxy.divecdn.com/a47rJwP4TvfMp5Q5nxjRro8VBju_0adLIzHG-BJ6kps/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzA2MTkxODguanBn.webp",
-        "impact": 3
-      },
-      {
-        "title": "Construction’s labor market turnover sped up in October",
-        "summary": "Openings, hires, quits and layoffs were all up year over year, painting a complex picture of a volatile labor market, depending on the sectors in which contractors build.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Wed, 02 Dec 2026 08:54:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/constructions-labor-market-october-hirings-turnover/876105/",
-        "image_url": "https://imgproxy.divecdn.com/ud17hgkAz9Gt-g0h2O1iTunt7A9x4YDvgAh8UIpjORI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAzNTExNTY1LmpwZw==.webp",
+        "published_at": "Fri, 04 Dec 2026 10:31:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/cities-and-developers-want-different-things-a-new-playbook-helps-them-find/876395/",
+        "image_url": "https://imgproxy.divecdn.com/vtZm71JvXvOcPXnTkr3QL-GcJJz-TEadA0nLd1Thyl4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU0OTI3NzM5LmpwZw==.webp",
         "impact": 3
       }
     ],
