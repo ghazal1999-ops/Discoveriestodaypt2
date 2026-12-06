@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "last_updated": "2026-12-05 04:03 UTC",
+  "date": "2026-12-06",
+  "last_updated": "2026-12-06 03:41 UTC",
   "categories": {
     "science": [
       {
@@ -26,28 +26,6 @@
         "impact": 5
       },
       {
-        "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-        "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a major source of plastic",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Fri, 27 Nov 2026 04:52:24 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/connor-thompson-engine-oil-sample.webp",
-        "impact": 5
-      },
-      {
-        "title": "Human gut microbiomes may be simpler than we thought",
-        "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought.",
-        "category": "Science",
-        "source": "phys.org",
-        "journal": "phys.org",
-        "published_at": "Fri, 04 Dec 2026 15:20:02 EST",
-        "source_url": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/your-gut-not-so-compli.jpg",
-        "impact": 5
-      },
-      {
         "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
         "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
         "category": "Science",
@@ -57,9 +35,42 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
         "impact": 5
+      },
+      {
+        "title": "Ancient skulls challenge decades of thinking about human evolution",
+        "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 30 Nov 2026 20:32:12 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
+        "impact": 5
+      },
+      {
+        "title": "Quantum Discovery Could Transform How We Manipulate Light",
+        "summary": "Researchers have discovered that adding electric charges to carbon nanotubes preserves a remarkable optical property. Scientists have discovered a way to electrically control how carbon nanotubes interact with light, potentially opening new avenues for optical sensors, light amplifiers, and other advanced technologies.",
+        "category": "Science",
+        "source": "scitechdaily.com",
+        "journal": "scitechdaily.com",
+        "published_at": "Fri, 04 Dec 2026 01:46:22 +0000",
+        "source_url": "https://scitechdaily.com/quantum-discovery-could-transform-how-we-manipulate-light/",
+        "image_url": "https://scitechdaily.com/images/Trio-Chirality-Illustrative-Graphic-777x420.jpg",
+        "impact": 5
       }
     ],
     "tech": [
+      {
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+        "category": "Tech",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-05T10:00:00-05:00",
+        "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+        "impact": 4
+      },
       {
         "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang ye",
@@ -94,17 +105,6 @@
         "impact": 3
       },
       {
-        "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-        "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Thu, 03 Dec 2026 19:50:34 +0000",
-        "source_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-2560x1440.jpg",
-        "impact": 3
-      },
-      {
         "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
         "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
         "category": "Tech",
@@ -117,6 +117,39 @@
       }
     ],
     "medicine": [
+      {
+        "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+        "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sat, 05 Dec 2026 12:50:11 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/knee-joint-pain-woman.webp",
+        "impact": 5
+      },
+      {
+        "title": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
+        "summary": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors. The U.S. Food and Drug Administration (FDA) has granted breakthrough device designation to First Ascent Biomedical's xDRIVE system, which is based on functional precision medicine technology developed by scientists at Flori",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Sat, 05 Dec 2026 20:30:03 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/fda-grants-breakthroug.jpg",
+        "impact": 4
+      },
+      {
+        "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
+        "summary": "A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since before the COVID-19",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 04 Dec 2026 23:20:02 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2021/escherichiac.jpg",
+        "impact": 4
+      },
       {
         "title": "Conflicts accelerate the rise of multidrug-resistant pathogens",
         "summary": "Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.",
@@ -137,39 +170,6 @@
         "published_at": "Tue, 01 Dec 2026 07:56:20 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
-        "impact": 4
-      },
-      {
-        "title": "A common vitamin could help fight fatty liver disease at its roots",
-        "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists foun",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 02 Dec 2026 05:58:12 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/human-liver-organ-damage.webp",
-        "impact": 4
-      },
-      {
-        "title": "Heart stents may not prevent heart attacks or help patients live longer",
-        "summary": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for pa",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 02 Dec 2026 22:57:17 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-coronary-artery-with-metallic-stent.webp",
-        "impact": 4
-      },
-      {
-        "title": "Lifestyle-linked disease rates are dropping among First Nations people",
-        "summary": "The rate of disease burden attributable to risk factors among First Nations people fell by 12% between 2011 and 2022, after accounting for population growth and aging, according to new modeling from the Australian Institute of Health and Welfare (AIHW).",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Fri, 04 Dec 2026 21:20:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-lifestyle-linked-disease-nations-people.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/lifestyle-linked-disea.jpg",
         "impact": 4
       }
     ],
@@ -243,6 +243,17 @@
         "impact": 4
       },
       {
+        "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
+        "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Sat, 05 Dec 2026 15:50:33 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
         "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
         "category": "Space",
@@ -274,17 +285,6 @@
         "source_url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
         "image_url": "https://cdn.mos.cms.futurecdn.net/imDS9PFBXeyCh9pHYKrrsD-1920-80.jpg",
         "impact": 4
-      },
-      {
-        "title": "Artemis III Crew Inspects Orion",
-        "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 04 Dec 2026 17:19:39 +0000",
-        "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-        "impact": 4
       }
     ],
     "astronomy": [
@@ -311,6 +311,17 @@
         "impact": 4
       },
       {
+        "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+        "summary": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides a",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Sat, 05 Dec 2026 16:33:29 +0000",
+        "source_url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+        "image_url": "https://www.universetoday.com/article_images/image_7543e-Hot-Jupiter_20261204_172123.jpg",
+        "impact": 4
+      },
+      {
         "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
         "summary": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed e",
         "category": "Astronomy",
@@ -331,20 +342,31 @@
         "source_url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
         "image_url": "https://www.universetoday.com/article_images/STScI-01EVT0H99TZK40KGNK18M6EK9E_20261130_231357.jpeg",
         "impact": 4
-      },
-      {
-        "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
-        "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
-        "source_url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
-        "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Community Cricket Pavilion / Andy Matthews Studio",
+        "summary": "Local architecture practice, Andy Matthews Studio, has completed its first new-build project: a pavilion for Streatham &amp; Marlborough Cricket Club on Dulwich Common, South London. The building takes one of English architecture's most familiar and conservative typologies and rethinks it, embracing traditional charact",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sat, 05 Dec 2026 06:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio",
+        "image_url": "https://images.adsttc.com/media/images/6ae3/273e/3271/8400/01d0/fb35/large_jpg/SMCC_Dulwich_19___Jim_Stephenson.jpg?1793271657",
+        "impact": 4
+      },
+      {
+        "title": "KAI - Water Culture House / Kengo Kuma and Associates",
+        "summary": "\"KAI,\" the new Water Culture House with a harbor bath at Paper Island, is to highlight the significance of water in the history, culture, and vibrant urban life in Copenhagen. The harbor is the gate that contributed greatly to the city's development. The waterfront has become the foreground and the background for major",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sat, 05 Dec 2026 00:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+        "image_url": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/large_jpg/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
+        "impact": 4
+      },
       {
         "title": "Torrey View Buildings / Flad Architects",
         "summary": "Offering exceptional views of the Pacific Ocean and its surrounding natural landscape from every point on the site, Breakthrough Properties' Torrey View Development works in tandem with its environment to express its own character while echoing the site's layered geologic formations in its coffered façade. The steeply ",
@@ -376,28 +398,6 @@
         "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
         "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
         "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
-        "impact": 4
-      },
-      {
-        "title": "PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters",
-        "summary": "the building features a serrated glass and anodized aluminum facade modeled on a ship’s bow and an open street-level stone colonnade linking three central streets. The post PLP Architecture&#8217;s maritime-inspired facade shapes NYK&#8217;s new tokyo headquarters appeared first on designboom | architecture &amp; desig",
-        "category": "Architecture",
-        "source": "designboom.com",
-        "journal": "designboom.com",
-        "published_at": "Wed, 02 Dec 2026 19:10:39 +0000",
-        "source_url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/",
-        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-1200-1.jpg",
-        "impact": 4
-      },
-      {
-        "title": "who gets to move freely through the city?",
-        "summary": "from accessible public spaces and pedestrian networks to transport infrastructure and wildlife corridors, a different approach to urban mobility questions who cities are designed for and how different forms of life can coexist. The post who gets to move freely through the city? appeared first on designboom | architectu",
-        "category": "Architecture",
-        "source": "designboom.com",
-        "journal": "designboom.com",
-        "published_at": "Wed, 02 Dec 2026 15:50:31 +0000",
-        "source_url": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
-        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/11/freely-city-urban-mobility-right-designboom-1200.jpg",
         "impact": 4
       }
     ],
@@ -460,59 +460,59 @@
     ],
     "ai": [
       {
-        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-        "summary": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user require",
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, wil",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.04441",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 01 Dec 2026 10:25:16 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
+        "impact": 4
       },
       {
-        "title": "A Game-Integrated On-Device Gaming Assistant",
-        "summary": "arXiv:2612.04595v1 Announce Type: new Abstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but they are often static and expensive to maintain as the game evolves. Recen",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previou",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.04595",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Mon, 30 Nov 2026 16:40:30 +0000",
+        "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
+        "impact": 4
       },
       {
-        "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
-        "summary": "arXiv:2612.04598v1 Announce Type: new Abstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge base access, and recovery from user corrections. Existing benchmarks often ",
+        "title": "The demand for frontier intelligence",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.04598",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+        "impact": 4
       },
       {
-        "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
-        "summary": "arXiv:2612.04639v1 Announce Type: new Abstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the GenAI Workbench (GAIW), in which planner, generator, critic, and runner roles ",
+        "title": "Momentic builds software tests that adapt as products change",
+        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.04639",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/business/customer-stories/momentic",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
+        "impact": 4
       },
       {
-        "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
-        "summary": "arXiv:2612.04688v1 Announce Type: new Abstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and run algorithms inside a shared framework for consistent evaluation and mai",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.04688",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+        "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
+        "impact": 4
       }
     ]
   }
