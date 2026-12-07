@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "last_updated": "2026-12-06 03:41 UTC",
+  "date": "2026-12-07",
+  "last_updated": "2026-12-07 03:59 UTC",
   "categories": {
     "science": [
       {
@@ -15,6 +15,17 @@
         "impact": 5
       },
       {
+        "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+        "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbule",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sat, 05 Dec 2026 16:29:51 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+        "impact": 5
+      },
+      {
         "title": "Lab-grown human embryo models have a surprising problem",
         "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest",
         "category": "Science",
@@ -23,6 +34,17 @@
         "published_at": "Thu, 03 Dec 2026 03:18:01 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/human-embryo-cell-with-nucleus.webp",
+        "impact": 5
+      },
+      {
+        "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+        "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sun, 06 Dec 2026 01:39:56 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/nodeless-superconducting-gap-and-electron-boson-coupling.webp",
         "impact": 5
       },
       {
@@ -35,42 +57,9 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
         "impact": 5
-      },
-      {
-        "title": "Ancient skulls challenge decades of thinking about human evolution",
-        "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 30 Nov 2026 20:32:12 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/homo-habilis-and-early-homo-sapiens-skulls.webp",
-        "impact": 5
-      },
-      {
-        "title": "Quantum Discovery Could Transform How We Manipulate Light",
-        "summary": "Researchers have discovered that adding electric charges to carbon nanotubes preserves a remarkable optical property. Scientists have discovered a way to electrically control how carbon nanotubes interact with light, potentially opening new avenues for optical sensors, light amplifiers, and other advanced technologies.",
-        "category": "Science",
-        "source": "scitechdaily.com",
-        "journal": "scitechdaily.com",
-        "published_at": "Fri, 04 Dec 2026 01:46:22 +0000",
-        "source_url": "https://scitechdaily.com/quantum-discovery-could-transform-how-we-manipulate-light/",
-        "image_url": "https://scitechdaily.com/images/Trio-Chirality-Illustrative-Graphic-777x420.jpg",
-        "impact": 5
       }
     ],
     "tech": [
-      {
-        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-05T10:00:00-05:00",
-        "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-        "impact": 4
-      },
       {
         "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
         "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang ye",
@@ -102,6 +91,17 @@
         "published_at": "Fri, 04 Dec 2026 17:37:42 +0000",
         "source_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
         "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
+        "impact": 3
+      },
+      {
+        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Sun, 06 Dec 2026 17:05:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
         "impact": 3
       },
       {
@@ -162,14 +162,14 @@
         "impact": 4
       },
       {
-        "title": "New drug burns fat even on a diet packed with fat and sugar",
-        "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discove",
+        "title": "Scientists discover a hidden world of microbial activity on your skin",
+        "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for ac",
         "category": "Medicine",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Tue, 01 Dec 2026 07:56:20 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/happy-skinny-woman-eating-cheesecake.webp",
+        "published_at": "Sat, 05 Dec 2026 18:42:20 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/skin-microbiome-with-bacteria-and-fungi.webp",
         "impact": 4
       }
     ],
@@ -276,14 +276,14 @@
         "impact": 4
       },
       {
-        "title": "A vision of the future: SpaceX goes a full month without a Falcon 9 Starlink launch",
-        "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
+        "title": "Artemis III Crew Inspects Orion",
+        "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c",
         "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Tue, 01 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/a-vision-of-the-future-spacex-goes-a-full-month-without-a-falcon-9-starlink-launch",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/imDS9PFBXeyCh9pHYKrrsD-1920-80.jpg",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Fri, 04 Dec 2026 17:19:39 +0000",
+        "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
         "impact": 4
       }
     ],
@@ -333,14 +333,14 @@
         "impact": 4
       },
       {
-        "title": "Water Vapor Reveals Black Hole Characteristics",
-        "summary": "Black holes aren't the easiest things to spot in the Universe. They suck in everything that gets too close, including light. However, astronomers have other ways of detecting these objects. For one, the material that spirals into a black hole gets superheated, and that gives off radiation, often in the form of X-rays a",
+        "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+        "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
         "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Mon, 30 Nov 2026 23:21:29 +0000",
-        "source_url": "https://www.universetoday.com/articles/water-vapor-reveals-black-hole-characteristics",
-        "image_url": "https://www.universetoday.com/article_images/STScI-01EVT0H99TZK40KGNK18M6EK9E_20261130_231357.jpeg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
+        "source_url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
         "impact": 4
       }
     ],
