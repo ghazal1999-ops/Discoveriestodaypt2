@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "last_updated": "2026-12-07 03:59 UTC",
+  "date": "2026-12-08",
+  "last_updated": "2026-12-08 08:01 UTC",
   "categories": {
     "science": [
       {
@@ -26,17 +26,6 @@
         "impact": 5
       },
       {
-        "title": "Lab-grown human embryo models have a surprising problem",
-        "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 03 Dec 2026 03:18:01 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/human-embryo-cell-with-nucleus.webp",
-        "impact": 5
-      },
-      {
         "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
         "summary": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
         "category": "Science",
@@ -45,6 +34,17 @@
         "published_at": "Sun, 06 Dec 2026 01:39:56 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/nodeless-superconducting-gap-and-electron-boson-coupling.webp",
+        "impact": 5
+      },
+      {
+        "title": "Astronomers are running out of time to study a bizarre giant planet",
+        "summary": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sun, 06 Dec 2026 16:13:51 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/ultra-hot-jupiter-illustration.webp",
         "impact": 5
       },
       {
@@ -61,58 +61,58 @@
     ],
     "tech": [
       {
-        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang ye",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Wed, 02 Dec 2026 13:10:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/AP26289708196110.jpg?resize=1200,600",
-        "impact": 4
-      },
-      {
-        "title": "Building the next cognitive network",
-        "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Tue, 01 Dec 2026 15:00:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1200,600",
-        "impact": 4
-      },
-      {
-        "title": "Robot dogs and drones win DARPA's disaster triage challenge",
-        "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Fri, 04 Dec 2026 17:37:42 +0000",
-        "source_url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg",
-        "impact": 3
-      },
-      {
-        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+        "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
         "category": "Tech",
         "source": "techcrunch.com",
         "journal": "techcrunch.com",
-        "published_at": "Sun, 06 Dec 2026 17:05:00 +0000",
-        "source_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg?resize=1200,800",
+        "published_at": "Mon, 07 Dec 2026 21:23:35 +0000",
+        "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
         "impact": 3
       },
       {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+        "title": "Amazon’s Echo Time is back down to its Black Friday price",
+        "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its [&#8230;]",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Fri, 04 Dec 2026 22:07:35 +0000",
-        "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-07T15:22:14-05:00",
+        "source_url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "impact": 3
+      },
+      {
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried ",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Mon, 07 Dec 2026 13:10:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+        "impact": 3
+      },
+      {
+        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our pla",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Fri, 04 Dec 2026 13:10:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+        "impact": 3
+      },
+      {
+        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and u",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Fri, 04 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
         "impact": 3
       }
     ],
@@ -129,36 +129,25 @@
         "impact": 5
       },
       {
-        "title": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
-        "summary": "Children with hard-to-treat cancers are a step closer to treatments chosen for their own tumors. The U.S. Food and Drug Administration (FDA) has granted breakthrough device designation to First Ascent Biomedical's xDRIVE system, which is based on functional precision medicine technology developed by scientists at Flori",
+        "title": "Obesity staging system assesses disease severity beyond BMI",
+        "summary": "Mayo Clinic researchers have developed a new framework for assessing obesity severity that looks beyond body mass index (BMI) to consider organ damage and whole-system impairment. The Mayo Obesity Staging Index (MOSI) aims to provide clinicians with a practical, shared language for describing how obesity affects a pati",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Sat, 05 Dec 2026 20:30:03 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/fda-grants-breakthroug.jpg",
+        "published_at": "Mon, 07 Dec 2026 18:20:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-obesity-staging-disease-severity-bmi.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/obesity-staging-system.jpg",
         "impact": 4
       },
       {
-        "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
-        "summary": "A recent report from the Centers for Disease Control and Prevention (CDC) flagged four superbugs—in this case, three bacteria resistant to antibiotics and a fungus resistant to antifungal drugs—as urgent threats to public health. It's the first Antimicrobial Resistance Threats Report published since before the COVID-19",
+        "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+        "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
         "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Fri, 04 Dec 2026 23:20:02 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2021/escherichiac.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Conflicts accelerate the rise of multidrug-resistant pathogens",
-        "summary": "Conflicts increase both the emergence and spread of pathogens that are resistant to antibiotics. This is largely due to their negative impact on health care systems: large numbers of wounded patients, unnecessary antibiotic use, limited hygiene measures and disrupted water supplies in conflict zones.",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Fri, 04 Dec 2026 18:30:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-conflicts-multidrug-resistant-pathogens.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/conflicts-accelerate-t.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 07 Dec 2026 04:20:21 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/cancer-vaccine-fight.webp",
         "impact": 4
       },
       {
@@ -170,6 +159,17 @@
         "published_at": "Sat, 05 Dec 2026 18:42:20 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/skin-microbiome-with-bacteria-and-fungi.webp",
+        "impact": 4
+      },
+      {
+        "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
+        "summary": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical tria",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sun, 06 Dec 2026 13:04:33 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/precision-targeting-cancer-cells.webp",
         "impact": 4
       }
     ],
@@ -232,14 +232,25 @@
     ],
     "space": [
       {
-        "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-        "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successf",
+        "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
+        "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 04 Dec 2026 15:01:22 +0000",
-        "source_url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2025/09/a2-orion-moon-earth.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Mon, 07 Dec 2026 22:09:30 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/h4yUQzw7Ys5cZ7xY8jfvpS-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+        "summary": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Mon, 07 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/Y2b9XP3PZ2w8rCDW9psmjS-1920-80.jpg",
         "impact": 4
       },
       {
@@ -254,36 +265,25 @@
         "impact": 4
       },
       {
-        "title": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
-        "summary": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
+        "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
+        "summary": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Wed, 02 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/oSCmejQ37ro76pjvJtz8uB-1920-80.jpg",
+        "published_at": "Mon, 07 Dec 2026 17:19:31 +0000",
+        "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/xgzmukTyAn3XdauLks5hFc-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "On this day in space! Dec. 1, 2013: China launches its 1st moon rover Yutu on Chang'e-3 lunar landing mission",
-        "summary": "On Dec. 1, 2013 Eastern Time, China launched its first-ever mission to land a rover on the moon. Here's why the Chang'e-3 lander and Yutu rover mattered.",
+        "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
+        "summary": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Tue, 01 Dec 2026 19:29:31 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-1-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/gZUZ4fEr4Waci5tFgBmgWV-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Artemis III Crew Inspects Orion",
-        "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 04 Dec 2026 17:19:39 +0000",
-        "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+        "published_at": "Mon, 07 Dec 2026 16:10:08 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/PMq8LJUD9yijEwWvdxhUeG-1920-80.png",
         "impact": 4
       }
     ],
@@ -300,14 +300,14 @@
         "impact": 4
       },
       {
-        "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-        "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+        "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
+        "summary": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in misaligned orbit. They also examined their metallicity, looking for a correlation between orbital tilt and composition that ",
         "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Wed, 02 Dec 2026 05:05:00 +0000",
-        "source_url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/uXGi3yzPWads9kM6c6BPHd-1920-80.jpg",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Mon, 07 Dec 2026 20:13:28 +0000",
+        "source_url": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
+        "image_url": "https://www.universetoday.com/article_images/HotJupiterESA_20261207_194613.jpg",
         "impact": 4
       },
       {
@@ -322,17 +322,6 @@
         "impact": 4
       },
       {
-        "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
-        "summary": "Insights into exoplanet habitability has grown substantially since the first exoplanet was confirmed in 1995. While the longstanding notion was habitable exoplanets are Earth-sized and orbit in the habitable zone of their stars like Earth, planets and moons in our solar system combined with the thousands of confirmed e",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Tue, 01 Dec 2026 06:58:39 +0000",
-        "source_url": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
-        "image_url": "https://www.universetoday.com/article_images/image_1657_1e-GJ-1214b.jpg_750_20261201_065824.jpg",
-        "impact": 4
-      },
-      {
         "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
         "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
         "category": "Astronomy",
@@ -342,18 +331,29 @@
         "source_url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
         "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
         "impact": 4
+      },
+      {
+        "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
+        "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 02 Dec 2026 16:14:31 +0000",
+        "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/P5Q63ZcGDnAP9SkGtm8ek5-1920-80.png",
+        "impact": 4
       }
     ],
     "architecture": [
       {
-        "title": "Community Cricket Pavilion / Andy Matthews Studio",
-        "summary": "Local architecture practice, Andy Matthews Studio, has completed its first new-build project: a pavilion for Streatham &amp; Marlborough Cricket Club on Dulwich Common, South London. The building takes one of English architecture's most familiar and conservative typologies and rethinks it, embracing traditional charact",
+        "title": "Figueira House / Andrade Morettin Arquitetos Associados",
+        "summary": "Conceived as a stilt structure, the Casa Figueira Pavilion stands as the inaugural landmark of a new urban center, acting as a catalyst for local transformation. Initially designed to showcase the history and concepts of the new neighborhood, the building has a permanent purpose: as the surrounding area densifies, the ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Sat, 05 Dec 2026 06:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio",
-        "image_url": "https://images.adsttc.com/media/images/6ae3/273e/3271/8400/01d0/fb35/large_jpg/SMCC_Dulwich_19___Jim_Stephenson.jpg?1793271657",
+        "published_at": "Mon, 07 Dec 2026 17:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189711/figueira-house-andrade-morettin-arquitetos-associados",
+        "image_url": "https://images.adsttc.com/media/images/6b11/7dde/1c13/4b00/01b8/76d9/large_jpg/0450.AndradeMorettin.CasaFigueira-PKOK0402.jpg?1796308569",
         "impact": 4
       },
       {
@@ -362,20 +362,20 @@
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Sat, 05 Dec 2026 00:00:00 +0000",
+        "published_at": "Mon, 07 Dec 2026 07:20:00 +0000",
         "source_url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
         "image_url": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/large_jpg/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
         "impact": 4
       },
       {
-        "title": "Torrey View Buildings / Flad Architects",
-        "summary": "Offering exceptional views of the Pacific Ocean and its surrounding natural landscape from every point on the site, Breakthrough Properties' Torrey View Development works in tandem with its environment to express its own character while echoing the site's layered geologic formations in its coffered façade. The steeply ",
+        "title": "From Moscow’s Plans to Foster’s Renderings: A Century of Outsourced Kazakhstan's Identity",
+        "summary": "Architecture is never neutral. Every building emerges from political, economic, and cultural priorities, expressed through its monumentality, program, or the people it serves. In Kazakhstan, architecture has been particularly closely tied to the construction of national identity. Over the past century, the country has ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Fri, 04 Dec 2026 11:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects",
-        "image_url": "https://images.adsttc.com/media/images/66a7/970b/c91a/f900/016e/2e4d/large_jpg/8_Torrey_View_Photos_by_Jason_ORear_indesign.jpg?1722259294",
+        "published_at": "Mon, 07 Dec 2026 04:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189380/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakhstans-identity",
+        "image_url": "https://images.adsttc.com/media/images/6b10/261b/85f0/4701/8a3d/c228/large_jpg/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakh-identity_13.jpg?1796220496",
         "impact": 4
       },
       {
@@ -436,83 +436,83 @@
         "impact": 4
       },
       {
-        "title": "Jacobs appoints new chief operating officer",
-        "summary": "Mark Fallon, a former chair and CEO of infrastructure services firm APTIM, assumed the role of COO and president effective Dec. 1, according to the company.",
+        "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+        "summary": "The chipmaker expects the Arizona plant buildout to create more than 40,000 construction jobs and support over 18,000 onsite employees, according to the release.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Fri, 04 Dec 2026 13:55:21 -0500",
-        "source_url": "https://www.constructiondive.com/news/jacobs-chief-operating-officer-mark-fallon/876460/",
-        "image_url": "https://imgproxy.divecdn.com/SXxZPtQH7KJZCrB6cNj556ZslsuYe_TIMcoM1b2v8Kg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjk4MzQwOTY3LmpwZw==.webp",
+        "published_at": "Mon, 07 Dec 2026 16:08:47 -0500",
+        "source_url": "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/",
+        "image_url": "https://imgproxy.divecdn.com/hcn4MWL0ZPGJNH1cGuQLJsVerrgpvQy88cwNnqwaKEw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA2NTQzLmpwZw==.webp",
         "impact": 3
       },
       {
-        "title": "Cities and developers want different things. A new playbook helps them find common ground.",
-        "summary": "A New York county created a framework for working with developers, coordinating infrastructure and streamlining projects. Its AI-powered database could serve municipalities nationwide.",
+        "title": "Construction projects move fast. Your cash and your spend need to keep up.",
+        "summary": "Better-connected workflows can reduce manual reconciliation, improve financial visibility and help companies monitor project budgets.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Fri, 04 Dec 2026 10:31:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/cities-and-developers-want-different-things-a-new-playbook-helps-them-find/876395/",
-        "image_url": "https://imgproxy.divecdn.com/vtZm71JvXvOcPXnTkr3QL-GcJJz-TEadA0nLd1Thyl4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU0OTI3NzM5LmpwZw==.webp",
+        "published_at": "Mon, 07 Dec 2026 05:00:00 -0500",
+        "source_url": "https://www.constructiondive.com/spons/construction-projects-move-fast-your-cash-and-your-spend-need-to-keep-up/875818/",
+        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, wil",
+        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+        "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source an",
         "category": "AI",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Tue, 01 Dec 2026 10:25:16 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.06351",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Here’s what you need to know about AI’s potential threat to encryption",
-        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previou",
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assis",
         "category": "AI",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Mon, 30 Nov 2026 16:40:30 +0000",
-        "source_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.06323",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "The demand for frontier intelligence",
-        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+        "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent ca",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.06379",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Momentic builds software tests that adapt as products change",
-        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+        "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+        "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires ",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/momentic",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.06385",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+        "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a gro",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/netomi-2026",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.06387",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       }
     ]
   }
