@@ -1,17 +1,28 @@
 {
-  "date": "2026-12-08",
-  "last_updated": "2026-12-08 08:01 UTC",
+  "date": "2026-12-09",
+  "last_updated": "2026-12-09 07:27 UTC",
   "categories": {
     "science": [
       {
-        "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-        "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovere",
+        "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+        "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
         "category": "Science",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Wed, 02 Dec 2026 06:57:59 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
+        "published_at": "Mon, 07 Dec 2026 19:25:16 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/prashant-jain-examines-crystal-structure-of-kinase-complex.webp",
+        "impact": 5
+      },
+      {
+        "title": "Your brain has a hidden filter that helps decide which memories to keep",
+        "summary": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and reveals a potential new target for treating memory disorders.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Tue, 08 Dec 2026 08:25:08 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/human-brain-anatomy-amygdala.webp",
         "impact": 5
       },
       {
@@ -46,73 +57,62 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/ultra-hot-jupiter-illustration.webp",
         "impact": 5
-      },
-      {
-        "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-        "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 03 Dec 2026 05:12:00 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/nitrogen-fundamental-element.webp",
-        "impact": 5
       }
     ],
     "tech": [
       {
-        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-        "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+        "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
         "category": "Tech",
         "source": "techcrunch.com",
         "journal": "techcrunch.com",
-        "published_at": "Mon, 07 Dec 2026 21:23:35 +0000",
-        "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+        "published_at": "Tue, 08 Dec 2026 14:56:14 +0000",
+        "source_url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802",
+        "impact": 4
+      },
+      {
+        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Tue, 08 Dec 2026 19:53:50 +0000",
+        "source_url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
         "impact": 3
       },
       {
-        "title": "Amazon’s Echo Time is back down to its Black Friday price",
-        "summary": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its [&#8230;]",
+        "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+        "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
         "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-07T15:22:14-05:00",
-        "source_url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268832_Amazon_Echo_Time_JTuohy_0016.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Tue, 08 Dec 2026 17:53:05 +0000",
+        "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
         "impact": 3
       },
       {
-        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried ",
+        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+        "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
         "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Mon, 07 Dec 2026 13:10:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Tue, 08 Dec 2026 22:54:27 +0000",
+        "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
         "impact": 3
       },
       {
-        "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our pla",
+        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+        "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
         "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Fri, 04 Dec 2026 13:10:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
-        "impact": 3
-      },
-      {
-        "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-        "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and u",
-        "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Fri, 04 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Tue, 08 Dec 2026 18:04:02 +0000",
+        "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
         "impact": 3
       }
     ],
@@ -129,14 +129,36 @@
         "impact": 5
       },
       {
-        "title": "Obesity staging system assesses disease severity beyond BMI",
-        "summary": "Mayo Clinic researchers have developed a new framework for assessing obesity severity that looks beyond body mass index (BMI) to consider organ damage and whole-system impairment. The Mayo Obesity Staging Index (MOSI) aims to provide clinicians with a practical, shared language for describing how obesity affects a pati",
+        "title": "Rural trial across 13 states addresses social isolation and barriers to care",
+        "summary": "Social isolation is associated with substance use and drug overdoses, suicide and negative physical health outcomes, including cardiovascular disease and cancer mortality. Rural areas can be particularly affected by many of these challenges, including elevated risks of harms from drug use resulting from economic distre",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 07 Dec 2026 18:20:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-obesity-staging-disease-severity-bmi.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/obesity-staging-system.jpg",
+        "published_at": "Tue, 08 Dec 2026 17:00:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-rural-trial-states-social-isolation.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/addressing-social-isol-1.jpg",
+        "impact": 4
+      },
+      {
+        "title": "An enzyme drug could stave off a deadly brain disease in children",
+        "summary": "Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School of Medicine found a p",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Tue, 08 Dec 2026 15:40:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-enzyme-drug-could-s.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+        "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 07 Dec 2026 19:25:16 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/prashant-jain-examines-crystal-structure-of-kinase-complex.webp",
         "impact": 4
       },
       {
@@ -148,28 +170,6 @@
         "published_at": "Mon, 07 Dec 2026 04:20:21 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/cancer-vaccine-fight.webp",
-        "impact": 4
-      },
-      {
-        "title": "Scientists discover a hidden world of microbial activity on your skin",
-        "summary": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for ac",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 05 Dec 2026 18:42:20 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/skin-microbiome-with-bacteria-and-fungi.webp",
-        "impact": 4
-      },
-      {
-        "title": "New cancer drug shrinks tumors by targeting a once “undruggable” mutation",
-        "summary": "An experimental drug has shown remarkable early potential against hard-to-treat pancreatic and lung cancers by targeting mutations once considered nearly impossible to treat. The drug shrank tumors in a substantial proportion of previously treated patients and was generally well tolerated, although larger clinical tria",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sun, 06 Dec 2026 13:04:33 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/precision-targeting-cancer-cells.webp",
         "impact": 4
       }
     ],
@@ -232,6 +232,39 @@
     ],
     "space": [
       {
+        "title": "NASA Selects First Vendors for Space Weather Constellation",
+        "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission op",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Tue, 08 Dec 2026 21:00:31 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+        "impact": 5
+      },
+      {
+        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+        "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Tue, 08 Dec 2026 22:09:10 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+        "impact": 4
+      },
+      {
+        "title": "SpaceX gets fired up for its next Starship launch with full duration upper stage engine test (video)",
+        "summary": "SpaceX ignited all six engines on the Starship upper stage that will fly the giant rocket's next test mission, which could launch before Christmas.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/AjxLrgTioZbWTuu6knjwxP-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
         "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
         "category": "Space",
@@ -252,51 +285,40 @@
         "source_url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
         "image_url": "https://cdn.mos.cms.futurecdn.net/Y2b9XP3PZ2w8rCDW9psmjS-1920-80.jpg",
         "impact": 4
-      },
-      {
-        "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
-        "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sat, 05 Dec 2026 15:50:33 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/hKcVb3g4zwyUkFRWXnz8ZL-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-        "summary": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 07 Dec 2026 17:19:31 +0000",
-        "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/xgzmukTyAn3XdauLks5hFc-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "SpaceX launches 32 internet satellites to orbit — but they aren't Starlinks (video)",
-        "summary": "SpaceX launched 32 satellites to orbit from California on Monday (Dec. 7), kicking off the \"renewal\" of a European internet constellation.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 07 Dec 2026 16:10:08 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-eutelsat-oneweb-internet-satellites-vandenberg",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/PMq8LJUD9yijEwWvdxhUeG-1920-80.png",
-        "impact": 4
       }
     ],
     "astronomy": [
       {
-        "title": "Designing the \"Eyes\" of NASA’s Next Great Space Telescope",
-        "summary": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great i",
+        "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
+        "summary": "NASA has successfully demonstrated the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope. They tested the CGI on the nearby bright star Beta Carinae. The instrument blocked out 99.9999% of the star's light, an indication of its power and the dim exoplanets it will reveal in its science observations.",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Wed, 02 Dec 2026 17:55:33 +0000",
-        "source_url": "https://www.universetoday.com/articles/designing-the-eyes-of-nasas-next-great-space-telescope",
-        "image_url": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
+        "published_at": "Tue, 08 Dec 2026 17:44:25 +0000",
+        "source_url": "https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power",
+        "image_url": "https://www.universetoday.com/article_images/Roman_BeautyPass2026-med_20261208_172524.jpg",
+        "impact": 4
+      },
+      {
+        "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
+        "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 08 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/7XkEDJVaeFuy7e6BH3DPbG-1920-80.png",
+        "impact": 4
+      },
+      {
+        "title": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
+        "summary": "New research shows that isolated galaxies are in a tough spot and doomed to stifled star formation. The flow of cold, star-forming gas is siphoned away from them by galaxies in the center of nearby groups. These groups have massive dark matter halos, and the much smaller halos around the isolated galaxies simply can't ",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Tue, 08 Dec 2026 21:13:35 +0000",
+        "source_url": "https://www.universetoday.com/articles/massive-galaxy-groups-stifle-the-flow-of-star-forming-gas-to-their-nearby-isolated-neighbours",
+        "image_url": "https://www.universetoday.com/article_images/eso1438b_1_20261208_203706.jpg",
         "impact": 4
       },
       {
@@ -320,31 +342,42 @@
         "source_url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
         "image_url": "https://www.universetoday.com/article_images/image_7543e-Hot-Jupiter_20261204_172123.jpg",
         "impact": 4
-      },
-      {
-        "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
-        "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 04 Dec 2026 19:00:00 +0000",
-        "source_url": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
-        "summary": "The latest data release from the now-retired spacecraft Gaia contains billions of stars, thousands of exoplanets, a \"desert\" of failed stars, and a multitude of dormant black holes.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Wed, 02 Dec 2026 16:14:31 +0000",
-        "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/P5Q63ZcGDnAP9SkGtm8ek5-1920-80.png",
-        "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Floating Futures: 5 Projects Turning Waterways into Civic Platforms",
+        "summary": "In much of modern planning, water has often been treated as a boundary to be contained or pushed back. In recent decades, some projects have begun to approach it differently. Projects like the Cheongye stream restoration in Seoul, the planned overflows of Singapore, or even earlier examples like the demolition of the E",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 08 Dec 2026 07:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms",
+        "image_url": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/large_jpg/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg?1795891430",
+        "impact": 4
+      },
+      {
+        "title": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism",
+        "summary": "Carlo Ratti has been appointed General Director of the 6th Seoul Biennale of Architecture and Urbanism, scheduled to take place in fall 2027. Following his appointment by Seoul Mayor Oh Se-hoon on November 25, the Italian architect and researcher unveiled the Biennale's theme, \"Open Seoul,\" and its curatorial team at a",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 08 Dec 2026 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189950/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism",
+        "image_url": "https://images.adsttc.com/media/images/6b17/cb78/205a/8d71/0ca2/10b9/large_jpg/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism_5.jpg?1796721569",
+        "impact": 4
+      },
+      {
+        "title": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
+        "summary": "Herzog &amp; de Meuron, Festen, and Chaletbau Matti have collaborated on the design and development of the Grand Hotel Sonnenhof, a new hotel located on a hillside overlooking Gstaad, Switzerland, and scheduled to open in December 2027. Originally built in 1914 as the Solsana sanatorium, the property is being redevelop",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 08 Dec 2026 05:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof",
+        "image_url": "https://images.adsttc.com/media/images/6b17/6c62/205a/8d71/0ca2/0ff2/large_jpg/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof_1.jpg?1796697222",
+        "impact": 4
+      },
       {
         "title": "Figueira House / Andrade Morettin Arquitetos Associados",
         "summary": "Conceived as a stilt structure, the Casa Figueira Pavilion stands as the inaugural landmark of a new urban center, acting as a catalyst for local transformation. Initially designed to showcase the history and concepts of the new neighborhood, the building has a permanent purpose: as the surrounding area densifies, the ",
@@ -357,28 +390,6 @@
         "impact": 4
       },
       {
-        "title": "KAI - Water Culture House / Kengo Kuma and Associates",
-        "summary": "\"KAI,\" the new Water Culture House with a harbor bath at Paper Island, is to highlight the significance of water in the history, culture, and vibrant urban life in Copenhagen. The harbor is the gate that contributed greatly to the city's development. The waterfront has become the foreground and the background for major",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Mon, 07 Dec 2026 07:20:00 +0000",
-        "source_url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
-        "image_url": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/large_jpg/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
-        "impact": 4
-      },
-      {
-        "title": "From Moscow’s Plans to Foster’s Renderings: A Century of Outsourced Kazakhstan's Identity",
-        "summary": "Architecture is never neutral. Every building emerges from political, economic, and cultural priorities, expressed through its monumentality, program, or the people it serves. In Kazakhstan, architecture has been particularly closely tied to the construction of national identity. Over the past century, the country has ",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Mon, 07 Dec 2026 04:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189380/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakhstans-identity",
-        "image_url": "https://images.adsttc.com/media/images/6b10/261b/85f0/4701/8a3d/c228/large_jpg/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakh-identity_13.jpg?1796220496",
-        "impact": 4
-      },
-      {
         "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
         "summary": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen.",
         "category": "Architecture",
@@ -387,17 +398,6 @@
         "published_at": "Wed, 02 Dec 2026 11:00:00 +0000",
         "source_url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
         "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_1.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
-        "summary": "Australian architecture studio Foomann Architects has completed Taranaki Avenue, a family home in Melbourne clad in silvery spruce planks. The post Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot; appeared first on Dezeen.",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
         "impact": 4
       }
     ],
@@ -425,92 +425,92 @@
         "impact": 4
       },
       {
-        "title": "Breakthrough champions: New Civil Engineer Tunnelling Awards 2026 winners celebrated",
-        "summary": "From a rectangular TBM to a novel, systems-based approach to waterproofing and frost insulation, an impressive lineup of winners was hailed at the New Civil Engineer Tunnelling Awards on 3 December in London. The post Breakthrough champions: New Civil Engineer Tunnelling Awards 2026 winners celebrated appeared first on",
+        "title": "Barhale appointed to £8M Barn Elms shaft rehabilitation project",
+        "summary": "Thames Water has appointed civil engineering and infrastructure firm Barhale to deliver an £8M programme to rehabilitate the Barn Elms shaft on the strategic Thames-Lee raw water tunnel. The post Barhale appointed to £8M Barn Elms shaft rehabilitation project appeared first on New Civil Engineer.",
         "category": "Construction",
         "source": "newcivilengineer.com",
         "journal": "newcivilengineer.com",
-        "published_at": "Fri, 04 Dec 2026 14:51:47 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/breakthrough-champions-new-civil-engineer-tunnelling-awards-2026-winners-celebrated-04-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/UPSCALER-JPEG-tunnelling-winner-under-150M_2026-12-04_14_32_19.133561-560x315.jpg",
+        "published_at": "Tue, 08 Dec 2026 09:00:11 +0000",
+        "source_url": "https://www.newcivilengineer.com/latest/barhale-appointed-to-8m-barn-elms-shaft-rehabilitation-project-08-12-2026/",
+        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Barn-Elms-Shaft-Rehabilitation-560x315.jpg",
         "impact": 4
       },
       {
-        "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
-        "summary": "The chipmaker expects the Arizona plant buildout to create more than 40,000 construction jobs and support over 18,000 onsite employees, according to the release.",
+        "title": "Construction planning picked up in November off healthcare, education",
+        "summary": "A slight month-over-month drop in data center plans put a minor blemish on the latest Dodge Momentum Index reading.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Mon, 07 Dec 2026 16:08:47 -0500",
-        "source_url": "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/",
-        "image_url": "https://imgproxy.divecdn.com/hcn4MWL0ZPGJNH1cGuQLJsVerrgpvQy88cwNnqwaKEw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA2NTQzLmpwZw==.webp",
+        "published_at": "Tue, 08 Dec 2026 15:00:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
+        "image_url": "https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp",
         "impact": 3
       },
       {
-        "title": "Construction projects move fast. Your cash and your spend need to keep up.",
-        "summary": "Better-connected workflows can reduce manual reconciliation, improve financial visibility and help companies monitor project budgets.",
+        "title": "FlatironDragados, Herzog JV starts work on $2.7B Maryland Amtrak bridge",
+        "summary": "The Susquehanna River Bridge replacement will feature two tracks just west of the existing span.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Mon, 07 Dec 2026 05:00:00 -0500",
-        "source_url": "https://www.constructiondive.com/spons/construction-projects-move-fast-your-cash-and-your-spend-need-to-keep-up/875818/",
-        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
+        "published_at": "Tue, 08 Dec 2026 09:48:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/flatirondragados-herzog-jv-starts-work-maryland-amtrak-bridge/876664/",
+        "image_url": "https://imgproxy.divecdn.com/7OIysKDbuGUVE_c4v0IBCex6Lvq7fU0yDfhDlAx9tUQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ORVItVHJhaW4tT3Zlci1TUkItc2NhbGVkLmpwZw==.webp",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-        "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source an",
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluatio",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.06351",
+        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.11759",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-        "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assis",
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to tes",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.06323",
+        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.11765",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-        "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent ca",
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxili",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.06379",
+        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.11771",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-        "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires ",
+        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+        "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this w",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.06385",
+        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.11826",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
-        "summary": "arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a gro",
+        "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+        "summary": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.06387",
+        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.12108",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
