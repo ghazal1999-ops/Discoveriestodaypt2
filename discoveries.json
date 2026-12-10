@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "last_updated": "2026-12-09 07:27 UTC",
+  "date": "2026-12-10",
+  "last_updated": "2026-12-10 11:01 UTC",
   "categories": {
     "science": [
       {
@@ -61,15 +61,26 @@
     ],
     "tech": [
       {
-        "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
-        "summary": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+        "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+        "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Tue, 08 Dec 2026 14:56:14 +0000",
-        "source_url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802",
+        "source": "wired.com",
+        "journal": "wired.com",
+        "published_at": "Thu, 10 Dec 2026 08:00:00 +0000",
+        "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+        "image_url": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
         "impact": 4
+      },
+      {
+        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Wed, 09 Dec 2026 21:15:28 +0000",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+        "impact": 3
       },
       {
         "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -83,40 +94,40 @@
         "impact": 3
       },
       {
-        "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-        "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Tue, 08 Dec 2026 17:53:05 +0000",
-        "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-2560x1440.jpg",
-        "impact": 3
-      },
-      {
-        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-        "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
         "category": "Tech",
         "source": "techcrunch.com",
         "journal": "techcrunch.com",
-        "published_at": "Tue, 08 Dec 2026 22:54:27 +0000",
-        "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+        "published_at": "Wed, 09 Dec 2026 21:17:22 +0000",
+        "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
         "impact": 3
       },
       {
-        "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-        "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
         "category": "Tech",
         "source": "techcrunch.com",
         "journal": "techcrunch.com",
-        "published_at": "Tue, 08 Dec 2026 18:04:02 +0000",
-        "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+        "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
         "impact": 3
       }
     ],
     "medicine": [
+      {
+        "title": "First-line antibody–drug conjugate outperforms chemotherapy for triple-negative breast cancer in clinical trial",
+        "summary": "Patients with unresectable recurrent or metastatic triple-negative breast cancer (TNBC) who had a programmed death ligand 1 (PD-L1) combined positive score (CPS) of less than 10 or had received a programmed death protein 1 (PD-1) or PD-L1 inhibitor for early-stage disease experienced significantly longer progression-fr",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 09 Dec 2026 19:40:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-line-antibodydrug-conjugate-outperforms-chemotherapy.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2022/breast-cancer-6.jpg",
+        "impact": 5
+      },
       {
         "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
         "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore",
@@ -129,51 +140,51 @@
         "impact": 5
       },
       {
-        "title": "Rural trial across 13 states addresses social isolation and barriers to care",
-        "summary": "Social isolation is associated with substance use and drug overdoses, suicide and negative physical health outcomes, including cardiovascular disease and cancer mortality. Rural areas can be particularly affected by many of these challenges, including elevated risks of harms from drug use resulting from economic distre",
+        "title": "FDA approves Gazyva for adults with systemic lupus erythematosus",
+        "summary": "The U.S. Food and Drug Administration has approved Genentech's Gazyva (obinutuzumab) for the treatment of moderate-to-severe systemic lupus erythematosus (SLE) in adult patients who are receiving standard therapy.",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Tue, 08 Dec 2026 17:00:08 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-rural-trial-states-social-isolation.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/addressing-social-isol-1.jpg",
+        "published_at": "Wed, 09 Dec 2026 23:00:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-fda-gazyva-adults-lupus-erythematosus.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/fda-approves-gazyva-fo.jpg",
         "impact": 4
       },
       {
-        "title": "An enzyme drug could stave off a deadly brain disease in children",
-        "summary": "Aicardi-Goutières syndrome is a rare neurologic disease that affects 1 in 500,000 infants. Most children with the disease never sit independently or speak. Many of them require lifelong care or die before the age of 10. In a study published recently in Molecular Therapy, researchers at Yale School of Medicine found a p",
+        "title": "Deep-learning tool could speed the search for treatments for genetic diseases",
+        "summary": "University of Virginia School of Medicine scientists have developed a powerful artificial intelligence tool to determine how subtle changes in the proteins our cells make can affect our health and drive disease. The new tool will accelerate the development of new drugs and treatments for complex diseases, the core miss",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Tue, 08 Dec 2026 15:40:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-enzyme-drug-stave-deadly-brain.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-enzyme-drug-could-s.jpg",
+        "published_at": "Wed, 09 Dec 2026 19:20:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-deep-tool-treatments-genetic-diseases.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-tool-to-accelerate.jpg",
         "impact": 4
       },
       {
-        "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-        "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+        "title": "Most consent forms give patients false hope in cancer drug trials, investigation finds",
+        "summary": "Most new and experimental cancer drugs extend life by just weeks or months, but an investigation of clinical trial consent forms by The BMJ finds that these sobering facts are rarely disclosed to patients.",
         "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 07 Dec 2026 19:25:16 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/prashant-jain-examines-crystal-structure-of-kinase-complex.webp",
-        "impact": 4
-      },
-      {
-        "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-        "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments. The innovative technology could open the door to more effective and personalized treatments for some of the hardest-to-treat cancers.",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 07 Dec 2026 04:20:21 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/cancer-vaccine-fight.webp",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 09 Dec 2026 18:30:04 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-consent-patients-false-cancer-drug.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/sign-form.jpg",
         "impact": 4
       }
     ],
     "mathematics": [
+      {
+        "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+        "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+        "category": "Mathematics",
+        "source": "quantamagazine.org",
+        "journal": "quantamagazine.org",
+        "published_at": "Wed, 09 Dec 2026 17:05:25 +0000",
+        "source_url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Social.jpg",
+        "impact": 4
+      },
       {
         "title": "MIT affiliates win 2026 Breakthrough, New Horizons prizes",
         "summary": "Faculty member Shu-Heng Shao, in addition to four MIT alumni, are honored by the Breakthrough Prize Foundation.",
@@ -217,40 +228,51 @@
         "source_url": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/",
         "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/09/JOW-S5-E7-Live-cr-ChanelleNibbelink-Social-LOGO.jpg",
         "impact": 3
-      },
-      {
-        "title": "Two Researchers Are Rebuilding Mathematics From the Ground Up",
-        "summary": "By replacing the most fundamental concept in topology, Peter Scholze and Dustin Clausen are taking the first step in a far bigger program to understand why numbers behave the way they do. The post Two Researchers Are Rebuilding Mathematics From the Ground Up first appeared on Quanta Magazine",
-        "category": "Mathematics",
-        "source": "quantamagazine.org",
-        "journal": "quantamagazine.org",
-        "published_at": "Wed, 20 May 2026 14:52:19 +0000",
-        "source_url": "https://www.quantamagazine.org/two-researchers-are-rebuilding-mathematics-from-the-ground-up-20260520/",
-        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/05/TearInTopology-crKristinaArmitage-Social.jpg",
-        "impact": 3
       }
     ],
     "space": [
       {
-        "title": "NASA Selects First Vendors for Space Weather Constellation",
-        "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission op",
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Tr",
         "category": "Space",
         "source": "nasa.gov",
         "journal": "nasa.gov",
-        "published_at": "Tue, 08 Dec 2026 21:00:31 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-        "impact": 5
+        "published_at": "Wed, 09 Dec 2026 21:58:09 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+        "impact": 4
       },
       {
-        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-        "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito",
+        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consis",
         "category": "Space",
         "source": "nasa.gov",
         "journal": "nasa.gov",
-        "published_at": "Tue, 08 Dec 2026 22:09:10 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+        "published_at": "Wed, 09 Dec 2026 19:47:42 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg",
+        "impact": 4
+      },
+      {
+        "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
+        "summary": "The two spacecraft that comprise the BepiColombo mission separated in orbit around Mercury today (Dec. 9), marking another big milestone for the European-Japanese project.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/5BHEyFQ47fQz56hRnnohgk-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
+        "summary": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 09 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/XSFinYL8EUbVn7vAnd8ETF-1920-80.jpg",
         "impact": 4
       },
       {
@@ -262,28 +284,6 @@
         "published_at": "Tue, 08 Dec 2026 17:00:00 +0000",
         "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
         "image_url": "https://cdn.mos.cms.futurecdn.net/AjxLrgTioZbWTuu6knjwxP-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-        "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 07 Dec 2026 22:09:30 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/h4yUQzw7Ys5cZ7xY8jfvpS-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
-        "summary": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 07 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/Y2b9XP3PZ2w8rCDW9psmjS-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -311,6 +311,17 @@
         "impact": 4
       },
       {
+        "title": "Enigmatic Planetary Nebulae Remain Key To Milky Way’s Chemical Enrichment",
+        "summary": "Ubiquitous in all cosmic directions, quirky planetary nebulae are likely key to the chemical evolution of the universe.",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Thu, 10 Dec 2026 09:08:00 +0000",
+        "source_url": "https://www.universetoday.com/articles/enigmatic-planetary-nebulae-remain-key-to-milky-ways-chemical-enrichment",
+        "image_url": "https://www.universetoday.com/article_images/eso1902a_1_20261210_085554.jpg",
+        "impact": 4
+      },
+      {
         "title": "Massive Galaxy Groups Stifle the Flow of Star-forming Gas to Their Nearby, Isolated Neighbours",
         "summary": "New research shows that isolated galaxies are in a tough spot and doomed to stifled star formation. The flow of cold, star-forming gas is siphoned away from them by galaxies in the center of nearby groups. These groups have massive dark matter halos, and the much smaller halos around the isolated galaxies simply can't ",
         "category": "Astronomy",
@@ -331,62 +342,40 @@
         "source_url": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
         "image_url": "https://www.universetoday.com/article_images/HotJupiterESA_20261207_194613.jpg",
         "impact": 4
-      },
-      {
-        "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-        "summary": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides a",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Sat, 05 Dec 2026 16:33:29 +0000",
-        "source_url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
-        "image_url": "https://www.universetoday.com/article_images/image_7543e-Hot-Jupiter_20261204_172123.jpg",
-        "impact": 4
       }
     ],
     "architecture": [
       {
-        "title": "Floating Futures: 5 Projects Turning Waterways into Civic Platforms",
-        "summary": "In much of modern planning, water has often been treated as a boundary to be contained or pushed back. In recent decades, some projects have begun to approach it differently. Projects like the Cheongye stream restoration in Seoul, the planned overflows of Singapore, or even earlier examples like the demolition of the E",
+        "title": "Rock Cove Cabin / Brunner Architecture",
+        "summary": "This modest off-grid desert cabin is the first in a line of pre-designed homes being built in the 'high desert' region surrounding Joshua Tree National Park in Southern California. These cabins were designed to address the elevated challenges of building in remote high desert environments with limited local resources. ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 08 Dec 2026 07:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms",
-        "image_url": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/large_jpg/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg?1795891430",
+        "published_at": "Wed, 09 Dec 2026 12:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189959/rock-cove-cabin-brunner-architecture",
+        "image_url": "https://images.adsttc.com/media/images/6b18/0976/1c13/4b00/01b8/8767/large_jpg/11-Brunner_Architecture_Rock_Cove_Katya_Grozovskaya.jpg?1796737492",
         "impact": 4
       },
       {
-        "title": "Carlo Ratti Announces \"Open Seoul\" as Theme for the 2027 Seoul Biennale of Architecture and Urbanism",
-        "summary": "Carlo Ratti has been appointed General Director of the 6th Seoul Biennale of Architecture and Urbanism, scheduled to take place in fall 2027. Following his appointment by Seoul Mayor Oh Se-hoon on November 25, the Italian architect and researcher unveiled the Biennale's theme, \"Open Seoul,\" and its curatorial team at a",
+        "title": "Beyond the Heavy Roof: What Technical Membranes Allow Stadium Architecture To Do",
+        "summary": "\"In effect, the modern problem is no longer to design a structure from materials, but to design materials for a structure,\" wrote mathematician and historian of science Jacob Bronowski in The Ascent of Man (1973). In his work, he traces how construction evolved as builders learned to understand the properties of the ma",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 08 Dec 2026 06:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1189950/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism",
-        "image_url": "https://images.adsttc.com/media/images/6b17/cb78/205a/8d71/0ca2/10b9/large_jpg/carlo-ratti-announces-open-seoul-as-theme-for-the-2027-seoul-biennale-of-architecture-and-urbanism_5.jpg?1796721569",
+        "published_at": "Wed, 09 Dec 2026 06:45:00 +0000",
+        "source_url": "https://www.archdaily.com/1189771/beyond-the-heavy-roof-what-technical-membranes-allow-stadium-architecture-to-do",
+        "image_url": "https://images.adsttc.com/media/images/6b12/9bf0/205a/8d01/89a6/e329/large_jpg/beyond-the-heavy-roof-what-technical-membranes-allow-stadium-architecture-to-do_6.jpg?1796381797",
         "impact": 4
       },
       {
-        "title": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
-        "summary": "Herzog &amp; de Meuron, Festen, and Chaletbau Matti have collaborated on the design and development of the Grand Hotel Sonnenhof, a new hotel located on a hillside overlooking Gstaad, Switzerland, and scheduled to open in December 2027. Originally built in 1914 as the Solsana sanatorium, the property is being redevelop",
+        "title": "Adobe Vault / Esfahk Mud Center",
+        "summary": "The earth beneath the building became the building itself: excavated from the site, shaped into adobe bricks, and brought together to form a remarkable vault in the historic village of Esfahk, in eastern Iran. Commissioned by Esfahk Village, Adobe Vault was conceived as a shared space rooted in the region's architectur",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 08 Dec 2026 05:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof",
-        "image_url": "https://images.adsttc.com/media/images/6b17/6c62/205a/8d71/0ca2/0ff2/large_jpg/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof_1.jpg?1796697222",
-        "impact": 4
-      },
-      {
-        "title": "Figueira House / Andrade Morettin Arquitetos Associados",
-        "summary": "Conceived as a stilt structure, the Casa Figueira Pavilion stands as the inaugural landmark of a new urban center, acting as a catalyst for local transformation. Initially designed to showcase the history and concepts of the new neighborhood, the building has a permanent purpose: as the surrounding area densifies, the ",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Mon, 07 Dec 2026 17:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189711/figueira-house-andrade-morettin-arquitetos-associados",
-        "image_url": "https://images.adsttc.com/media/images/6b11/7dde/1c13/4b00/01b8/76d9/large_jpg/0450.AndradeMorettin.CasaFigueira-PKOK0402.jpg?1796308569",
+        "published_at": "Wed, 09 Dec 2026 02:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
+        "image_url": "https://images.adsttc.com/media/images/6b16/efb8/1c13/4b00/01b8/852e/large_jpg/004_Adobe_Vault.jpg?1796665292",
         "impact": 4
       },
       {
@@ -398,6 +387,17 @@
         "published_at": "Wed, 02 Dec 2026 11:00:00 +0000",
         "source_url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
         "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_1.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
+        "summary": "Australian architecture studio Foomann Architects has completed Taranaki Avenue, a family home in Melbourne clad in silvery spruce planks. The post Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot; appeared first on Dezeen.",
+        "category": "Architecture",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Mon, 30 Nov 2026 11:30:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_hero.jpg",
         "impact": 4
       }
     ],
@@ -425,19 +425,30 @@
         "impact": 4
       },
       {
-        "title": "Barhale appointed to £8M Barn Elms shaft rehabilitation project",
-        "summary": "Thames Water has appointed civil engineering and infrastructure firm Barhale to deliver an £8M programme to rehabilitate the Barn Elms shaft on the strategic Thames-Lee raw water tunnel. The post Barhale appointed to £8M Barn Elms shaft rehabilitation project appeared first on New Civil Engineer.",
+        "title": "DPR robotics lead on how to build a ‘trust muscle’ with jobsite teams",
+        "summary": "Tyler Williams uses his trade experience to bridge the gap between site teams and the office.",
         "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Tue, 08 Dec 2026 09:00:11 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/barhale-appointed-to-8m-barn-elms-shaft-rehabilitation-project-08-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Barn-Elms-Shaft-Rehabilitation-560x315.jpg",
-        "impact": 4
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Wed, 09 Dec 2026 14:26:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/",
+        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
+        "impact": 3
       },
       {
-        "title": "Construction planning picked up in November off healthcare, education",
-        "summary": "A slight month-over-month drop in data center plans put a minor blemish on the latest Dodge Momentum Index reading.",
+        "title": "Fed hikes rate again, adding pressure to construction bids",
+        "summary": "The move could worsen the growing disparity between input prices and contractor bid prices, said Macrina Wilkins, director of market insights at the Associated General Contractors of America.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Wed, 09 Dec 2026 14:10:44 -0500",
+        "source_url": "https://www.constructiondive.com/news/federal-reserve-rate-hike-pressure-construction-bids/876854/",
+        "image_url": "https://imgproxy.divecdn.com/I_bXOmq3rq1IWaZEJBrYJqI1bmLyT-L7b4YXoU6ouDg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4ODQ5MzI5LmpwZw==.webp",
+        "impact": 3
+      },
+      {
+        "title": "Construction planning picked up in November from healthcare, education",
+        "summary": "A slight month-over-month drop in data center plans put a blemish on the latest Dodge Momentum Index reading.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
@@ -445,74 +456,63 @@
         "source_url": "https://www.constructiondive.com/news/construction-planning-picked-up-november-healthcare-education/876726/",
         "image_url": "https://imgproxy.divecdn.com/V27xPtKhsxH8M8BspPJXnHaV0umYSQalEZDLMiu9tu0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ub3dlcl9Qcm9ncmVzc19TaG90LkpQRw==.webp",
         "impact": 3
-      },
-      {
-        "title": "FlatironDragados, Herzog JV starts work on $2.7B Maryland Amtrak bridge",
-        "summary": "The Susquehanna River Bridge replacement will feature two tracks just west of the existing span.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Tue, 08 Dec 2026 09:48:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/flatirondragados-herzog-jv-starts-work-maryland-amtrak-bridge/876664/",
-        "image_url": "https://imgproxy.divecdn.com/7OIysKDbuGUVE_c4v0IBCex6Lvq7fU0yDfhDlAx9tUQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ORVItVHJhaW4tT3Zlci1TUkItc2NhbGVkLmpwZw==.webp",
-        "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluatio",
+        "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+        "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agen",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.11759",
+        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.14029",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to tes",
+        "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+        "summary": "arXiv:2612.14480v1 Announce Type: new Abstract: Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.11765",
+        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.14480",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-        "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxili",
+        "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+        "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capa",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.11771",
+        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.13894",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "impact": 4
       },
       {
-        "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-        "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this w",
+        "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+        "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.11826",
+        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.13901",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "impact": 4
       },
       {
-        "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
-        "summary": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.",
+        "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+        "summary": "arXiv:2612.13965v1 Announce Type: new Abstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval latency and throughput become critical bottlenecks. Prior work has shown that partitioning datastores and routing queries to",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 09 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.12108",
+        "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.13965",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "impact": 4
       }
     ]
   }
