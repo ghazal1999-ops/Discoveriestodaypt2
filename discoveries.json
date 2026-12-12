@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "last_updated": "2026-12-11 11:54 UTC",
+  "date": "2026-12-12",
+  "last_updated": "2026-12-12 12:06 UTC",
   "categories": {
     "science": [
       {
@@ -48,29 +48,18 @@
         "impact": 5
       },
       {
-        "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-        "summary": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
+        "title": "Ultra-Fast Laser Breakthrough Could Transform Microchip Manufacturing",
+        "summary": "Scientists have demonstrated a new laser-based technique that can reshape materials with remarkable precision. A single laser pulse lasting just 30 femtoseconds can carve a precisely controlled microscopic crater into silicon. An international team of physicists has demonstrated that extreme-ultraviolet light can remov",
         "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 09 Dec 2026 22:10:07 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/pyroclastic-flow-deep-sea.webp",
-        "impact": 4
+        "source": "scitechdaily.com",
+        "journal": "scitechdaily.com",
+        "published_at": "Fri, 11 Dec 2026 20:56:12 +0000",
+        "source_url": "https://scitechdaily.com/ultra-fast-laser-breakthrough-could-transform-microchip-manufacturing/",
+        "image_url": "https://picsum.photos/seed/sciencefallback/1200/800",
+        "impact": 5
       }
     ],
     "tech": [
-      {
-        "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-        "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-        "category": "Tech",
-        "source": "wired.com",
-        "journal": "wired.com",
-        "published_at": "Thu, 10 Dec 2026 08:00:00 +0000",
-        "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-        "image_url": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/191:100/w_1280,c_limit/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
-        "impact": 4
-      },
       {
         "title": "Four not-quite-breakthroughs that will shape 2027",
         "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will",
@@ -83,14 +72,14 @@
         "impact": 4
       },
       {
-        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Wed, 09 Dec 2026 21:15:28 +0000",
-        "source_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Sat, 12 Dec 2026 00:11:21 +0000",
+        "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
         "impact": 3
       },
       {
@@ -114,20 +103,20 @@
         "source_url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
         "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
         "impact": 3
+      },
+      {
+        "title": "Matic is making a robot with arms",
+        "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a [&#8230;]",
+        "category": "Tech",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-11T15:46:00-05:00",
+        "source_url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0%2C2.748816834397%2C100%2C94.502366331206&w=1200",
+        "impact": 3
       }
     ],
     "medicine": [
-      {
-        "title": "Biopsies detect significant prostate cancer in roughly half of patients tested 18 months after focal therapy",
-        "summary": "New research from investigators at the UCLA Health Jonsson Comprehensive Cancer Center suggests that combining follow-up biopsies with clinical outcomes may provide a more complete picture of treatment effectiveness for men undergoing focal therapy, a less invasive treatment for prostate cancer that targets only the ca",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Thu, 10 Dec 2026 17:00:04 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-biopsies-significant-prostate-cancer-roughly.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/biopsies-and-patient-o.jpg",
-        "impact": 5
-      },
       {
         "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
         "summary": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore",
@@ -140,36 +129,47 @@
         "impact": 5
       },
       {
-        "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-        "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented",
+        "title": "The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials",
+        "summary": "Not long after having a ministroke, Sean Terwilliger first noticed that he was having some memory problems. It would take over four years and visits with several doctors before he was finally given a cognitive screening, which he narrowly failed.",
         "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 09 Dec 2026 20:15:44 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/woman-face-close-up-surprise-worry-fear.webp",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 11 Dec 2026 23:00:02 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/alzheimers.jpg",
         "impact": 4
       },
       {
-        "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
-        "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound healing by removing these dysfunctional cells and activating the sk",
+        "title": "Routine HIV care can also help patients manage high blood pressure",
+        "summary": "In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.",
         "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 09 Dec 2026 04:46:59 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/anti-aging-beauty-skincare-face.webp",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 11 Dec 2026 21:00:03 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-lagosnigeria.jpg",
         "impact": 4
       },
       {
-        "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-        "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+        "title": "Q&A: Researcher discusses statistical methods for studying what health data cannot show directly",
+        "summary": "In a new thesis from Karolinska Institutet, statistical methods have been developed for health data in which important parts of the disease process are never observed directly, such as when a cancer starts, and in which what gets recorded depends on earlier test results. The methods were applied to data from PSA testin",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Fri, 11 Dec 2026 14:40:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-qa-discusses-statistical-methods-health.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/health-data-1.jpg",
+        "impact": 4
+      },
+      {
+        "title": "A simple pill could dramatically improve recovery after a stroke",
+        "summary": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.",
         "category": "Medicine",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Mon, 07 Dec 2026 19:25:16 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/prashant-jain-examines-crystal-structure-of-kinase-complex.webp",
+        "published_at": "Fri, 11 Dec 2026 07:20:30 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/man-headache-brain-stroke.webp",
         "impact": 4
       }
     ],
@@ -208,14 +208,14 @@
         "impact": 4
       },
       {
-        "title": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?",
-        "summary": "Unlike other recent AI proofs, this one has been unpacked by human experts. The implications, one mathematician said, are “staggering.” The post AI Proved the Quasi-Riemann Hypothesis. What Happens Now? first appeared on Quanta Magazine",
+        "title": "The AI Avalanche Continues to Sweep Over Math",
+        "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
         "category": "Mathematics",
         "source": "quantamagazine.org",
         "journal": "quantamagazine.org",
-        "published_at": "Mon, 19 Oct 2026 15:40:26 +0000",
-        "source_url": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
-        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/10/ReimannAI-crEmilyBuder_GuanHueiWu-Social.jpg",
+        "published_at": "Fri, 11 Dec 2026 16:15:03 +0000",
+        "source_url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
         "impact": 3
       },
       {
@@ -232,36 +232,25 @@
     ],
     "space": [
       {
-        "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-        "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping",
+        "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+        "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Thu, 10 Dec 2026 16:30:00 +0000",
-        "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 11 Dec 2026 21:01:24 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/nJphYzY8HF76Ee7eBRWGx6-1920-80.png",
         "impact": 4
       },
       {
-        "title": "Replica Spacesuit at Embassy of Italy",
-        "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#",
+        "title": "SpaceX launches mysterious US spy satellite to orbit from California",
+        "summary": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Thu, 10 Dec 2026 16:12:40 +0000",
-        "source_url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-        "impact": 4
-      },
-      {
-        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Tr",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Wed, 09 Dec 2026 21:58:09 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 11 Dec 2026 14:21:20 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/AghnDqrPdkwRXgXCFcCiy5-1920-80.jpg",
         "impact": 4
       },
       {
@@ -285,18 +274,29 @@
         "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
         "image_url": "https://cdn.mos.cms.futurecdn.net/XSFinYL8EUbVn7vAnd8ETF-1920-80.jpg",
         "impact": 4
+      },
+      {
+        "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
+        "summary": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 11 Dec 2026 15:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/JJvkU2yC3x3PsMuRQRuHB8-1920-80.png",
+        "impact": 4
       }
     ],
     "astronomy": [
       {
-        "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
-        "summary": "NASA has successfully demonstrated the Coronagraphic Instrument on the Nancy Grace Roman Space Telescope. They tested the CGI on the nearby bright star Beta Carinae. The instrument blocked out 99.9999% of the star's light, an indication of its power and the dim exoplanets it will reveal in its science observations.",
+        "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
+        "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
         "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Tue, 08 Dec 2026 17:44:25 +0000",
-        "source_url": "https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power",
-        "image_url": "https://www.universetoday.com/article_images/Roman_BeautyPass2026-med_20261208_172524.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 11 Dec 2026 15:00:00 +0000",
+        "source_url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ZfSgjZJ6DDpAqUiJXqRU6f-1920-80.jpg",
         "impact": 4
       },
       {
@@ -311,14 +311,14 @@
         "impact": 4
       },
       {
-        "title": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
-        "summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions. Quite how they get there has been something of a mystery, one which may now be solved.",
+        "title": "The Roman's Detailed View of a Changing Galaxy",
+        "summary": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, prove",
         "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Tue, 08 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/7XkEDJVaeFuy7e6BH3DPbG-1920-80.png",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Fri, 11 Dec 2026 17:09:18 +0000",
+        "source_url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+        "image_url": "https://www.universetoday.com/article_images/Roman_Fornax_A_20261211_165940.jpg",
         "impact": 4
       },
       {
@@ -346,26 +346,15 @@
     ],
     "architecture": [
       {
-        "title": "Heyligenstaedt Business Park / Snøhetta + Studio AW",
-        "summary": "Where machine tools were once manufactured, a new lively urban quarter in Gießen now welcomes visitors. On the site of the former Heyligenstaedt machine tool factory, Snøhetta has developed an urban quarter featuring office and retail space, a hotel and restaurants, residential flats, and facilities for sport and healt",
+        "title": "Lantern House / Leckie Studio Architecture + Design",
+        "summary": "The house stands in quiet conversation with its surroundings — a measured presence beneath a canopy of mature oak street trees. It is an architecture of restraint, one that listens rather than imposes: to the rhythm of filtered light, to the play of shadow on stucco walls, to air drifting between volumes. Set on a gene",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Thu, 10 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
-        "image_url": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/large_jpg/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
-        "impact": 5
-      },
-      {
-        "title": "THIS. / Powerhouse Company",
-        "summary": "Five buildings, five architectural characters, and a lively new addition to Amsterdam-Noord's waterfront. Part of the wider redevelopment of Buiksloterham, THIS. brings together 217 homes, including 76 social rental apartments, and contemporary offices. Central to the design are two complementary landscapes by DELVA La",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Thu, 10 Dec 2026 07:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189982/this-powerhouse-company",
-        "image_url": "https://images.adsttc.com/media/images/6b18/4fb8/205a/8d68/2046/adf5/large_jpg/this-powerhouse-company_5.jpg?1796755395",
-        "impact": 5
+        "published_at": "Fri, 11 Dec 2026 12:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190121/lantern-house-leckie-studio-architecture-plus-design",
+        "image_url": "https://images.adsttc.com/media/images/6b1a/f537/1c13/4b00/01b8/9dbe/large_jpg/02_-_Lantern_House_South_Elevation_copy.jpg?1796929104",
+        "impact": 4
       },
       {
         "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
@@ -375,7 +364,7 @@
         "journal": "dezeen.com",
         "published_at": "Wed, 02 Dec 2026 11:00:00 +0000",
         "source_url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_1.jpg",
+        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
         "impact": 4
       },
       {
@@ -390,27 +379,38 @@
         "impact": 4
       },
       {
-        "title": "The Brazilian Pavilion Explores Craft, Memory, and National Identity at the 2027 Venice Architecture Biennale",
-        "summary": "Architects Naia Alban Suarez, João Carlos Ferreira, and Pedro Alban Calmon will serve as curators of the Brazilian Pavilion at the 20th International Architecture Exhibition – La Biennale di Venezia. The Brazilian exhibition project is a direct response to Wang Shu and Lu Wenyu's theme for the Biennale, \"Do Architectur",
+        "title": "Arce Apartment / Fallone Studio",
+        "summary": "With open views over Boulevard Chenaut and surrounded by the urban greenery of Cañitas, Departamento Arce reimagines a conventional corner apartment as a fluid home shaped by light, outlook and its owner's way of living. The design brings together the energy of the city and a more intimate, sensory atmosphere, allowing",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Fri, 11 Dec 2026 05:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale",
-        "image_url": "https://images.adsttc.com/media/images/6b1b/76b3/205a/8d20/e151/48f1/large_jpg/brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale_4.jpg?1796961977",
+        "published_at": "Fri, 11 Dec 2026 19:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189843/arce-apartment-fallone-studio",
+        "image_url": "https://images.adsttc.com/media/images/6b15/666f/1c13/4b00/01b8/7f9f/large_jpg/ALB_5758.jpg?1796564632",
+        "impact": 4
+      },
+      {
+        "title": "Frank Gehry's Last Major Building: Guggenheim Abu Dhabi Opens to the Public",
+        "summary": "Guggenheim Abu Dhabi opened to the public on December 11, 2026, on Saadiyat Island, twenty years after the project was first announced. Designed by the late Frank Gehry, the museum becomes the fourth institution in the Guggenheim's global network, joining New York, Venice, and Bilbao, and the largest of the four. Sheik",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Fri, 11 Dec 2026 07:15:00 +0000",
+        "source_url": "https://www.archdaily.com/1190161/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public",
+        "image_url": "https://images.adsttc.com/media/images/6b1b/f58e/205a/8d51/d588/74e6/large_jpg/frank-gehrys-last-major-building-guggenheim-abu-dhabi-opens-to-the-public_15.jpg?1796994490",
         "impact": 4
       }
     ],
     "construction": [
       {
-        "title": "Black Country engineering firm secures major nuclear order",
-        "summary": "Brierley Hill-based Banelec has secured an order to supply 300 power distribution units, marking a significant commercial breakthrough for the family-owned electrical engineering business. The post Black Country engineering firm secures major nuclear order appeared first on New Civil Engineer.",
+        "title": "Walbridge targets data center construction training with new center",
+        "summary": "The new, 13,000-square-foot Safety &amp; Quality Center in Saline, Michigan, will combine classroom training with hands-on practical education as the industry seeks more workers on data center projects.",
         "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Thu, 10 Dec 2026 09:26:38 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/black-country-engineering-firm-secures-major-nuclear-order-10-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Banelec-Secures-Major-Nuclear-Industry-Contract-Dirctors-Dean-and-Jennie-Banner-560x315.jpg",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Fri, 11 Dec 2026 15:38:08 -0500",
+        "source_url": "https://www.constructiondive.com/news/walbridge-data-center-construction-training-center/877146/",
+        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
         "impact": 4
       },
       {
@@ -436,25 +436,25 @@
         "impact": 4
       },
       {
-        "title": "Passion, innovation led Clayco Sports execs to launch stadium build team",
-        "summary": "President Bob Hart and Design Lead Dan Meis say they see an opening for innovation in the stadium construction market, as the builds anchor large entertainment districts.",
+        "title": "Winvic appointed to deliver Hauxton Park & Ride as major Cambridge road and bridge works planned",
+        "summary": "Winvic Construction has been appointed to deliver a new multimodal Park &amp; Ride facility south-west of Cambridge, with construction scheduled to begin in January 2027. The post Winvic appointed to deliver Hauxton Park &#038; Ride as major Cambridge road and bridge works planned appeared first on New Civil Engineer.",
         "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Thu, 10 Dec 2026 10:00:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/passion-innovation-clayco-sports-launch-stadium-build-team/876931/",
-        "image_url": "https://imgproxy.divecdn.com/PGfq_6e3HLa4TqteZoER4-CKsCNQbHTTWTrHD3aFXRw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxMzE0OTE2LmpwZw==.webp",
-        "impact": 3
+        "source": "newcivilengineer.com",
+        "journal": "newcivilengineer.com",
+        "published_at": "Fri, 11 Dec 2026 14:13:19 +0000",
+        "source_url": "https://www.newcivilengineer.com/latest/winvic-appointed-to-deliver-hauxton-park-ride-as-major-cambridge-road-and-bridge-works-planned-11-12-2026/",
+        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Hauxton-Park-Ride-CGI-560x315.jpg",
+        "impact": 4
       },
       {
-        "title": "DPR robotics lead on how to build a ‘trust muscle’ with jobsite teams",
-        "summary": "Tyler Williams uses his trade experience to bridge the gap between site teams and the office.",
+        "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
+        "summary": "Firms at a June job fair event for the project included Ames Construction, Kiewit, Apex, Rettew and Thrasher.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Wed, 09 Dec 2026 14:26:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/dpr-robotics-lead-build-trust-muscle-tech-ai-hype/876843/",
-        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
+        "published_at": "Fri, 11 Dec 2026 16:12:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
+        "image_url": "https://imgproxy.divecdn.com/ZJ4dDC_f2EhVEWYHWm4ahNyPz_JrLCUBTbvwNegkFWc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS82YTgyZjdjYTIzZTk3YzYzNzFiYmY3MDFfZTI1ZDY2MmEzODhlZmFlZTVjNWNhMzVjZDZkYTNmMWFfc3BsaXRfMi0xLTIuanBn.webp",
         "impact": 3
       }
     ],
@@ -465,7 +465,7 @@
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
         "source_url": "https://arxiv.org/abs/2612.15908",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
@@ -476,7 +476,7 @@
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
         "source_url": "https://arxiv.org/abs/2612.15898",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
@@ -487,7 +487,7 @@
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
         "source_url": "https://arxiv.org/abs/2612.16120",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
@@ -498,7 +498,7 @@
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
         "source_url": "https://arxiv.org/abs/2612.16239",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
@@ -509,7 +509,7 @@
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+        "published_at": "Sat, 12 Dec 2026 00:00:00 -0500",
         "source_url": "https://arxiv.org/abs/2612.16576",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
