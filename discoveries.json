@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "last_updated": "2026-12-13 09:54 UTC",
+  "date": "2026-12-14",
+  "last_updated": "2026-12-14 10:25 UTC",
   "categories": {
     "science": [
       {
@@ -26,14 +26,14 @@
         "impact": 5
       },
       {
-        "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-        "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbule",
+        "title": "Scientists capture the first moments of electron motion in liquids",
+        "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths o",
         "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 05 Dec 2026 16:29:51 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+        "source": "phys.org",
+        "journal": "phys.org",
+        "published_at": "Sun, 13 Dec 2026 17:40:02 EST",
+        "source_url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
         "impact": 5
       },
       {
@@ -61,6 +61,28 @@
     ],
     "tech": [
       {
+        "title": "Boox’s Picco takes the tiny e-reader crown",
+        "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with Xteink’s e-readers by trading Android for simplified software that focuses on reading instead of try",
+        "category": "Tech",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-13T10:00:00-05:00",
+        "source_url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "impact": 4
+      },
+      {
+        "title": "In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question",
+        "summary": "“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”",
+        "category": "Tech",
+        "source": "wired.com",
+        "journal": "wired.com",
+        "published_at": "Sun, 13 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/",
+        "image_url": "https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/191:100/w_1280,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg",
+        "impact": 4
+      },
+      {
         "title": "Four not-quite-breakthroughs that will shape 2027",
         "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will",
         "category": "Tech",
@@ -72,6 +94,17 @@
         "impact": 4
       },
       {
+        "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+        "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Sun, 13 Dec 2026 18:46:34 +0000",
+        "source_url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+        "impact": 3
+      },
+      {
         "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
         "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
         "category": "Tech",
@@ -80,39 +113,6 @@
         "published_at": "Sat, 12 Dec 2026 18:06:17 +0000",
         "source_url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
         "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-headlight.jpg?resize=1200,799",
-        "impact": 3
-      },
-      {
-        "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-        "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sat, 12 Dec 2026 16:12:00 +0000",
-        "source_url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/SkylightBuddy.png?w=1200",
-        "impact": 3
-      },
-      {
-        "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sat, 12 Dec 2026 00:11:21 +0000",
-        "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200,675",
-        "impact": 3
-      },
-      {
-        "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-        "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the [&#8230;]",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-12T09:00:00-05:00",
-        "source_url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0%2C10.751163467132%2C100%2C78.497673065736&w=1200",
         "impact": 3
       }
     ],
@@ -265,14 +265,14 @@
         "impact": 4
       },
       {
-        "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet",
-        "summary": "After more than 25 years in orbit around the Red Planet, NASA's Mars Odyssey orbiter has officially ended its mission due to hardware malfunctions.",
+        "title": "SpaceX launches classified Space Force mission from California (photos)",
+        "summary": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Wed, 09 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/XSFinYL8EUbVn7vAnd8ETF-1920-80.jpg",
+        "published_at": "Mon, 14 Dec 2026 04:25:23 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/xVZauqRA4BhzrqTyhsJMrL-1920-80.jpg",
         "impact": 4
       },
       {
@@ -346,6 +346,39 @@
     ],
     "architecture": [
       {
+        "title": "HK’s House / TRAN TRUNG Architects",
+        "summary": "Ho Chi Minh City is undergoing rapid urbanization, characterized by increasing building density and the gradual reduction of spaces dedicated to nature. In this context, the project is conceived as a breathing space within the urban fabric, where people, architecture, and the local climate are brought into harmonious c",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sun, 13 Dec 2026 21:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189537/hks-house-tran-trung-architects",
+        "image_url": "https://images.adsttc.com/media/images/6b0e/e29b/3a16/4b00/0109/3e09/large_jpg/quang_tran__5_.jpg?1796137692",
+        "impact": 4
+      },
+      {
+        "title": "Sunset Apartment / Atelier d'Architecture Gardera-Pastre",
+        "summary": "Located at the foot of the cliffs overlooking Biarritz's Côte des Basques, Sunset is the renovation of a 57-square-metre apartment within a building dating back to the early 1970s. Originally designed to accommodate both private residences and a hotel, the building is closely associated with the history of Biarritz's s",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sun, 13 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre",
+        "image_url": "https://images.adsttc.com/media/images/6b11/914e/1c13/4b00/01b8/776f/large_jpg/_MG_0410-HD__emmymartens.jpg?1796313491",
+        "impact": 4
+      },
+      {
+        "title": "Floating Futures: 5 Projects Turning Waterways into Civic Platforms",
+        "summary": "In much of modern planning, water has often been treated as a boundary to be contained or pushed back. In recent decades, some projects have begun to approach it differently. Projects like the Cheongye stream restoration in Seoul, the planned overflows of Singapore, or even earlier examples like the demolition of the E",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sun, 13 Dec 2026 07:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189384/floating-futures-5-projects-turning-waterways-into-civic-platforms",
+        "image_url": "https://images.adsttc.com/media/images/6b0b/20dd/098c/a801/8ad3/4568/large_jpg/floating-futures-5-projects-turning-waterways-into-civic-platforms_8.jpg?1795891430",
+        "impact": 4
+      },
+      {
         "title": "Oborishte 26 / NiMa Design",
         "summary": "Sofia-based studio NiMa Design has completed Oborishte 26, a brick-clad residential building whose load-bearing façade allows for column-free interiors in the Bulgarian capital's historic centre. Built on the site of a demolished Socialist-era Brutalist structure, the project received a 2026 Architecture MasterPrize in",
         "category": "Architecture",
@@ -365,39 +398,6 @@
         "published_at": "Sat, 12 Dec 2026 07:30:00 +0000",
         "source_url": "https://www.archdaily.com/1189380/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakhstans-identity",
         "image_url": "https://images.adsttc.com/media/images/6b10/261b/85f0/4701/8a3d/c228/large_jpg/from-moscows-plans-to-fosters-renderings-a-century-of-outsourced-kazakh-identity_13.jpg?1796220496",
-        "impact": 4
-      },
-      {
-        "title": "Lantern House / Leckie Studio Architecture + Design",
-        "summary": "The house stands in quiet conversation with its surroundings — a measured presence beneath a canopy of mature oak street trees. It is an architecture of restraint, one that listens rather than imposes: to the rhythm of filtered light, to the play of shadow on stucco walls, to air drifting between volumes. Set on a gene",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Fri, 11 Dec 2026 12:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190121/lantern-house-leckie-studio-architecture-plus-design",
-        "image_url": "https://images.adsttc.com/media/images/6b1a/f537/1c13/4b00/01b8/9dbe/large_jpg/02_-_Lantern_House_South_Elevation_copy.jpg?1796929104",
-        "impact": 4
-      },
-      {
-        "title": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
-        "summary": "Architecture studio Herzog &#038; de Meuron has revealed plans to add two wood-clad wings to a 1910s building, which will form the Grand Hotel Sonnenhof in the Swiss Alps. The post Herzog &amp; de Meuron unveils design for Alpine hotel with chalet-inspired wings appeared first on Dezeen.",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Wed, 02 Dec 2026 11:00:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-hero_dezeen_2364_col_1.jpg",
-        "impact": 4
-      },
-      {
-        "title": "not a simple coffee table book, built99 gathers indian architecture practices into a curated permanent archive",
-        "summary": "bound in soft-touch charcoal boards with copper foil details, the 120-page built99 hardcover edition documents how 99 architecture studios across india shape buildings through regional craft and ecological restraint. The post not a simple coffee table book, built99 gathers indian architecture practices into a curated p",
-        "category": "Architecture",
-        "source": "designboom.com",
-        "journal": "designboom.com",
-        "published_at": "Wed, 09 Dec 2026 11:00:05 +0000",
-        "source_url": "https://www.designboom.com/architecture/built99-coffee-table-book-indian-architecture/",
-        "image_url": "https://www.designboom.com/twitterimages/uploads/2026/12/built99-coffee-table-book-designboom-1200.jpg",
         "impact": 4
       }
     ],
@@ -447,72 +447,72 @@
         "impact": 4
       },
       {
-        "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
-        "summary": "Firms at a June job fair event for the project included Ames Construction, Kiewit, Apex, Rettew and Thrasher.",
+        "title": "Building smarter: How Horrocks combines GIS and CIMS to transform construction management",
+        "summary": "See how Horrocks uses GIS and CIMS to build a smarter approach to construction management.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Fri, 11 Dec 2026 16:12:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
-        "image_url": "https://imgproxy.divecdn.com/ZJ4dDC_f2EhVEWYHWm4ahNyPz_JrLCUBTbvwNegkFWc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS82YTgyZjdjYTIzZTk3YzYzNzFiYmY3MDFfZTI1ZDY2MmEzODhlZmFlZTVjNWNhMzVjZDZkYTNmMWFfc3BsaXRfMi0xLTIuanBn.webp",
+        "published_at": "Mon, 14 Dec 2026 05:00:00 -0500",
+        "source_url": "https://www.constructiondive.com/spons/building-smarter-how-horrocks-combines-gis-and-cims-to-transform-construct/876240/",
+        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesi",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
-        "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.17405",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "title": "When Should Agents Build Reusable Tools?",
+        "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reus",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Tue, 08 Dec 2026 05:00:00 GMT",
-        "source_url": "https://openai.com/index/millennium-expands-openai-access",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.17463",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "The demand for frontier intelligence",
-        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+        "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these envir",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.17495",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Momentic builds software tests that adapt as products change",
-        "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+        "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+        "summary": "arXiv:2612.17689v1 Announce Type: new Abstract: Accurate 3D RNA structural models are vital for understanding biological function and designing RNA-targeting therapeutics. However, traditional biophysical approaches such as X-ray crystallography, NMR, and cryo-EM remain technically challenging and time-consuming, leavi",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/momentic",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.17689",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+        "summary": "arXiv:2612.17804v1 Announce Type: new Abstract: Enterprise LLM deployment is evolving from single-model chatbots to multi-component agent fleets, but the literature that could guide this transition is split into two camps that rarely talk to each other. Architecture papers propose idealized target-state blueprints; ind",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/netomi-2026",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 14 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.17804",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       }
     ]
   }
