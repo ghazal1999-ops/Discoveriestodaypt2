@@ -1,8 +1,19 @@
 {
-  "date": "2026-12-16",
-  "last_updated": "2026-12-16 10:04 UTC",
+  "date": "2026-12-17",
+  "last_updated": "2026-12-17 02:59 UTC",
   "categories": {
     "science": [
+      {
+        "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+        "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 16 Dec 2026 06:12:40 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
+        "impact": 5
+      },
       {
         "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
         "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
@@ -26,36 +37,25 @@
         "impact": 5
       },
       {
-        "title": "A popular superfood could help fight vitamin B12 deficiency",
-        "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
+        "title": "A Tiny Crystal Breakthrough Could Unlock a New Generation of Semiconductors",
+        "summary": "Scientists have found a way to make light sensors more reliable that could also help turn carbon dioxide into sustainable fuel. A li Consider bismuth oxyiodide, a member of an emerging family of semiconductors called chalcohalides. These materials can form crystals made up of layers so thin that scientists describe the",
         "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 10 Dec 2026 06:35:19 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/vitamin-b12-chemical-formula.webp",
+        "source": "scitechdaily.com",
+        "journal": "scitechdaily.com",
+        "published_at": "Thu, 17 Dec 2026 00:41:40 +0000",
+        "source_url": "https://scitechdaily.com/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/",
+        "image_url": "https://scitechdaily.com/images/Clean-Room-Dust-Protection-Holding-Microprocessor-Computer-Chip-777x518.jpg",
         "impact": 5
       },
       {
-        "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-        "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to match current evidence ",
+        "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+        "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may ha",
         "category": "Science",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Mon, 14 Dec 2026 21:53:57 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/chemistry-textbooks-need-rewriting.webp",
-        "impact": 4
-      },
-      {
-        "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-        "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Tue, 15 Dec 2026 19:19:24 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/roman-beta-carina.webp",
+        "published_at": "Wed, 16 Dec 2026 07:38:32 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
         "impact": 4
       }
     ],
@@ -83,40 +83,62 @@
         "impact": 4
       },
       {
-        "title": "Four not-quite-breakthroughs that will shape 2027",
-        "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will",
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
         "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Fri, 11 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/missed2a.jpg?resize=1200,600",
-        "impact": 4
-      },
-      {
-        "title": "Will a cuter robot get physical AI into homes faster?",
-        "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Tue, 15 Dec 2026 20:28:45 +0000",
-        "source_url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Wed, 16 Dec 2026 15:14:56 +0000",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
         "impact": 3
       },
       {
-        "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-        "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+        "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
         "category": "Tech",
         "source": "techcrunch.com",
         "journal": "techcrunch.com",
-        "published_at": "Tue, 15 Dec 2026 17:25:56 +0000",
-        "source_url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2024/04/GettyImages-1387689268.jpg?resize=1200,800",
+        "published_at": "Wed, 16 Dec 2026 22:30:49 +0000",
+        "source_url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
+        "impact": 3
+      },
+      {
+        "title": "Muse arrives on Meta AI glasses in the US",
+        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Wed, 16 Dec 2026 20:38:07 +0000",
+        "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
         "impact": 3
       }
     ],
     "medicine": [
+      {
+        "title": "England's health atlas links more than 1,000 conditions to higher risk of COVID-19 death",
+        "summary": "A team of data scientists, NHS doctors and patients, led by University College London (UCL), has mapped how thousands of pre-existing diseases shaped people's risk of COVID-19, drawing on data from the entire population of England.",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 16 Dec 2026 18:30:11 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-england-health-atlas-links-conditions.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/pandemic-project-creat-1.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
+        "summary": "The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in patients with advanced HER2-mutant non-small cell lung cancer (NSCLC), according to research led by investigators at The University of Texas MD Anderson Cancer Center.",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 16 Dec 2026 17:00:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-therapy-durable-benefit-patients-her2.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/lung.jpg",
+        "impact": 4
+      },
       {
         "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
         "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just",
@@ -148,28 +170,6 @@
         "published_at": "Sat, 12 Dec 2026 21:00:44 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
-        "impact": 4
-      },
-      {
-        "title": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections",
-        "summary": "Tirzepatide (Mounjaro) may deliver remarkable health benefits beyond weight loss, with a large study linking the drug to substantially lower risks of cardiovascular complications and serious infections. Patients taking the medication had a 36% lower risk of infection-related hospitalization and a 60% lower risk of dyin",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 12 Dec 2026 08:52:12 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/mounjaro-weight-loss-pen-stomach-injection.webp",
-        "impact": 4
-      },
-      {
-        "title": "Scientists discover a hidden immune switch that could shut down gut inflammation",
-        "summary": "Researchers have discovered an unexpected immune mechanism that can suppress chronic gut inflammation by blocking, rather than activating, a key cellular signal. The breakthrough could unlock new treatment strategies for inflammatory bowel disease, food allergies, and other chronic inflammatory conditions.",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 12 Dec 2026 08:28:38 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/human-body-digestive-system-boost.webp",
         "impact": 4
       }
     ],
@@ -232,6 +232,17 @@
     ],
     "space": [
       {
+        "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+        "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 16 Dec 2026 18:25:37 +0000",
+        "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
         "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
         "category": "Space",
@@ -243,36 +254,25 @@
         "impact": 4
       },
       {
-        "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-        "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+        "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
+        "summary": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Fri, 11 Dec 2026 21:01:24 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/nJphYzY8HF76Ee7eBRWGx6-1920-80.png",
+        "published_at": "Wed, 16 Dec 2026 18:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/rvQbLW2KNxuqReNpTzhBXd-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "SpaceX launches mysterious US spy satellite to orbit from California (video)",
-        "summary": "SpaceX sent a classified mission for the U.S. National Reconnaissance Office to orbit today (Dec. 11), continuing a string of national security launches for the company.",
+        "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
+        "summary": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Fri, 11 Dec 2026 14:21:20 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-classified-spy-satellite-nrol-53",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/AghnDqrPdkwRXgXCFcCiy5-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "NASA Invites Media to Boeing’s Starliner Launch",
-        "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical pe",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Mon, 14 Dec 2026 21:57:22 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg",
+        "published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/BMVq9w3fG6m5zzzFvmqm9d-1920-80.jpg",
         "impact": 4
       },
       {
@@ -288,17 +288,6 @@
       }
     ],
     "astronomy": [
-      {
-        "title": "This next-gen ‘holographic’ 3D star projector took me on a journey to the far reaches of the universe, my full review",
-        "summary": "The Rossetta 3D Galaxy Star Projector trades laser stars and static images for spinning planets, colliding asteroids and swirling trips through space",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 11 Dec 2026 15:00:00 +0000",
-        "source_url": "https://www.space.com/stargazing/skywatching-kit/this-next-gen-holographic-3d-star-projector-took-me-on-a-journey-to-the-far-reaches-of-the-universe-my-full-review",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ZfSgjZJ6DDpAqUiJXqRU6f-1920-80.jpg",
-        "impact": 4
-      },
       {
         "title": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
         "summary": "How can astronomers explain an ancient galaxy that's stopped forming stars, yet still retains a large amount of star-forming gas? For now, they can't, other than to conclude that quenching mechanisms are more effiecient than thought,and that they were in place only 700 million years after the Big Bagn.",
@@ -333,18 +322,51 @@
         "impact": 4
       },
       {
-        "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
-        "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
+        "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+        "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
         "category": "Astronomy",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Tue, 15 Dec 2026 19:39:38 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ii6Tbyn3EFaYXTtnySpgLg-1920-80.jpg",
+        "published_at": "Wed, 16 Dec 2026 19:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/8YtHt2k9okeeMcDNPkMWkb-1920-80.png",
+        "impact": 4
+      },
+      {
+        "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+        "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Wed, 16 Dec 2026 18:25:37 +0000",
+        "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
         "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Full House / Leckie Studio Architecture + Design",
+        "summary": "Full House is a multi-generational housing typology developed in the city of Vancouver. While this particular project is a contextual response to the economic, social, and urban conditions of this specific place, urban centers across Canada are bearing witness to skyrocketing real estate prices across, and a general in",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Wed, 16 Dec 2026 12:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190120/full-house-leckie-studio-architecture-plus-design",
+        "image_url": "https://images.adsttc.com/media/images/6b21/f9bc/992e/6101/899e/a0c2/large_jpg/full-house-leckie-studio-architecture-plus-design_12.jpg?1797388746",
+        "impact": 4
+      },
+      {
+        "title": "The Year Ahead in Architecture and Design: Events to Watch in 2027",
+        "summary": "From exhibition halls and historic buildings to entire city districts, architecture and design will occupy a variety of settings throughout 2027. The international calendar brings together a wide range of events, from established design fairs and architecture biennials to smaller-scale exhibitions that place greater em",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Wed, 16 Dec 2026 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1190352/the-year-ahead-in-architecture-and-design-events-to-watch-in-2027",
+        "image_url": "https://images.adsttc.com/media/images/6b21/dfad/79c5/e801/8ad1/b309/large_jpg/the-year-ahead-in-architecture-and-design-events-to-watch-in-2027_14.jpg?1797382073",
+        "impact": 4
+      },
       {
         "title": "Different Cities, One Conversation: Notes from the Architecture Events of 2026",
         "summary": "Can architecture stay useful and comfortable without wasting resources or ignoring local realities? This was a recurring question throughout the architectural events, exhibitions, temporary installations, and public debates in 2026. This year's public discussions often moved away from standalone formal novelty toward h",
@@ -376,28 +398,6 @@
         "published_at": "Tue, 15 Dec 2026 07:30:00 +0000",
         "source_url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
         "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
-        "impact": 4
-      },
-      {
-        "title": "Watch Corstorphine & Wright's design process behind sculptural scooped office building",
-        "summary": "Architecture studio Corstorphine &#038; Wright explains how 3D-modelling software SketchUp helped them design the eye-catching gouge that curves across The Scoop office building in this video interview produced by Dezeen. The post Watch Corstorphine &amp; Wright&#039;s design process behind sculptural scooped office bu",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Wed, 16 Dec 2026 08:00:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/the-scoop-corstorphine-wright-trimble-sketchup-hero_dezeen_2364_col_0.jpg",
-        "impact": 4
-      },
-      {
-        "title": "HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics",
-        "summary": "Chinese architecture studio HCCH has designed a pavilion in suburban Chongqing, China, topped by foam tiles designed to look like floating rocks. The post HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics appeared first on Dezeen.",
-        "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Wed, 16 Dec 2026 06:00:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq.jpg",
         "impact": 4
       }
     ],
@@ -436,25 +436,25 @@
         "impact": 4
       },
       {
-        "title": "Avove begins first phase of £23M Northumbrian Water wastewater programme",
-        "summary": "Infrastructure services and engineering firm Avove has begun the first phase of Northumbrian Water’s £23M wastewater infrastructure improvement programme, which aims to increase network capacity, reduce storm overflow discharges and improve water quality. The post Avove begins first phase of £23M Northumbrian Water was",
-        "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Mon, 14 Dec 2026 16:33:53 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/avove-begins-first-phase-of-23m-northumbrian-water-wastewater-programme-14-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Avove_NWG_Cambois-2-560x315.jpeg",
-        "impact": 4
-      },
-      {
-        "title": "California earmarks $1B for transportation, braces for El Niño",
-        "summary": "Of the total funding, $616 million comes from the state&rsquo;s Senate Bill 1, while $170 million comes from the federal Infrastructure Investment and Jobs Act.",
+        "title": "Holman breaks into contech with investment in Dusty Robotics",
+        "summary": "The leasing and fleet management agreement represents a growing appetite among investors for physical artificial intelligence in the construction technology space.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Tue, 15 Dec 2026 13:25:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/california-earmarks-funds-transportation-roads-el-nino/885929/",
-        "image_url": "https://imgproxy.divecdn.com/IrA0loQKG21P9W5e_cnbe-R6lxpBSHTx13kDwjqorsc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MDI1ODM4LmpwZw==.webp",
+        "published_at": "Wed, 16 Dec 2026 11:43:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/holman-invests-dusty-robotics-fleet-management-ai/885967/",
+        "image_url": "https://imgproxy.divecdn.com/TM04ISsGVjNP9L2-cXQfxP6AySvmUH9gByO0aEs-jC4/g:nowe:0:299/c:2048:1157/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ob2xtYW5fZHVzdHlfcm9ib3RpY3MuanBlZw==.webp",
+        "impact": 3
+      },
+      {
+        "title": "Construction costs dropped in November from cheaper fuel",
+        "summary": "The AGC urged the Trump administration to negotiate trade with China and Canada at the G-20 Summit for more price relief following Tuesday&rsquo;s producer price index report.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Wed, 16 Dec 2026 09:07:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/construction-costs-dropped-november-cheaper-fuel/886000/",
+        "image_url": "https://imgproxy.divecdn.com/GXbtINMMh2cDuTqHodepF6Aoa2llXE5_Pe7Mb1-gb50/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA1ODk3LmpwZw==.webp",
         "impact": 3
       }
     ],
