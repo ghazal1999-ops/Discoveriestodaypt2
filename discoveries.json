@@ -1,8 +1,30 @@
 {
-  "date": "2026-12-17",
-  "last_updated": "2026-12-17 02:59 UTC",
+  "date": "2026-12-18",
+  "last_updated": "2026-12-18 01:55 UTC",
   "categories": {
     "science": [
+      {
+        "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+        "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 16 Dec 2026 21:04:31 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/cave-pigment-sampling-in-tebellin-spain.webp",
+        "impact": 5
+      },
+      {
+        "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+        "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 17 Dec 2026 00:50:58 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
+        "impact": 5
+      },
       {
         "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
         "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
@@ -35,40 +57,29 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/newborn-mouse-ovary-3d-reconstruction.webp",
         "impact": 5
-      },
-      {
-        "title": "A Tiny Crystal Breakthrough Could Unlock a New Generation of Semiconductors",
-        "summary": "Scientists have found a way to make light sensors more reliable that could also help turn carbon dioxide into sustainable fuel. A li Consider bismuth oxyiodide, a member of an emerging family of semiconductors called chalcohalides. These materials can form crystals made up of layers so thin that scientists describe the",
-        "category": "Science",
-        "source": "scitechdaily.com",
-        "journal": "scitechdaily.com",
-        "published_at": "Thu, 17 Dec 2026 00:41:40 +0000",
-        "source_url": "https://scitechdaily.com/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/",
-        "image_url": "https://scitechdaily.com/images/Clean-Room-Dust-Protection-Holding-Microprocessor-Computer-Chip-777x518.jpg",
-        "impact": 5
-      },
-      {
-        "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-        "summary": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may ha",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 16 Dec 2026 07:38:32 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
-        "impact": 4
       }
     ],
     "tech": [
       {
-        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startu",
+        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
         "category": "Tech",
-        "source": "technologyreview.com",
-        "journal": "technologyreview.com",
-        "published_at": "Mon, 14 Dec 2026 13:10:00 +0000",
-        "source_url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Thu, 17 Dec 2026 19:55:41 +0000",
+        "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+        "impact": 4
+      },
+      {
+        "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+        "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Thu, 17 Dec 2026 17:00:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
         "impact": 4
       },
       {
@@ -83,60 +94,60 @@
         "impact": 4
       },
       {
-        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+        "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
         "category": "Tech",
         "source": "arstechnica.com",
         "journal": "arstechnica.com",
-        "published_at": "Wed, 16 Dec 2026 15:14:56 +0000",
-        "source_url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg",
+        "published_at": "Thu, 17 Dec 2026 19:18:22 +0000",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
         "impact": 3
       },
       {
-        "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-        "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+        "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+        "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Wed, 16 Dec 2026 22:30:49 +0000",
-        "source_url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801",
-        "impact": 3
-      },
-      {
-        "title": "Muse arrives on Meta AI glasses in the US",
-        "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Wed, 16 Dec 2026 20:38:07 +0000",
-        "source_url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Thu, 17 Dec 2026 16:51:38 +0000",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "England's health atlas links more than 1,000 conditions to higher risk of COVID-19 death",
-        "summary": "A team of data scientists, NHS doctors and patients, led by University College London (UCL), has mapped how thousands of pre-existing diseases shaped people's risk of COVID-19, drawing on data from the entire population of England.",
+        "title": "AI system allows hospitals to share data on drug repurposing studies",
+        "summary": "A unique AI-powered framework developed by Penn Medicine researchers allows scientists to use data from multiple health systems to mimic clinical trials without sharing private patient information or recruiting new patients. In a test of the system, the researchers were able to identify several medications that could p",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Wed, 16 Dec 2026 18:30:11 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-england-health-atlas-links-conditions.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/pandemic-project-creat-1.jpg",
+        "published_at": "Thu, 17 Dec 2026 14:40:04 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2023/medication.jpg",
+        "impact": 5
+      },
+      {
+        "title": "Higher urine albumin-to-creatinine ratios within normal range linked to increased mortality, MACE",
+        "summary": "Higher urine albumin-to-creatinine ratios (ACRs) within the normal range are associated with increased risks for all-cause mortality, major adverse cardiovascular events (MACE), and kidney replacement therapy (KRT) in patients with chronic kidney disease (CKD), according to a study published online Dec. 10 in JAMA Netw",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Thu, 17 Dec 2026 19:00:01 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-higher-urine-albumin-creatinine-ratios.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/higher-urine-albumin-t.jpg",
         "impact": 4
       },
       {
-        "title": "Targeted therapy provides durable benefit for patients with HER2-mutant lung cancer",
-        "summary": "The oral targeted therapy sevabertinib produced durable responses and prolonged disease control in patients with advanced HER2-mutant non-small cell lung cancer (NSCLC), according to research led by investigators at The University of Texas MD Anderson Cancer Center.",
+        "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+        "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
         "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Wed, 16 Dec 2026 17:00:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-therapy-durable-benefit-patients-her2.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/lung.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 17 Dec 2026 07:58:10 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
         "impact": 4
       },
       {
@@ -159,17 +170,6 @@
         "published_at": "Sun, 13 Dec 2026 08:25:51 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/mounjaro-ozempic-wegovy-pens.webp",
-        "impact": 4
-      },
-      {
-        "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-        "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 12 Dec 2026 21:00:44 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
         "impact": 4
       }
     ],
@@ -232,6 +232,50 @@
     ],
     "space": [
       {
+        "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+        "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been m",
+        "category": "Space",
+        "source": "science.nasa.gov",
+        "journal": "science.nasa.gov",
+        "published_at": "Thu, 17 Dec 2026 22:05:52 +0000",
+        "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&h=1024&fit=clip",
+        "impact": 5
+      },
+      {
+        "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+        "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Thu, 17 Dec 2026 23:11:51 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg",
+        "impact": 4
+      },
+      {
+        "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+        "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Thu, 17 Dec 2026 16:52:46 +0000",
+        "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/geology-utilization-terrain-type-3.png",
+        "impact": 4
+      },
+      {
+        "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
+        "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Thu, 17 Dec 2026 06:38:48 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
         "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
         "category": "Space",
@@ -240,50 +284,6 @@
         "published_at": "Wed, 16 Dec 2026 18:25:37 +0000",
         "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
         "image_url": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth",
-        "summary": "SpaceX didn't launch a single Starlink mission with its Falcon 9 rocket in November, the first time such a drought had occurred since November 2022.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/vVPBTPKTjmie2aAMpn87Gj-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "'War in space is not inevitable' despite weapons in orbit, head of US Space Command says",
-        "summary": "The final frontier is becoming increasingly contested, as the U.S., China and Russia ramp up their off-Earth capabilities. But a space war is not inevitable, said the head of U.S. Space Command.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Wed, 16 Dec 2026 18:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/satellites/war-in-space-is-not-inevitable-despite-weapons-in-orbit-head-of-us-space-command-says",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/rvQbLW2KNxuqReNpTzhBXd-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Building blocks of life found in asteroid samples NASA returned to Earth: 'This may be the biggest discovery of the mission'",
-        "summary": "New studies of asteroid samples brought to Earth by NASA's OSIRIS-REx mission uncover crucial, life-friendly phosphorus compounds that formed naturally in space.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/BMVq9w3fG6m5zzzFvmqm9d-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-        "summary": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Tue, 15 Dec 2026 22:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/eUojHP2y5Qd8ycHnxj8dsh-1920-80.png",
         "impact": 4
       }
     ],
@@ -300,25 +300,14 @@
         "impact": 4
       },
       {
-        "title": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
-        "summary": "The role of artificial intelligence (AI) in astronomy and planetary science has drastically increased in the last few years, including for data analysis, spacecraft and telescope automation, image resolution, and exoplanet discovery. While the scientific community continues to hone and improve AI’s role in their respec",
+        "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+        "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
         "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Sun, 13 Dec 2026 02:46:37 +0000",
-        "source_url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-        "image_url": "https://www.universetoday.com/article_images/Artists_rendering_ULAS_J11200641.jpg_750_20261213_024350.jpg",
-        "impact": 4
-      },
-      {
-        "title": "The Roman's Detailed View of a Changing Galaxy",
-        "summary": "NASA's Nancy Grace Roman Space Telescope is living up to expectations. It was planned as a 'wide, fast, and deep' observatory that would require only few hours to gather detailed images that other telescopes would need months of observation time to capture. One of its first images, of the merging Fornax A galaxy, prove",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Fri, 11 Dec 2026 17:09:18 +0000",
-        "source_url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-        "image_url": "https://www.universetoday.com/article_images/Roman_Fornax_A_20261211_165940.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Thu, 17 Dec 2026 11:09:01 +0000",
+        "source_url": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/WjJoTuDWUwhFwuVRcf9tpj-1920-80.jpg",
         "impact": 4
       },
       {
@@ -342,62 +331,73 @@
         "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
         "image_url": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
         "impact": 4
+      },
+      {
+        "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
+        "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 15 Dec 2026 19:39:38 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/ii6Tbyn3EFaYXTtnySpgLg-1920-80.jpg",
+        "impact": 4
       }
     ],
     "architecture": [
       {
-        "title": "Full House / Leckie Studio Architecture + Design",
-        "summary": "Full House is a multi-generational housing typology developed in the city of Vancouver. While this particular project is a contextual response to the economic, social, and urban conditions of this specific place, urban centers across Canada are bearing witness to skyrocketing real estate prices across, and a general in",
+        "title": "Mario Franco House / Ana Sawaia Arquitetura",
+        "summary": "Designed in 1960 by structural engineer Mario Franco for his family, the house reflects the close relationship between structure and architecture that characterized his professional career. Franco (1929&ndash;2019) was one of Brazil&rsquo;s leading structural engineers, playing a significant role in the development of ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Wed, 16 Dec 2026 12:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190120/full-house-leckie-studio-architecture-plus-design",
-        "image_url": "https://images.adsttc.com/media/images/6b21/f9bc/992e/6101/899e/a0c2/large_jpg/full-house-leckie-studio-architecture-plus-design_12.jpg?1797388746",
+        "published_at": "Thu, 17 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
+        "image_url": "https://images.adsttc.com/media/images/6b23/d68a/3da7/2700/0111/10f8/large_jpg/DJI_20260722104933_0855_D.jpg-EdM.jpg?1797511081",
+        "impact": 5
+      },
+      {
+        "title": "Open House Miami",
+        "summary": "Open House Miami returns April 2&ndash;4, 2027, inviting the public to explore the architecture, design, and cultural heritage that shape Greater Miami. Part of the international Open House Worldwide network, this three-day festival offers a unique opportunity to experience the built environment through exclusive acces",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Thu, 17 Dec 2026 09:05:00 +0000",
+        "source_url": "https://www.archdaily.com/1190441/open-house-miami",
+        "image_url": "https://images.adsttc.com/media/images/6b23/dc02/3da7/2700/0111/116f/large_jpg/OHMIA_2027.jpg?1797512200",
+        "impact": 5
+      },
+      {
+        "title": "Trazados Omitidos: Three Women Architects Who Shaped Modern Chillán",
+        "summary": "Creadoras Chile invites the public to the opening of &ldquo;Trazados Omitidos. Trayectorias femeninas en la arquitectura moderna de Chill&aacute;n&rdquo; on Thursday, February 18, 2027, from 6 to 8 pm at Caf&eacute; La Silvia in Chill&aacute;n, Chile. Admission is free. No registration is required. Who designed the bui",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Thu, 17 Dec 2026 09:20:00 +0000",
+        "source_url": "https://www.archdaily.com/1190456/trazados-omitidos-three-women-architects-who-shaped-modern-chillan",
+        "image_url": "https://images.adsttc.com/media/images/6b23/e1a0/3da7/2700/0111/11f4/large_jpg/Creadoras_Chillan_2024.jpg?1797513640",
         "impact": 4
       },
       {
-        "title": "The Year Ahead in Architecture and Design: Events to Watch in 2027",
-        "summary": "From exhibition halls and historic buildings to entire city districts, architecture and design will occupy a variety of settings throughout 2027. The international calendar brings together a wide range of events, from established design fairs and architecture biennials to smaller-scale exhibitions that place greater em",
+        "title": "Designing the Immeasurable: Inside AD—WO's Work on Land, Race, and Memory",
+        "summary": "For New York-based practice AD—WO, founded in 2015 by partners Emanuel Admassu and Jen Wood, conventional tools in architecture often obscure the lived realities, memories, and complex histories embedded within the environment. Operating across art, architecture, and urban design, the studio looks beyond standard archi",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Wed, 16 Dec 2026 06:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190352/the-year-ahead-in-architecture-and-design-events-to-watch-in-2027",
-        "image_url": "https://images.adsttc.com/media/images/6b21/dfad/79c5/e801/8ad1/b309/large_jpg/the-year-ahead-in-architecture-and-design-events-to-watch-in-2027_14.jpg?1797382073",
+        "published_at": "Thu, 17 Dec 2026 04:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190143/designing-the-immeasurable-inside-ad-wos-work-on-land-race-and-memory",
+        "image_url": "https://images.adsttc.com/media/images/6b1b/b6f6/1c72/c96d/fef3/c5d3/large_jpg/exploring-alternative-value-systems-inside-ad-wo_1.jpg?1796978439",
         "impact": 4
       },
       {
-        "title": "Different Cities, One Conversation: Notes from the Architecture Events of 2026",
-        "summary": "Can architecture stay useful and comfortable without wasting resources or ignoring local realities? This was a recurring question throughout the architectural events, exhibitions, temporary installations, and public debates in 2026. This year's public discussions often moved away from standalone formal novelty toward h",
+        "title": "Watch Corstorphine & Wright's design process behind sculptural scooped office building",
+        "summary": "Architecture studio Corstorphine &#038; Wright explains how 3D-modelling software SketchUp helped them design the eye-catching gouge that curves across The Scoop office building in this video interview produced by Dezeen. The post Watch Corstorphine &amp; Wright&#039;s design process behind sculptural scooped office bu",
         "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 16 Dec 2026 04:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1189816/different-cities-one-conversation-notes-from-the-architecture-events-of-2026",
-        "image_url": "https://images.adsttc.com/media/images/6b13/09a1/1c72/c901/8964/501c/large_jpg/twelve-events-one-debate-what-architecture-talked-about-in-2026_9.jpg?1796409769",
-        "impact": 4
-      },
-      {
-        "title": "AlRayan Bank / Nikken Sekkei",
-        "summary": "AlRayan Bank: A Workplace Shaped by Culture, Climate, and Flexibility – Lusail's waterfront district in Qatar is being developed as a new center for finance and business. Located within this emerging urban context, AlRayan Bank was planned as a workplace that incorporates the region's culture and climate into its archi",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 16 Dec 2026 02:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190056/alrayan-bank-nikken-sekkei",
-        "image_url": "https://images.adsttc.com/media/images/6b19/bfd2/1c13/4b00/01b8/96b0/large_jpg/01_Koji_Horiuchi_Shin_Shashin_Kobo.jpg?1796849641",
-        "impact": 4
-      },
-      {
-        "title": "Who Gets to Benefit from Climate-Responsive Architecture?",
-        "summary": "Shaded courtyards, naturally ventilated corridors, planted roofs and flood-resilient structures have become familiar features of climate-responsive architecture. Their environmental performance, however, does not establish who can use them. A shaded courtyard may offer relief from the afternoon heat, but its usefulness",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Tue, 15 Dec 2026 07:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1189002/who-gets-to-benefit-from-climate-responsive-architecture",
-        "image_url": "https://images.adsttc.com/media/images/6b00/39de/8074/f40c/6d6c/d67d/large_jpg/who-gets-to-benefit-from-climate-responsive-architecture_7.jpg?1795176951",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Wed, 16 Dec 2026 08:00:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/12/the-scoop-corstorphine-wright-trimble-sketchup-hero_dezeen_2364_col_0.jpg",
         "impact": 4
       }
     ],
@@ -425,15 +425,26 @@
         "impact": 4
       },
       {
-        "title": "British architecture and engineering firms involved in Antarctic station upgrade",
-        "summary": "British architectural practice Hugh Broughton Architects and engineering consultancy Mott MacDonald are part of an international alliance delivering critical infrastructure upgrades at Australia's Davis research station in Antarctica. The post British architecture and engineering firms involved in Antarctic station upg",
+        "title": "5 takeaways from Anirban Basu’s 2027 construction forecast",
+        "summary": "The chief economist for Associated Builders and Contractors weighed in on the state of the construction industry at year&rsquo;s end during a Wednesday webinar.",
         "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Wed, 16 Dec 2026 06:30:53 +0000",
-        "source_url": "https://www.newcivilengineer.com/latest/british-architecture-and-engineering-firms-involved-in-antarctic-station-upgrade-16-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/%C2%A9-Hugh-Broughton-Architects-AAD-Utility-Building-at-Davis-Station-summer-exterior-560x315.jpg",
-        "impact": 4
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Thu, 17 Dec 2026 17:27:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/5-takeaways-anirban-basu-2027-construction-forecast/886262/",
+        "image_url": "https://imgproxy.divecdn.com/YEHFx-QHdx2iE16UnWhKcQWfHaEqlRBPRsKUbGCzVUY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA5NjMwLmpwZw==.webp",
+        "impact": 3
+      },
+      {
+        "title": "Third Key Bridge replacement contract opens for bids",
+        "summary": "The MDTA previously estimated the south land approach contract would cost between $300 million and $400 million.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Thu, 17 Dec 2026 09:35:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/third-key-bridge-contract-opens-for-bids-baltimore/886145/",
+        "image_url": "https://imgproxy.divecdn.com/uNGLxgox0ghWPwmwKSBnpCREsfc6ZL1Wnxc1Z-cJcsg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkxMTc3MDk5LmpwZw==.webp",
+        "impact": 3
       },
       {
         "title": "Holman breaks into contech with investment in Dusty Robotics",
@@ -445,74 +456,63 @@
         "source_url": "https://www.constructiondive.com/news/holman-invests-dusty-robotics-fleet-management-ai/885967/",
         "image_url": "https://imgproxy.divecdn.com/TM04ISsGVjNP9L2-cXQfxP6AySvmUH9gByO0aEs-jC4/g:nowe:0:299/c:2048:1157/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ob2xtYW5fZHVzdHlfcm9ib3RpY3MuanBlZw==.webp",
         "impact": 3
-      },
-      {
-        "title": "Construction costs dropped in November from cheaper fuel",
-        "summary": "The AGC urged the Trump administration to negotiate trade with China and Canada at the G-20 Summit for more price relief following Tuesday&rsquo;s producer price index report.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Wed, 16 Dec 2026 09:07:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/construction-costs-dropped-november-cheaper-fuel/886000/",
-        "image_url": "https://imgproxy.divecdn.com/GXbtINMMh2cDuTqHodepF6Aoa2llXE5_Pe7Mb1-gb50/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA1ODk3LmpwZw==.webp",
-        "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through",
+        "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+        "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning e",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.22966",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25603",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-        "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into form",
+        "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+        "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and dist",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.22994",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25152",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-        "summary": "arXiv:2612.23566v1 Announce Type: new Abstract: Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity",
+        "title": "Calibrating Agentic LLMs for Clinical Prediction",
+        "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.23566",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25160",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision",
+        "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+        "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creati",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.22969",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25198",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 4
+        "impact": 5
       },
       {
-        "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-        "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. W",
+        "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+        "summary": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In t",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.22981",
+        "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.25399",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 4
+        "impact": 5
       }
     ]
   }
