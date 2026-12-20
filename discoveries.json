@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "last_updated": "2026-12-19 01:52 UTC",
+  "date": "2026-12-20",
+  "last_updated": "2026-12-20 01:40 UTC",
   "categories": {
     "science": [
       {
@@ -61,17 +61,6 @@
     ],
     "tech": [
       {
-        "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Thu, 17 Dec 2026 19:55:41 +0000",
-        "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
-        "impact": 4
-      },
-      {
         "title": "Edible \"battery noodles\" used to power implants",
         "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
         "category": "Tech",
@@ -94,17 +83,6 @@
         "impact": 3
       },
       {
-        "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-        "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-        "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Thu, 17 Dec 2026 19:18:22 +0000",
-        "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-        "impact": 3
-      },
-      {
         "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
         "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
         "category": "Tech",
@@ -113,6 +91,28 @@
         "published_at": "Fri, 18 Dec 2026 17:04:15 +0000",
         "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
         "image_url": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+        "impact": 3
+      },
+      {
+        "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+        "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Thu, 17 Dec 2026 22:55:45 +0000",
+        "source_url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+        "impact": 3
+      },
+      {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals s",
+        "category": "Tech",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-18T17:37:33-05:00",
+        "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "impact": 3
       }
     ],
@@ -151,25 +151,25 @@
         "impact": 4
       },
       {
-        "title": "New drug design helps experimental Alzheimer's treatment reach the brain",
-        "summary": "A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells' internal architecture.",
+        "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+        "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
         "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Fri, 18 Dec 2026 13:20:05 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-drug-design-helps.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 17 Dec 2026 07:58:10 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
         "impact": 4
       },
       {
-        "title": "Patients with inherited vision loss retain 100-fold gain in light sensitivity 3 years after gene therapy",
-        "summary": "The majority of those who received an elevated dose of a gene therapy for a genetic form of blindness called Leber congenital amaurosis type 1 (LCA1) had a 100-fold improvement in light sensitivity that lasted at least three years after treatment, according to data from an ongoing clinical trial. The results were publi",
+        "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+        "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just",
         "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Fri, 18 Dec 2026 12:00:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-patients-inherited-vision-loss-retain.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/sight-1.jpg",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 14 Dec 2026 08:19:35 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
         "impact": 4
       }
     ],
@@ -254,6 +254,28 @@
         "impact": 4
       },
       {
+        "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
+        "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Sat, 19 Dec 2026 17:45:09 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+        "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Sat, 19 Dec 2026 15:07:51 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
+        "impact": 4
+      },
+      {
         "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
         "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
         "category": "Space",
@@ -262,28 +284,6 @@
         "published_at": "Fri, 18 Dec 2026 21:02:34 +0000",
         "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
         "image_url": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "SpaceX launches classified mission to orbit for the U.S. Space Force (video, photos)",
-        "summary": "SpaceX launched the classified USSF-491 mission for the U.S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Thu, 17 Dec 2026 06:38:48 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/dJCWCjo4xxkFGLR9bjwoV3-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-        "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Wed, 16 Dec 2026 18:25:37 +0000",
-        "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/7QKsgUSocGfUo3AzMFoMRR-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -346,15 +346,15 @@
     ],
     "architecture": [
       {
-        "title": "Mario Franco House / Ana Sawaia Arquitetura",
-        "summary": "Designed in 1960 by structural engineer Mario Franco for his family, the house reflects the close relationship between structure and architecture that characterized his professional career. Franco (1929&ndash;2019) was one of Brazil&rsquo;s leading structural engineers, playing a significant role in the development of ",
+        "title": "Private Clinic in Anif / Steiner Architecture",
+        "summary": "Besides the task of designing a clinic, finding an idiom that was fitting to this town on the outskirts of Salzburg was the primary challenge here. The result is still a little raffish. With its valley roofs, the building fulfills its responsibility to the neighborhood, with which it just about shares a vocabulary. It ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Thu, 17 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
-        "image_url": "https://images.adsttc.com/media/images/6b23/d68a/3da7/2700/0111/10f8/large_jpg/DJI_20260722104933_0855_D.jpg-EdM.jpg?1797511081",
-        "impact": 5
+        "published_at": "Sat, 19 Dec 2026 15:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture",
+        "image_url": "https://images.adsttc.com/media/images/65ba/cce7/11de/4837/dc2e/f73f/large_jpg/private-clinic-in-anif-steiner-architecture_4.jpg?1706741042",
+        "impact": 4
       },
       {
         "title": "The Most Anticipated Architecture Projects of 2027",
@@ -425,17 +425,6 @@
         "impact": 4
       },
       {
-        "title": "Lighthouse | Building better, building trust",
-        "summary": "Whether the UK can deliver the infrastructure it needs over the next decade will depend on more than funding, engineering expertise or political will. It will depend on public trust. The post Lighthouse | Building better, building trust appeared first on New Civil Engineer.",
-        "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Fri, 18 Dec 2026 13:00:01 +0000",
-        "source_url": "https://www.newcivilengineer.com/ice/lighthouse-building-better-building-trust-18-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/04/20250609_145613-560x315.jpg",
-        "impact": 4
-      },
-      {
         "title": "STO Building Group names new CEO",
         "summary": "Current chief executive Robert Mullen will retire after four decades in the construction industry. He&rsquo;ll be succeeded by STO President Paul Drecksel, a former construction attorney.",
         "category": "Construction",
@@ -456,63 +445,74 @@
         "source_url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
         "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
         "impact": 3
+      },
+      {
+        "title": "5 takeaways from Anirban Basu’s 2027 construction forecast",
+        "summary": "The chief economist for Associated Builders and Contractors weighed in on the state of the construction industry at year&rsquo;s end during a Wednesday webinar.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Thu, 17 Dec 2026 17:27:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/5-takeaways-anirban-basu-2027-construction-forecast/886262/",
+        "image_url": "https://imgproxy.divecdn.com/YEHFx-QHdx2iE16UnWhKcQWfHaEqlRBPRsKUbGCzVUY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4MzA5NjMwLmpwZw==.webp",
+        "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-        "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present ",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.27557",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "blog.google",
+        "journal": "blog.google",
+        "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
+        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+        "impact": 4
       },
       {
-        "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-        "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.27611",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
+        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+        "impact": 4
       },
       {
-        "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
-        "summary": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these w",
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.27619",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/index/faster-inference-with-etched",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+        "impact": 4
       },
       {
-        "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
-        "summary": "arXiv:2612.27692v1 Announce Type: new Abstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechani",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.27692",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+        "impact": 4
       },
       {
-        "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-        "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward op",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.27947",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
+        "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+        "impact": 4
       }
     ]
   }
