@@ -1,8 +1,30 @@
 {
-  "date": "2026-12-21",
-  "last_updated": "2026-12-21 01:48 UTC",
+  "date": "2026-12-22",
+  "last_updated": "2026-12-22 03:41 UTC",
   "categories": {
     "science": [
+      {
+        "title": "Scientists discover a better way to make materials glow in the dark",
+        "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sun, 20 Dec 2026 23:01:18 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
+        "impact": 5
+      },
+      {
+        "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+        "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth ",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 17 Dec 2026 00:57:12 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/surreal-origin-of-life-on-earth.webp",
+        "impact": 5
+      },
       {
         "title": "Ancient cave walls have been hiding human DNA for thousands of years",
         "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
@@ -35,51 +57,29 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
         "impact": 5
-      },
-      {
-        "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-        "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 12 Dec 2026 21:00:44 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/tobacco-plants-leaves-sunshine.webp",
-        "impact": 5
-      },
-      {
-        "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-        "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Sat, 12 Dec 2026 19:55:40 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/newborn-mouse-ovary-3d-reconstruction.webp",
-        "impact": 5
       }
     ],
     "tech": [
       {
-        "title": "Edible \"battery noodles\" used to power implants",
-        "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+        "title": "Robots build solar farms as US solar power growth faces labor shortage",
+        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
         "category": "Tech",
         "source": "arstechnica.com",
         "journal": "arstechnica.com",
-        "published_at": "Fri, 18 Dec 2026 17:00:17 +0000",
-        "source_url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg",
+        "published_at": "Mon, 21 Dec 2026 20:29:59 +0000",
+        "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
         "impact": 3
       },
       {
-        "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-        "summary": "Is one-handed use obsolete?",
+        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Fri, 18 Dec 2026 15:47:52 +0000",
-        "source_url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Mon, 21 Dec 2026 16:42:11 +0000",
+        "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
         "impact": 3
       },
       {
@@ -94,82 +94,82 @@
         "impact": 3
       },
       {
-        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-        "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Fri, 18 Dec 2026 17:04:15 +0000",
-        "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-21T18:05:26-05:00",
+        "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "impact": 3
       },
       {
-        "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-        "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
         "category": "Tech",
         "source": "wired.com",
         "journal": "wired.com",
-        "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
-        "source_url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-        "image_url": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+        "published_at": "Mon, 21 Dec 2026 21:52:38 +0000",
+        "source_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+        "image_url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "Phase 3 trial shows unrelated donor transplants outperform standard care in children",
-        "summary": "Failure-free survival was markedly better for children and young adults with newly diagnosed severe aplastic anemia who received a bone marrow transplant from highly matched unrelated donors than for those who received immunosuppressive therapy, the standard of care for patients without a matched related donor. Immunos",
+        "title": "Statin use associated with lower risk of cardiovascular disease events in high-risk young adults",
+        "summary": "A target trial emulation found that statin use for primary prevention among young adults with high cardiovascular risk was associated with a lower short-term risk for atherosclerotic cardiovascular disease (ASCVD). These findings support consideration of statin therapy for some young adults at elevated ASCVD risk and p",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Sun, 20 Dec 2026 17:00:04 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-phase-trial-unrelated-donor-transplants.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/surgery-13.jpg",
+        "published_at": "Mon, 21 Dec 2026 17:00:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-statin-cardiovascular-disease-events-high.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
         "impact": 4
       },
       {
-        "title": "New immune-boosting drug shows promise when paired with radiotherapy",
-        "summary": "Encouraging preclinical results indicate that a next-generation cancer immunotherapy could enhance the effectiveness of radiotherapy and help the immune system mount a stronger attack on tumors. A research team led by scientists at The Institute of Cancer Research, London, investigated a new drug known as BI-1703880, a",
+        "title": "A widely used tool may underestimate heart disease risk among breast cancer survivors",
+        "summary": "A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascular Disease EVENTs (P",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Fri, 18 Dec 2026 15:00:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-immune-boosting-drug-paired-radiotherapy.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-immune-boosting-dr-1.jpg",
+        "published_at": "Mon, 21 Dec 2026 17:00:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/breast-cancer-survivor-2.jpg",
         "impact": 4
       },
       {
-        "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-        "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+        "title": "Lung cancer may trigger immune attack on hormone-producing brain cells during treatment",
+        "summary": "Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A) alongside CD8+ T-c",
         "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 17 Dec 2026 07:58:10 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Mon, 21 Dec 2026 12:00:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/lung-cancer-may-trigge-1.jpg",
         "impact": 4
       },
       {
-        "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-        "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just",
+        "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+        "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
         "category": "Medicine",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Mon, 14 Dec 2026 08:19:35 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
+        "published_at": "Sun, 20 Dec 2026 08:24:00 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/woman-with-glass-of-fresh-beetroot-juice.webp",
         "impact": 4
       },
       {
-        "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-        "summary": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health",
+        "title": "AI can predict your risk of death from just one photo of your face",
+        "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibi",
         "category": "Medicine",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Sun, 13 Dec 2026 08:25:51 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/mounjaro-ozempic-wegovy-pens.webp",
+        "published_at": "Sat, 19 Dec 2026 09:42:02 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/ai-facial-recognition-system-face-scan-analysis.webp",
         "impact": 4
       }
     ],
@@ -232,25 +232,14 @@
     ],
     "space": [
       {
-        "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-        "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-p",
+        "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+        "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 18 Dec 2026 15:42:24 +0000",
-        "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
-        "impact": 5
-      },
-      {
-        "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-        "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth o",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Fri, 18 Dec 2026 20:21:49 +0000",
-        "source_url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Mon, 21 Dec 2026 19:59:48 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
         "impact": 4
       },
       {
@@ -285,9 +274,31 @@
         "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
         "image_url": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
         "impact": 4
+      },
+      {
+        "title": "NASA working to fix faulty cooling unit on the International Space Station",
+        "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 22 Dec 2026 02:49:33 +0000",
+        "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+        "impact": 4
       }
     ],
     "astronomy": [
+      {
+        "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
+        "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
+        "category": "Astronomy",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Mon, 21 Dec 2026 15:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/KmFfSFrewjYGNq4zMUZSSA-1920-80.png",
+        "impact": 4
+      },
       {
         "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
         "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
@@ -297,6 +308,17 @@
         "published_at": "Fri, 18 Dec 2026 19:00:00 +0000",
         "source_url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
         "image_url": "https://cdn.mos.cms.futurecdn.net/63jFWrm8BwJQFPCm6EZpvR-1920-80.png",
+        "impact": 4
+      },
+      {
+        "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+        "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization.",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Tue, 22 Dec 2026 00:33:48 +0000",
+        "source_url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+        "image_url": "https://www.universetoday.com/article_images/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang_20260527_010404_20261222_003210.webp",
         "impact": 4
       },
       {
@@ -320,31 +342,31 @@
         "source_url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
         "image_url": "https://cdn.mos.cms.futurecdn.net/fteXGGpdq7cwCA6sG3Pwt3-1920-80.png",
         "impact": 4
-      },
-      {
-        "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-        "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 18 Dec 2026 15:00:00 +0000",
-        "source_url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/CHpW2iGTmpQf4PmRySeDZT-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-        "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 18 Dec 2026 13:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/ZyzzG432tACosrbfrvsg2N-1920-80.png",
-        "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Populus / Studio Gang",
+        "summary": "Studio Gang, the international architecture and urban design firm led by Jeanne Gang, has completed Populus, a 265-room hotel poised to become a new social center for downtown Denver. Marking Studio Gang's first completed project in Colorado and the American Southwest region, Populus's design draws from the growth proc",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Mon, 21 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1031563/populus-hotel-and-social-hub-studio-gang",
+        "image_url": "https://images.adsttc.com/media/images/685d/61b3/1089/1b27/d367/0bcd/large_jpg/populus-hotel-and-social-hub-studio-gang_3.jpg?1750950365",
+        "impact": 5
+      },
+      {
+        "title": "Stefano Boeri Architetti Unveils Project to Convert a 1980s Brussels Office Building into Housing",
+        "summary": "Stefano Boeri Architetti has unveiled the design for Villa Verde, a project transforming an office building from the 1980s into a residential complex in Woluwe-Saint-Lambert, Brussels. The initiative is the studio's second project in Belgium for the developer Triple Living and has been proposed as an example of a regen",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Mon, 21 Dec 2026 05:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1190606/stefano-boeri-architetti-unveils-project-to-convert-a-1980s-brussels-office-building-into-housing",
+        "image_url": "https://images.adsttc.com/media/images/6b27/30b9/5068/a63b/4bff/2ca7/large_jpg/stefano-boeri-architetti-transforms-former-office-building-into-residential-units-with-a-green-facade-in-brussels_2.jpg?1797730517",
+        "impact": 5
+      },
       {
         "title": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
         "summary": "The new Nestlé Germany headquarters, named the \"Kreisler Frankfurt,\" represents contemporary and environmentally responsible corporate architecture at the southern gateway to Frankfurt's Bahnhofsviertel district. Designed by Architektenkontor Faller + Krück, the twelve-storey stepped building mediates between two urban",
@@ -357,51 +379,40 @@
         "impact": 5
       },
       {
-        "title": "Private Clinic in Anif / Steiner Architecture",
-        "summary": "Besides the task of designing a clinic, finding an idiom that was fitting to this town on the outskirts of Salzburg was the primary challenge here. The result is still a little raffish. With its valley roofs, the building fulfills its responsibility to the neighborhood, with which it just about shares a vocabulary. It ",
+        "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
+        "summary": "Architectural awards have traditionally given considerable attention to a building's spatial organisation, material expression and formal qualities. Recent award-winning projects also bring attention to the social, environmental and institutional conditions that architecture can influence. A relocatable bamboo dwelling",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Sat, 19 Dec 2026 15:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture",
-        "image_url": "https://images.adsttc.com/media/images/65ba/cce7/11de/4837/dc2e/f73f/large_jpg/private-clinic-in-anif-steiner-architecture_4.jpg?1706741042",
+        "published_at": "Mon, 21 Dec 2026 07:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
+        "image_url": "https://images.adsttc.com/media/images/6b00/3c27/c23f/1f6a/4351/6c2b/large_jpg/beyond-the-building-what-defines-architectural-excellence-today_13.jpg?1795177537",
         "impact": 4
       },
       {
-        "title": "The Most Anticipated Architecture Projects of 2027",
-        "summary": "As 2026 draws to a close, the architecture world is already looking ahead to a new year of significant cultural institutions, public buildings, and large-scale urban developments. Following the publication of ArchDaily's 100 Best Architectural Projects of 2026, attention now turns to the buildings expected to shape the",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Fri, 18 Dec 2026 07:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190188/the-most-anticipated-architecture-projects-of-2027",
-        "image_url": "https://images.adsttc.com/media/images/6b1c/39dc/1c72/c96d/fef3/c783/large_jpg/the-10-most-anticipated-architecture-projects-of-2027_5.jpg?1797011938",
-        "impact": 4
-      },
-      {
-        "title": "Brazil in Focus: This Month in Architecture, Cultural Heritage and Climate Resilience",
-        "summary": "The relationship between architecture and its surrounding context runs through this month's developments in Brazil, from the preservation of natural landscapes to the changing role of historic urban spaces. In Belém, Doca Linear Park's recognition at the 2026 World Architecture Festival brings attention to the role of ",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Fri, 18 Dec 2026 06:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190541/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience",
-        "image_url": "https://images.adsttc.com/media/images/6b24/eeab/5068/a601/8992/d4d3/large_jpg/brazil-in-focus-this-month-in-architecture-cultural-heritage-and-climate-resilience_2.jpg?1797582515",
-        "impact": 4
-      },
-      {
-        "title": "Watch Corstorphine & Wright's design process behind sculptural scooped office building",
-        "summary": "Architecture studio Corstorphine &#038; Wright explains how 3D-modelling software SketchUp helped them design the eye-catching gouge that curves across The Scoop office building in this video interview produced by Dezeen. The post Watch Corstorphine &amp; Wright&#039;s design process behind sculptural scooped office bu",
+        "title": "The 10 best architecture and design exhibitions of 2026",
+        "summary": "We've selected some of the best exhibitions on display during 2026 from Dezeen Events Guide, including Artipelag's Inner Child: Playing with Design, an exhibition that encourages joyous and imaginative creativity. Spanning architecture, art and design, event highlights include dRMM: Building from Forests, Ai Weiwei: Bu",
         "category": "Architecture",
         "source": "dezeen.com",
         "journal": "dezeen.com",
-        "published_at": "Wed, 16 Dec 2026 08:00:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
-        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
+        "published_at": "Mon, 21 Dec 2026 05:00:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+        "image_url": "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0.jpg",
         "impact": 4
       }
     ],
     "construction": [
+      {
+        "title": "ASCE scores New Jersey infrastructure with a ‘C’",
+        "summary": "Improved roads, bridges and aviation elevated the Garden State&rsquo;s score, but the engineers group sees plenty of room for improvement, particularly in water.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Mon, 21 Dec 2026 16:08:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/asce-scores-new-jersey-infrastructure-c/886511/",
+        "image_url": "https://imgproxy.divecdn.com/B3DDMyXXHrp4N_PkKlUX8MF45N_Uxeqb0ZvZ2zxbKwQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQxNjg2MTY0X0NjcmgwVmcuanBn.webp",
+        "impact": 4
+      },
       {
         "title": "Letter to the Editor: There's Nothing New Under the Sun for Bridges",
         "summary": "I get a bit amused by articles on “new” construction methods for bridges, such as the following one in Ohio.",
@@ -425,94 +436,83 @@
         "impact": 4
       },
       {
-        "title": "Lighthouse | Building better, building trust",
-        "summary": "Whether the UK can deliver the infrastructure it needs over the next decade will depend on more than funding, engineering expertise or political will. It will depend on public trust. The post Lighthouse | Building better, building trust appeared first on New Civil Engineer.",
-        "category": "Construction",
-        "source": "newcivilengineer.com",
-        "journal": "newcivilengineer.com",
-        "published_at": "Fri, 18 Dec 2026 13:00:01 +0000",
-        "source_url": "https://www.newcivilengineer.com/ice/lighthouse-building-better-building-trust-18-12-2026/",
-        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/04/20250609_145613-560x315.jpg",
-        "impact": 4
-      },
-      {
-        "title": "STO Building Group names new CEO",
-        "summary": "Current chief executive Robert Mullen will retire after four decades in the construction industry. He&rsquo;ll be succeeded by STO President Paul Drecksel, a former construction attorney.",
+        "title": "Healthcare construction remains vigorous to close out 2026",
+        "summary": "Hospitals, medical offices and academic facilities all gained ground as healthcare continues to stand out in a data center-focused construction sector.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Fri, 18 Dec 2026 12:10:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/sto-building-group-new-ceo/886321/",
-        "image_url": "https://imgproxy.divecdn.com/ynX3l5KvZTS_o0GlWe-iNlKG_aqFnRVWEMcQfu9Wsl4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Qcm92by1BaXJwb3J0LVRvcHBpbmctT3V0LUxheXRvbi1Db25zdHJ1Y3Rpb24tMi5qcGc=.webp",
+        "published_at": "Mon, 21 Dec 2026 14:05:21 -0500",
+        "source_url": "https://www.constructiondive.com/news/healthcare-construction-remains-vigorous-through-end-of-year/886170/",
+        "image_url": "https://imgproxy.divecdn.com/Z-VEodgCYvJeZErsOb7xwtrIz3mMi_TPObI2G0K7KlQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMDE1MjYtQWR2ZW50SGVhbHRoLUhvc3BpdGFsLXByLmpwZw==.webp",
         "impact": 3
       },
       {
-        "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-        "summary": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.&nbsp;",
+        "title": "Rising costs inflated the value of construction starts through November",
+        "summary": "In square-footage terms, total groundbreaking activity lost momentum year to date through November, according to Dodge Construction Network.",
         "category": "Construction",
         "source": "constructiondive.com",
         "journal": "constructiondive.com",
-        "published_at": "Fri, 18 Dec 2026 09:47:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/",
-        "image_url": "https://picsum.photos/seed/constructionfallback/1200/800",
+        "published_at": "Mon, 21 Dec 2026 13:57:00 -0500",
+        "source_url": "https://www.constructiondive.com/news/rising-costs-inflated-value-construction-starts-november/886476/",
+        "image_url": "https://imgproxy.divecdn.com/ThhpIItrUbJOR7j_XikAtIulBj6lp12XWpKy_mKQuBU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA1NDMzMTk3LmpwZw==.webp",
         "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+        "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+        "summary": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can b",
         "category": "AI",
-        "source": "blog.google",
-        "journal": "blog.google",
-        "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
-        "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.29823",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+        "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's ex",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
-        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.29776",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "From better models to faster inference with Etched",
-        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+        "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context ses",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/faster-inference-with-etched",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.29781",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "How Deutsche Telekom turns conversation into connection",
-        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+        "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a de",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.29821",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       },
       {
-        "title": "AI use is accelerating. So is the gap between companies.",
-        "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+        "summary": "arXiv:2612.30014v1 Announce Type: new Abstract: The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-s",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Tue, 15 Dec 2026 06:00:00 GMT",
-        "source_url": "https://openai.com/index/enterprise-ai-in-2027",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-        "impact": 4
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.30014",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
       }
     ]
   }
