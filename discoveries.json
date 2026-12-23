@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "last_updated": "2026-12-22 03:41 UTC",
+  "date": "2026-12-23",
+  "last_updated": "2026-12-23 03:03 UTC",
   "categories": {
     "science": [
       {
@@ -37,6 +37,17 @@
         "impact": 5
       },
       {
+        "title": "This bacteria-powered computer gets more powerful as it grows",
+        "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and mole",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 21 Dec 2026 22:47:23 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp",
+        "impact": 5
+      },
+      {
         "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
         "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
         "category": "Science",
@@ -46,20 +57,42 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/superstrong-material-from-bacteria.webp",
         "impact": 5
-      },
-      {
-        "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-        "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 16 Dec 2026 06:12:40 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
-        "impact": 5
       }
     ],
     "tech": [
+      {
+        "title": "MIT Technology Review’s most popular stories of 2026",
+        "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on ",
+        "category": "Tech",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 22 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_MostRead.jpg?resize=1200,600",
+        "impact": 4
+      },
+      {
+        "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+        "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Tue, 22 Dec 2026 20:54:28 +0000",
+        "source_url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+        "impact": 3
+      },
+      {
+        "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+        "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Tue, 22 Dec 2026 14:12:21 +0000",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
+        "impact": 3
+      },
       {
         "title": "Robots build solar farms as US solar power growth faces labor shortage",
         "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
@@ -72,82 +105,27 @@
         "impact": 3
       },
       {
-        "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-        "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Mon, 21 Dec 2026 16:42:11 +0000",
-        "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024",
-        "impact": 3
-      },
-      {
-        "title": "US Senate passes new chip export controls",
-        "summary": "The House could take up the bill on Monday.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sun, 20 Dec 2026 21:05:06 +0000",
-        "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-        "impact": 3
-      },
-      {
-        "title": "Nvidia scandal propels Congress to crack down on chip exports",
-        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-21T18:05:26-05:00",
-        "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "impact": 3
-      },
-      {
-        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-        "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+        "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+        "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
         "category": "Tech",
         "source": "wired.com",
         "journal": "wired.com",
-        "published_at": "Mon, 21 Dec 2026 21:52:38 +0000",
-        "source_url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-        "image_url": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/191:100/w_1280,c_limit/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
+        "published_at": "Tue, 22 Dec 2026 18:00:43 +0000",
+        "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+        "image_url": "https://media.wired.com/photos/6b296ac769282ecbe542e8f8/191:100/w_1280,c_limit/Security_Exclusive-Anthropic%20Says%20Its%20AI%20Is%20Helping%20Cyber%20Defenders%20Beat%20Back%20Attacks_v1.jpg",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "Statin use associated with lower risk of cardiovascular disease events in high-risk young adults",
-        "summary": "A target trial emulation found that statin use for primary prevention among young adults with high cardiovascular risk was associated with a lower short-term risk for atherosclerotic cardiovascular disease (ASCVD). These findings support consideration of statin therapy for some young adults at elevated ASCVD risk and p",
+        "title": "Researchers develop AI tool to help doctors personalize treatment plans",
+        "summary": "A patient in his early 50s walks into his doctor's office with elevated blood pressure and cholesterol, putting him at high risk of a heart attack or stroke. By entering the patient's information into an artificial intelligence tool, his doctor could search thousands of patient records for people with similar medical h",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 21 Dec 2026 17:00:08 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-statin-cardiovascular-disease-events-high.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
-        "impact": 4
-      },
-      {
-        "title": "A widely used tool may underestimate heart disease risk among breast cancer survivors",
-        "summary": "A computational model commonly used to forecast the likelihood of patients developing heart failure, coronary heart disease or stroke may underestimate risk for survivors of breast cancer. In a new study, National Institutes of Health (NIH) researchers applied the Predicting the Risk of Cardiovascular Disease EVENTs (P",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Mon, 21 Dec 2026 17:00:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-widely-tool-underestimate-heart-disease.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/breast-cancer-survivor-2.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Lung cancer may trigger immune attack on hormone-producing brain cells during treatment",
-        "summary": "Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst. Researchers report a patient with lung adenocarcinoma who developed this condition during anti-PD-L1 treatment. The tumor showed abnormal expression of rabphilin-3A (RPH3A) alongside CD8+ T-c",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Mon, 21 Dec 2026 12:00:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-lung-cancer-trigger-immune-hormone.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/lung-cancer-may-trigge-1.jpg",
+        "published_at": "Tue, 22 Dec 2026 17:00:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-21.jpg",
         "impact": 4
       },
       {
@@ -170,6 +148,28 @@
         "published_at": "Sat, 19 Dec 2026 09:42:02 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/ai-facial-recognition-system-face-scan-analysis.webp",
+        "impact": 4
+      },
+      {
+        "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+        "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 17 Dec 2026 07:58:10 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
+        "impact": 4
+      },
+      {
+        "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+        "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Mon, 14 Dec 2026 08:19:35 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
         "impact": 4
       }
     ],
@@ -232,6 +232,50 @@
     ],
     "space": [
       {
+        "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+        "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Tue, 22 Dec 2026 20:29:55 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+        "image_url": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
+        "impact": 5
+      },
+      {
+        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+        "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Tue, 22 Dec 2026 22:28:49 +0000",
+        "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+        "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
+        "impact": 4
+      },
+      {
+        "title": "NASA Looks Ahead to Moon Base Mission Control",
+        "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Mon, 21 Dec 2026 21:05:16 +0000",
+        "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+        "image_url": "https://www.youtube.com/embed/CkgYbtpew7E",
+        "impact": 4
+      },
+      {
+        "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+        "summary": "SpaceX achieved a historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how it happened.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 22 Dec 2026 11:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/mn4jdfPgAGKZBM6xEyScML-1920-80.png",
+        "impact": 4
+      },
+      {
         "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
         "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
         "category": "Space",
@@ -240,50 +284,6 @@
         "published_at": "Mon, 21 Dec 2026 19:59:48 +0000",
         "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
         "image_url": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-        "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sat, 19 Dec 2026 17:45:09 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-        "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sat, 19 Dec 2026 15:07:51 +0000",
-        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "On this day in space! Dec. 18, 1999: NASA launches Terra Earth-watching satellite on a 27-year mission to study our home planet from space",
-        "summary": "On Dec. 18, 1999, NASA launched its flagship Terra satellite into Earth's orbit to collect data about Earth's changing climate. Here's why it mattered.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 18 Dec 2026 21:02:34 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-18-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/Esat5sKEjuLrt6V3vmMfGX-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "NASA working to fix faulty cooling unit on the International Space Station",
-        "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Tue, 22 Dec 2026 02:49:33 +0000",
-        "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
         "impact": 4
       }
     ],
@@ -357,51 +357,73 @@
         "impact": 5
       },
       {
-        "title": "Stefano Boeri Architetti Unveils Project to Convert a 1980s Brussels Office Building into Housing",
-        "summary": "Stefano Boeri Architetti has unveiled the design for Villa Verde, a project transforming an office building from the 1980s into a residential complex in Woluwe-Saint-Lambert, Brussels. The initiative is the studio's second project in Belgium for the developer Triple Living and has been proposed as an example of a regen",
+        "title": "Centre des Congrès de Nîmes / 3XN + GXN + Chabanne",
+        "summary": "At the end of 2025, almost three years after construction began, the Centre des Congrès de Nîmes (Nîmes Conference Centre) opened its doors. Designed by the Danish architecture studio 3XN in collaboration with Chabanne Architecte, the building presents a distinctive architectural approach.",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Mon, 21 Dec 2026 05:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190606/stefano-boeri-architetti-unveils-project-to-convert-a-1980s-brussels-office-building-into-housing",
-        "image_url": "https://images.adsttc.com/media/images/6b27/30b9/5068/a63b/4bff/2ca7/large_jpg/stefano-boeri-architetti-transforms-former-office-building-into-residential-units-with-a-green-facade-in-brussels_2.jpg?1797730517",
-        "impact": 5
-      },
-      {
-        "title": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
-        "summary": "The new Nestlé Germany headquarters, named the \"Kreisler Frankfurt,\" represents contemporary and environmentally responsible corporate architecture at the southern gateway to Frankfurt's Bahnhofsviertel district. Designed by Architektenkontor Faller + Krück, the twelve-storey stepped building mediates between two urban",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Sun, 20 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh",
-        "image_url": "https://images.adsttc.com/media/images/6b21/1cb9/6815/5500/01df/f37e/large_jpg/Architektenkontor_Kreisler_Lars-Gruber-01.jpg?1797332183",
-        "impact": 5
-      },
-      {
-        "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
-        "summary": "Architectural awards have traditionally given considerable attention to a building's spatial organisation, material expression and formal qualities. Recent award-winning projects also bring attention to the social, environmental and institutional conditions that architecture can influence. A relocatable bamboo dwelling",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Mon, 21 Dec 2026 07:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
-        "image_url": "https://images.adsttc.com/media/images/6b00/3c27/c23f/1f6a/4351/6c2b/large_jpg/beyond-the-building-what-defines-architectural-excellence-today_13.jpg?1795177537",
+        "published_at": "Tue, 22 Dec 2026 07:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190407/centre-des-congres-de-nimes-3xn-plus-gxn-plus-chabanne",
+        "image_url": "https://images.adsttc.com/media/images/6b22/f1f4/5557/cb01/8a6a/12ea/large_jpg/centre-des-congres-de-nimes-3xn-plus-gxn_2.jpg?1797452331",
         "impact": 4
       },
       {
-        "title": "The 10 best architecture and design exhibitions of 2026",
-        "summary": "We've selected some of the best exhibitions on display during 2026 from Dezeen Events Guide, including Artipelag's Inner Child: Playing with Design, an exhibition that encourages joyous and imaginative creativity. Spanning architecture, art and design, event highlights include dRMM: Building from Forests, Ai Weiwei: Bu",
+        "title": "Celebrating Craft and Innovation in Clay Brick at the 2026 Brick in Architecture Awards",
+        "summary": "Louis Kahn famously suggested that even a brick wants to be more than just a brick, reflecting on the idea that every material holds an architectural potential waiting to be expressed. From expressive facades and contemporary educational spaces to historic rehabilitations and carefully designed landscapes, the 2026 Bri",
         "category": "Architecture",
-        "source": "dezeen.com",
-        "journal": "dezeen.com",
-        "published_at": "Mon, 21 Dec 2026 05:00:00 +0000",
-        "source_url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
-        "image_url": "https://static-2026.dezeen.com/uploads/2026/07/Aino-Alvar-Aalto_dezeen_2364_col_0.jpg",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 22 Dec 2026 06:45:00 +0000",
+        "source_url": "https://www.archdaily.com/1190375/celebrating-craft-and-innovation-in-clay-brick-at-the-2026-brick-in-architecture-awards",
+        "image_url": "https://images.adsttc.com/media/images/6b25/0edb/b201/a301/8a6b/f915/large_jpg/celebrating-craft-and-innovation-in-clay-brick-at-the-2026-brick-in-architecture-awards_13.jpg?1797590757",
+        "impact": 4
+      },
+      {
+        "title": "Designing Around Timber: What Architects Learned About Wood in 2026",
+        "summary": "For years, timber has been promoted as a sustainable alternative to concrete and steel, often treated as a direct drop-in replacement within conventional building layouts. Yet as mass timber and wood-based systems moved into broader everyday use, architects, engineers, and builders confronted the practical limits of ap",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 22 Dec 2026 04:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
+        "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
+        "impact": 4
+      },
+      {
+        "title": "ARCH & BENCH: Adaptive Reuse of Mock-Up Walls / 2×2 Architecture",
+        "summary": "ARCH &amp; BENCH stands beside Jinsha Academy in Haicang, Xiamen. It occupies Site 5 of the waterfront initiative curated by Zhang Lufeng, Chai Peigen and Yao Minfeng for the 2026 Xiamen Urban Design Week. The project adapts full-scale mock-up walls left on site after the construction of Wang Shu's academy, turning the",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
+        "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/large_jpg/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
         "impact": 4
       }
     ],
     "construction": [
+      {
+        "title": "Rail engineers gear up for major Christmas infrastructure overhaul",
+        "summary": "A range of railway engineering projects will take place across Britain over the Christmas and New Year period, including track and points renewals, bridge replacements, station reconstruction, overhead line upgrades and drainage improvements. The post Rail engineers gear up for major Christmas infrastructure overhaul a",
+        "category": "Construction",
+        "source": "newcivilengineer.com",
+        "journal": "newcivilengineer.com",
+        "published_at": "Tue, 22 Dec 2026 10:43:12 +0000",
+        "source_url": "https://www.newcivilengineer.com/latest/rail-engineers-gear-up-for-major-christmas-infrastructure-overhaul-22-12-2026/",
+        "image_url": "https://cdn.ca.emap.com/wp-content/uploads/sites/9/2026/12/Track-upgrades-general_cropped-560x315.jpg",
+        "impact": 5
+      },
+      {
+        "title": "Top infrastructure construction news of 2026",
+        "summary": "Projects in New York City and Chicago received federal funding over President Trump&rsquo;s objections, Baltimore&rsquo;s Key Bridge rebuild pivoted and surface transportation funding languished.",
+        "category": "Construction",
+        "source": "constructiondive.com",
+        "journal": "constructiondive.com",
+        "published_at": "Tue, 22 Dec 2026 11:14:15 -0500",
+        "source_url": "https://www.constructiondive.com/news/top-infrastructure-construction-news-of-2026/886578/",
+        "image_url": "https://imgproxy.divecdn.com/EQJkgj0WXG6LEsGBRN4ElmAhj_zOz3CzKIQNuCiXa5g/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjkxMTc3MTM0LmpwZw==.webp",
+        "impact": 4
+      },
       {
         "title": "ASCE scores New Jersey infrastructure with a ‘C’",
         "summary": "Improved roads, bridges and aviation elevated the Garden State&rsquo;s score, but the engineers group sees plenty of room for improvement, particularly in water.",
@@ -434,83 +456,61 @@
         "source_url": "https://www.enr.com/articles/8137-correction-wrong-casino-collapse-photo",
         "image_url": "https://www.enr.com/ext/resources/2026/11/13/ZHH_ENR_CBC_WSC_Image.webp?crop=true&height=257&t=1794592467&width=420",
         "impact": 4
-      },
-      {
-        "title": "Healthcare construction remains vigorous to close out 2026",
-        "summary": "Hospitals, medical offices and academic facilities all gained ground as healthcare continues to stand out in a data center-focused construction sector.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Mon, 21 Dec 2026 14:05:21 -0500",
-        "source_url": "https://www.constructiondive.com/news/healthcare-construction-remains-vigorous-through-end-of-year/886170/",
-        "image_url": "https://imgproxy.divecdn.com/Z-VEodgCYvJeZErsOb7xwtrIz3mMi_TPObI2G0K7KlQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8xMDE1MjYtQWR2ZW50SGVhbHRoLUhvc3BpdGFsLXByLmpwZw==.webp",
-        "impact": 3
-      },
-      {
-        "title": "Rising costs inflated the value of construction starts through November",
-        "summary": "In square-footage terms, total groundbreaking activity lost momentum year to date through November, according to Dodge Construction Network.",
-        "category": "Construction",
-        "source": "constructiondive.com",
-        "journal": "constructiondive.com",
-        "published_at": "Mon, 21 Dec 2026 13:57:00 -0500",
-        "source_url": "https://www.constructiondive.com/news/rising-costs-inflated-value-construction-starts-november/886476/",
-        "image_url": "https://imgproxy.divecdn.com/ThhpIItrUbJOR7j_XikAtIulBj6lp12XWpKy_mKQuBU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA1NDMzMTk3LmpwZw==.webp",
-        "impact": 3
       }
     ],
     "ai": [
       {
-        "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
-        "summary": "arXiv:2612.29823v1 Announce Type: new Abstract: Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can b",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "summary": "arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI researc",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.29823",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.31967",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
-        "summary": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's ex",
+        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+        "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.29776",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.31455",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
-        "summary": "arXiv:2612.29781v1 Announce Type: new Abstract: Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context ses",
+        "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+        "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Lan",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.29781",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.31537",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
-        "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a de",
+        "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+        "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the env",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.29821",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.31562",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
-        "summary": "arXiv:2612.30014v1 Announce Type: new Abstract: The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runtime that mediates interaction with the environment. Existing work either optimizes one side or updates both, but learning still remains essentially one-s",
+        "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+        "summary": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared intern",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.30014",
+        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.31632",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
