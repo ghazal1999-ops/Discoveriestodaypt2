@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "last_updated": "2026-12-23 03:03 UTC",
+  "date": "2026-12-24",
+  "last_updated": "2026-12-24 03:01 UTC",
   "categories": {
     "science": [
       {
@@ -26,14 +26,14 @@
         "impact": 5
       },
       {
-        "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-        "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind some of humanity’s earliest paintings.",
+        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+        "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
         "category": "Science",
         "source": "sciencedaily.com",
         "journal": "sciencedaily.com",
-        "published_at": "Wed, 16 Dec 2026 21:04:31 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/cave-pigment-sampling-in-tebellin-spain.webp",
+        "published_at": "Wed, 23 Dec 2026 12:27:40 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
         "impact": 5
       },
       {
@@ -72,6 +72,17 @@
         "impact": 4
       },
       {
+        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Wed, 23 Dec 2026 17:22:03 +0000",
+        "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+        "impact": 3
+      },
+      {
         "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
         "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
         "category": "Tech",
@@ -83,49 +94,60 @@
         "impact": 3
       },
       {
-        "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-        "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+        "title": "Tesla delivers its first Cybercab to a private customer",
+        "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Tue, 22 Dec 2026 14:12:21 +0000",
-        "source_url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Wed, 23 Dec 2026 19:27:01 +0000",
+        "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
         "impact": 3
       },
       {
-        "title": "Robots build solar farms as US solar power growth faces labor shortage",
-        "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+        "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Mon, 21 Dec 2026 20:29:59 +0000",
-        "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Maximo-Solar-Panel-Installation-Aerial-1152x648.jpg",
-        "impact": 3
-      },
-      {
-        "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-        "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-        "category": "Tech",
-        "source": "wired.com",
-        "journal": "wired.com",
-        "published_at": "Tue, 22 Dec 2026 18:00:43 +0000",
-        "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-        "image_url": "https://media.wired.com/photos/6b296ac769282ecbe542e8f8/191:100/w_1280,c_limit/Security_Exclusive-Anthropic%20Says%20Its%20AI%20Is%20Helping%20Cyber%20Defenders%20Beat%20Back%20Attacks_v1.jpg",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Wed, 23 Dec 2026 14:24:32 +0000",
+        "source_url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
         "impact": 3
       }
     ],
     "medicine": [
       {
-        "title": "Researchers develop AI tool to help doctors personalize treatment plans",
-        "summary": "A patient in his early 50s walks into his doctor's office with elevated blood pressure and cholesterol, putting him at high risk of a heart attack or stroke. By entering the patient's information into an artificial intelligence tool, his doctor could search thousands of patient records for people with similar medical h",
+        "title": "A single-gene knockout makes lab-grown heart cells less vulnerable to T cell attack",
+        "summary": "Heart failure is a chronic disease that affects millions worldwide. While allogeneic transplantation of human induced pluripotent stem cell (hiPSC)–derived cardiomyocytes (CMs) offers a promising therapy for heart failure, immunological rejection remains a major clinical challenge. A study from Fujita Health University",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Tue, 22 Dec 2026 17:00:08 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-21.jpg",
+        "published_at": "Wed, 23 Dec 2026 13:20:02 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-gene-knockout-lab-grown-heart.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-single-gene-knockout.jpg",
+        "impact": 5
+      },
+      {
+        "title": "Turning the body into its own drug factory: The rise of in vivo cell therapy",
+        "summary": "Rather than extract a patient's immune cells, re-engineer them in a special lab and infuse them back into the bloodstream, scientists are increasingly turning the human body into its own manufacturing plant.",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 23 Dec 2026 15:20:03 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-body-drug-factory-vivo-cell.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/body-drug.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Skin mites awaken immune cells that help cancer drugs fight tumors",
+        "summary": "Skin mites that live in hair follicles and chomp on dead skin cells and oil can change how cancer responds to certain drugs. Immune checkpoint inhibitors (ICIs) are a class of cancer immunotherapy drugs designed to unleash the body's own immune system to attack tumor cells. These drugs have been quite successful at kee",
+        "category": "Medicine",
+        "source": "medicalxpress.com",
+        "journal": "medicalxpress.com",
+        "published_at": "Wed, 23 Dec 2026 12:00:08 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-skin-mites-awaken-immune-cells.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/skin-mites-awaken-immu.jpg",
         "impact": 4
       },
       {
@@ -149,31 +171,20 @@
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/ai-facial-recognition-system-face-scan-analysis.webp",
         "impact": 4
-      },
-      {
-        "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-        "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once considered largely untreatable.",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Thu, 17 Dec 2026 07:58:10 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/niacin-vitamin-b3-supplement-bottle-capsules.webp",
-        "impact": 4
-      },
-      {
-        "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-        "summary": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just",
-        "category": "Medicine",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 14 Dec 2026 08:19:35 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/red-heart-white-pills.webp",
-        "impact": 4
       }
     ],
     "mathematics": [
+      {
+        "title": "The Year Mathematics Changed Forever",
+        "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+        "category": "Mathematics",
+        "source": "quantamagazine.org",
+        "journal": "quantamagazine.org",
+        "published_at": "Wed, 23 Dec 2026 15:18:59 +0000",
+        "source_url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Social-1.jpg",
+        "impact": 5
+      },
       {
         "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
         "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
@@ -217,17 +228,6 @@
         "source_url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
         "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-dominoes-cr.Mark-Belan-Social.jpg",
         "impact": 3
-      },
-      {
-        "title": "Live from ICM 2026: What Is Math For in the Age of AI?",
-        "summary": "In this special live recording from the International Congress of Mathematicians in Philadelphia, July 2026, the central question discussed was what do mathematicians really value about doing mathematics in the first place? The post Live from ICM 2026: What Is Math For in the Age of AI? first appeared on Quanta Magazin",
-        "category": "Mathematics",
-        "source": "quantamagazine.org",
-        "journal": "quantamagazine.org",
-        "published_at": "Thu, 03 Sep 2026 13:41:48 +0000",
-        "source_url": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/",
-        "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/09/JOW-S5-E7-Live-cr-ChanelleNibbelink-Social-LOGO.jpg",
-        "impact": 3
       }
     ],
     "space": [
@@ -243,6 +243,17 @@
         "impact": 5
       },
       {
+        "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+        "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Wed, 23 Dec 2026 17:00:09 +0000",
+        "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
+        "impact": 4
+      },
+      {
         "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
         "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
         "category": "Space",
@@ -251,17 +262,6 @@
         "published_at": "Tue, 22 Dec 2026 22:28:49 +0000",
         "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
         "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-        "impact": 4
-      },
-      {
-        "title": "NASA Looks Ahead to Moon Base Mission Control",
-        "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Mon, 21 Dec 2026 21:05:16 +0000",
-        "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-        "image_url": "https://www.youtube.com/embed/CkgYbtpew7E",
         "impact": 4
       },
       {
@@ -300,14 +300,14 @@
         "impact": 4
       },
       {
-        "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-        "summary": "The James Webb Space Telescope has observed a \"pristine\" galaxy unspoiled by heavy elements, leading scientists closer to the first stars born just 100 million years after the Big Bang.",
+        "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
+        "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced C",
         "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 18 Dec 2026 19:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/63jFWrm8BwJQFPCm6EZpvR-1920-80.png",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Wed, 23 Dec 2026 15:11:54 +0000",
+        "source_url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+        "image_url": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
         "impact": 4
       },
       {
@@ -333,71 +333,71 @@
         "impact": 4
       },
       {
-        "title": "The Star of Bethlehem may not have been a star at all — or any other cosmic object",
-        "summary": "The Christmas Star in the story of the nativity may not have been a star at all. A new study suggests its movements weren't consistent with those of a natural celestial object.",
+        "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+        "summary": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
         "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Fri, 18 Dec 2026 19:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/stars/the-star-of-bethlehem-may-not-have-been-a-star-at-all-or-any-other-cosmic-object",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/fteXGGpdq7cwCA6sG3Pwt3-1920-80.png",
-        "impact": 4
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Thu, 24 Dec 2026 01:28:18 +0000",
+        "source_url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+        "image_url": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
+        "impact": 3
       }
     ],
     "architecture": [
       {
-        "title": "Populus / Studio Gang",
-        "summary": "Studio Gang, the international architecture and urban design firm led by Jeanne Gang, has completed Populus, a 265-room hotel poised to become a new social center for downtown Denver. Marking Studio Gang's first completed project in Colorado and the American Southwest region, Populus's design draws from the growth proc",
+        "title": "Singapore Pavilion to Explore Buildings as Material Reserves at the 2027 Venice Architecture Biennale",
+        "summary": "The Singapore Pavilion will present Build-to-Reserve: Stockpile as Architecture at the 20th International Architecture Exhibition of La Biennale di Venezia, proposing an alternative approach to building design in which architecture is conceived not only as space for present-day occupation but also as a reserve of mater",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Mon, 21 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1031563/populus-hotel-and-social-hub-studio-gang",
-        "image_url": "https://images.adsttc.com/media/images/685d/61b3/1089/1b27/d367/0bcd/large_jpg/populus-hotel-and-social-hub-studio-gang_3.jpg?1750950365",
+        "published_at": "Wed, 23 Dec 2026 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1190766/singapore-pavilion-to-explore-buildings-as-material-reserves-at-the-2027-venice-architecture-biennale",
+        "image_url": "https://images.adsttc.com/media/images/6b2b/9271/70ad/ec54/dd7e/f933/large_jpg/singapore-pavilion-to-explore-buildings-as-material-reserves-at-the-2027-venice-architecture-biennale_1.jpg?1798017687",
         "impact": 5
       },
       {
-        "title": "Centre des Congrès de Nîmes / 3XN + GXN + Chabanne",
-        "summary": "At the end of 2025, almost three years after construction began, the Centre des Congrès de Nîmes (Nîmes Conference Centre) opened its doors. Designed by the Danish architecture studio 3XN in collaboration with Chabanne Architecte, the building presents a distinctive architectural approach.",
+        "title": "Snøhetta and Batlleiroig to Design Liceu Mar Opera Venue and Public Space on Barcelona's Waterfront",
+        "summary": "A multidisciplinary team led by Snøhetta and Batlleiroig has been selected to design Liceu Mar, a new cultural venue for the Gran Teatre del Liceu, Barcelona's historic opera house. Located on the Moll d'Espanya in Port Vell, close to the city's historic center, the project covers a total development area of 46,000 squ",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Tue, 22 Dec 2026 07:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190407/centre-des-congres-de-nimes-3xn-plus-gxn-plus-chabanne",
-        "image_url": "https://images.adsttc.com/media/images/6b22/f1f4/5557/cb01/8a6a/12ea/large_jpg/centre-des-congres-de-nimes-3xn-plus-gxn_2.jpg?1797452331",
+        "published_at": "Wed, 23 Dec 2026 05:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1190751/snohetta-and-batlleiroig-to-design-liceu-mar-opera-venue-and-public-space-on-barcelonas-waterfront",
+        "image_url": "https://images.adsttc.com/media/images/6b2b/353f/70ad/ec54/dd7e/f8a1/large_jpg/snohetta-and-batlleiroig_4.jpg?1797993829",
+        "impact": 5
+      },
+      {
+        "title": "Yi Museum: Warehouse Conversion / JK DESIGN OFFICE",
+        "summary": "Yi Museum is a transformation of the former No. 2 Warehouse of the Xiaohé Oil Depot. As a case in the revitalisation of Hangzhou's canal-side industrial heritage, Yi Museum embodies a preservation philosophy of \"structural detachment\" — allowing an obsolete factory building to evolve from an industrial vessel into a cu",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
+        "image_url": "https://images.adsttc.com/media/images/6b2b/331d/3184/a500/0113/a38b/large_jpg/3________________-RUNZI_ZHU.jpg?1797993335",
+        "impact": 5
+      },
+      {
+        "title": "Villa K / KIRYU ATELIER + T Architects Co.",
+        "summary": "This Architecture is located in a place where the nature of the forest and river. It was built adjacent to the existing building, which is an old Japanese traditional wooden architectural style. We designed the Architecture to harmonize with this traditional architecture and nature. A contrast between traditional old w",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Wed, 23 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+        "image_url": "https://images.adsttc.com/media/images/65dc/a04f/d898/3c5e/912b/d892/large_jpg/villa-k-kiryu-atelier-plus-t-architects-co_15.jpg?1708957789",
         "impact": 4
       },
       {
-        "title": "Celebrating Craft and Innovation in Clay Brick at the 2026 Brick in Architecture Awards",
-        "summary": "Louis Kahn famously suggested that even a brick wants to be more than just a brick, reflecting on the idea that every material holds an architectural potential waiting to be expressed. From expressive facades and contemporary educational spaces to historic rehabilitations and carefully designed landscapes, the 2026 Bri",
+        "title": "The 10 best architecture and design exhibitions of 2026",
+        "summary": "We've selected some of the best exhibitions on display during 2026 from Dezeen Events Guide, including Artipelag's Inner Child: Playing with Design, an exhibition that encourages joyous and imaginative creativity. Spanning architecture, art and design, event highlights include dRMM: Building from Forests, Ai Weiwei: Bu",
         "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Tue, 22 Dec 2026 06:45:00 +0000",
-        "source_url": "https://www.archdaily.com/1190375/celebrating-craft-and-innovation-in-clay-brick-at-the-2026-brick-in-architecture-awards",
-        "image_url": "https://images.adsttc.com/media/images/6b25/0edb/b201/a301/8a6b/f915/large_jpg/celebrating-craft-and-innovation-in-clay-brick-at-the-2026-brick-in-architecture-awards_13.jpg?1797590757",
-        "impact": 4
-      },
-      {
-        "title": "Designing Around Timber: What Architects Learned About Wood in 2026",
-        "summary": "For years, timber has been promoted as a sustainable alternative to concrete and steel, often treated as a direct drop-in replacement within conventional building layouts. Yet as mass timber and wood-based systems moved into broader everyday use, architects, engineers, and builders confronted the practical limits of ap",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Tue, 22 Dec 2026 04:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190197/designing-around-timber-what-architects-learned-about-wood-in-2026",
-        "image_url": "https://images.adsttc.com/media/images/6b1d/e6d2/a0b8/6004/d282/0b80/large_jpg/the-realities-of-wood-seven-conversations-rethinking-wood-construction-in-2026_9.jpg?1797121760",
-        "impact": 4
-      },
-      {
-        "title": "ARCH & BENCH: Adaptive Reuse of Mock-Up Walls / 2×2 Architecture",
-        "summary": "ARCH &amp; BENCH stands beside Jinsha Academy in Haicang, Xiamen. It occupies Site 5 of the waterfront initiative curated by Zhang Lufeng, Chai Peigen and Yao Minfeng for the 2026 Xiamen Urban Design Week. The project adapts full-scale mock-up walls left on site after the construction of Wang Shu's academy, turning the",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
-        "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/large_jpg/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Mon, 21 Dec 2026 05:00:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
         "impact": 4
       }
     ],
@@ -460,57 +460,57 @@
     ],
     "ai": [
       {
-        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-        "summary": "arXiv:2612.31967v1 Announce Type: new Abstract: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI researc",
+        "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+        "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.31967",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.35728",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-        "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality ",
+        "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+        "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slo",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.31455",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.35756",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-        "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Lan",
+        "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+        "summary": "arXiv:2612.35807v1 Announce Type: new Abstract: How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned like",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.31537",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.35807",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-        "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone models but also the harnesses that modulate their interaction with the env",
+        "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+        "summary": "arXiv:2612.35887v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for recursive self-improvement, in which they generate and implement research ideas intended to advance their own capabilities. With finite compute, researchers must decide which ideas to pursue before their outcomes are ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.31562",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.35887",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-        "summary": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared intern",
+        "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+        "summary": "arXiv:2612.35957v1 Announce Type: new Abstract: Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made a",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.31632",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.35957",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
