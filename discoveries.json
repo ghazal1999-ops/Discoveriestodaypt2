@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "last_updated": "2026-12-26 02:44 UTC",
+  "date": "2026-12-27",
+  "last_updated": "2026-12-27 02:12 UTC",
   "categories": {
     "science": [
       {
@@ -83,6 +83,17 @@
         "impact": 3
       },
       {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Sat, 26 Dec 2026 21:30:32 +0000",
+        "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+        "impact": 3
+      },
+      {
         "title": "Tesla delivers its first Cybercab to a private customer",
         "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
         "category": "Tech",
@@ -102,17 +113,6 @@
         "published_at": "Wed, 23 Dec 2026 14:24:32 +0000",
         "source_url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
         "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
-        "impact": 3
-      },
-      {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-24T13:00:00-05:00",
-        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "impact": 3
       }
     ],
@@ -289,17 +289,6 @@
     ],
     "astronomy": [
       {
-        "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
-        "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
-        "category": "Astronomy",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 21 Dec 2026 15:00:00 +0000",
-        "source_url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/KmFfSFrewjYGNq4zMUZSSA-1920-80.png",
-        "impact": 4
-      },
-      {
         "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
         "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced C",
         "category": "Astronomy",
@@ -322,17 +311,6 @@
         "impact": 4
       },
       {
-        "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
-        "summary": "Observations show that quenched galaxies 12.5 billion years ago were found in galaxy groups. This suggests that early interactions between galaxies caused the quenching. Interactions could've triggered an early burst of star formation that used up a quenched galaxy's gas. New research shows a strong correlation between",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Fri, 18 Dec 2026 17:28:26 +0000",
-        "source_url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
-        "image_url": "https://www.universetoday.com/article_images/20261208-subaru-fig-full_20261218_162549.jpg",
-        "impact": 4
-      },
-      {
         "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
         "summary": "The James Webb Space Telescope launched five years ago on Christmas Day 2021; since then, it has given scientists some incredible gifts, some of which were complete surprises.",
         "category": "Astronomy",
@@ -342,9 +320,42 @@
         "source_url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
         "image_url": "https://cdn.mos.cms.futurecdn.net/vePWzYKPTYjJVBHfSKAFV6-1920-80.png",
         "impact": 4
+      },
+      {
+        "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
+        "summary": "Astronomers using the W. M. Keck Observatory have discovered a Dark Matter-dominated galaxy at the end of a trail of galaxies previously found to be deficient in Dark Matter. The finding offers new clues into how these unusual galaxies may have formed.",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Thu, 24 Dec 2026 01:28:18 +0000",
+        "source_url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+        "image_url": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
+        "impact": 3
+      },
+      {
+        "title": "Could Life Have Ever Existed on Venus?",
+        "summary": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't look at all like a habi",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Wed, 23 Dec 2026 22:22:50 +0000",
+        "source_url": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+        "image_url": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
+        "impact": 3
       }
     ],
     "architecture": [
+      {
+        "title": "Reuse, Systems, and Everyday Needs: What Architecture Awards Reward Today",
+        "summary": "Architectural awards have traditionally given considerable attention to a building's spatial organisation, material expression and formal qualities. Recent award-winning projects also bring attention to the social, environmental and institutional conditions that architecture can influence. A relocatable bamboo dwelling",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sat, 26 Dec 2026 07:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
+        "image_url": "https://images.adsttc.com/media/images/6b00/3c27/c23f/1f6a/4351/6c2b/large_jpg/beyond-the-building-what-defines-architectural-excellence-today_13.jpg?1795177537",
+        "impact": 4
+      },
       {
         "title": "Snam Headquarters / Piuarch",
         "summary": "The new headquarters of Snam, one of the world's leading energy infrastructure companies, was designed to reflect the company's commitment to sustainability and technological innovation. Located in the Symbiosis district, a major urban regeneration project in the south of Milan, the building is part of a broader redeve",
@@ -365,17 +376,6 @@
         "published_at": "Fri, 25 Dec 2026 03:00:00 +0000",
         "source_url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
         "image_url": "https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/large_jpg/1_Facade_Ukara_Studio.jpg?1797858606",
-        "impact": 4
-      },
-      {
-        "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
-        "summary": "Architecture is increasingly shaped by the ways buildings negotiate their relationship with the public realm, whether through the transformation of existing urban infrastructure, the creation of new civic destinations, or the integration of social programs into large-scale developments. This week's selection looks at h",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Thu, 24 Dec 2026 06:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review",
-        "image_url": "https://images.adsttc.com/media/images/6b2b/cd44/70ad/ec54/dd7e/fabb/large_jpg/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review_7.jpg?1798032752",
         "impact": 4
       },
       {
@@ -460,28 +460,6 @@
     ],
     "ai": [
       {
-        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-        "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, whi",
-        "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.39780",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
-      },
-      {
-        "title": "Improving Attacks on Agents with Adversarial Decision Support",
-        "summary": "arXiv:2612.40277v1 Announce Type: new Abstract: LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team att",
-        "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.40277",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "impact": 5
-      },
-      {
         "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
         "category": "AI",
@@ -493,25 +471,47 @@
         "impact": 4
       },
       {
-        "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-        "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agen",
+        "title": "A Sonnet for Another Machine",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.39837",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
         "impact": 4
       },
       {
-        "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-        "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billab",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
         "category": "AI",
-        "source": "arxiv.org",
-        "journal": "arxiv.org",
-        "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.39856",
-        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "impact": 4
+      },
+      {
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "category": "AI",
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
+        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+        "impact": 4
+      },
+      {
+        "title": "From better models to faster inference with Etched",
+        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "category": "AI",
+        "source": "openai.com",
+        "journal": "openai.com",
+        "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "source_url": "https://openai.com/index/faster-inference-with-etched",
+        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
         "impact": 4
       }
     ]
