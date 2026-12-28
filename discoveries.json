@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "last_updated": "2026-12-27 02:12 UTC",
+  "date": "2026-12-28",
+  "last_updated": "2026-12-28 02:38 UTC",
   "categories": {
     "science": [
       {
@@ -83,6 +83,17 @@
         "impact": 3
       },
       {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Sun, 27 Dec 2026 22:15:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+        "impact": 3
+      },
+      {
         "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
         "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
         "category": "Tech",
@@ -94,25 +105,14 @@
         "impact": 3
       },
       {
-        "title": "Tesla delivers its first Cybercab to a private customer",
-        "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+        "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
         "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Wed, 23 Dec 2026 19:27:01 +0000",
-        "source_url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
-        "impact": 3
-      },
-      {
-        "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-        "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Wed, 23 Dec 2026 14:24:32 +0000",
-        "source_url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
+        "source": "theverge.com",
+        "journal": "theverge.com",
+        "published_at": "2026-12-27T09:00:00-05:00",
+        "source_url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
         "impact": 3
       }
     ],
@@ -232,28 +232,6 @@
     ],
     "space": [
       {
-        "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-        "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Wed, 23 Dec 2026 17:00:09 +0000",
-        "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg",
-        "impact": 4
-      },
-      {
-        "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-        "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Tue, 22 Dec 2026 22:28:49 +0000",
-        "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-        "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-        "impact": 4
-      },
-      {
         "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
         "summary": "SpaceX achieved a historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how it happened.",
         "category": "Space",
@@ -265,29 +243,62 @@
         "impact": 4
       },
       {
-        "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-        "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+        "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+        "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
         "category": "Space",
         "source": "space.com",
         "journal": "space.com",
-        "published_at": "Mon, 21 Dec 2026 19:59:48 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
+        "published_at": "Sun, 27 Dec 2026 16:30:24 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-        "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [",
+        "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+        "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
         "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Wed, 23 Dec 2026 16:02:41 +0000",
-        "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Sat, 26 Dec 2026 16:26:51 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/C36MAkwqhNsAw5PDxDzKV9-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+        "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Sat, 26 Dec 2026 11:00:00 +0000",
+        "source_url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
+        "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 25 Dec 2026 16:02:17 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/hbqVz2qDQbbcGPXn7vcUkg-1920-80.jpg",
         "impact": 4
       }
     ],
     "astronomy": [
+      {
+        "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+        "summary": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 Pegasi b, was discove",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Sun, 27 Dec 2026 22:49:33 +0000",
+        "source_url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+        "image_url": "https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png",
+        "impact": 4
+      },
       {
         "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
         "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced C",
@@ -331,17 +342,6 @@
         "source_url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
         "image_url": "https://www.universetoday.com/article_images/LEDA4014647-2048x1098_20261224_012624.jpeg",
         "impact": 3
-      },
-      {
-        "title": "Could Life Have Ever Existed on Venus?",
-        "summary": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't look at all like a habi",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Wed, 23 Dec 2026 22:22:50 +0000",
-        "source_url": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
-        "image_url": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
-        "impact": 3
       }
     ],
     "architecture": [
@@ -354,28 +354,6 @@
         "published_at": "Sat, 26 Dec 2026 07:30:00 +0000",
         "source_url": "https://www.archdaily.com/1189003/reuse-systems-and-everyday-needs-what-architecture-awards-reward-today",
         "image_url": "https://images.adsttc.com/media/images/6b00/3c27/c23f/1f6a/4351/6c2b/large_jpg/beyond-the-building-what-defines-architectural-excellence-today_13.jpg?1795177537",
-        "impact": 4
-      },
-      {
-        "title": "Snam Headquarters / Piuarch",
-        "summary": "The new headquarters of Snam, one of the world's leading energy infrastructure companies, was designed to reflect the company's commitment to sustainability and technological innovation. Located in the Symbiosis district, a major urban regeneration project in the south of Milan, the building is part of a broader redeve",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Fri, 25 Dec 2026 06:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190700/snam-headquarters-piuarch",
-        "image_url": "https://images.adsttc.com/media/images/6b2a/6bde/3184/a500/0113/9de8/large_jpg/Piuarch_Snam_Headquarters_ph._Andrea_Martiradonna_03.jpg?1797942265",
-        "impact": 4
-      },
-      {
-        "title": "Omahdesa House / Hikmatyar Aziz Architects",
-        "summary": "Omahdesa is a contemporary house that reinterprets local architectural wisdom through material exploration, craftsmanship, and climate-responsive design. Located in a village in Yogyakarta known for its traditional brickmaking industry, the project embraces locally sourced materials and traditional building techniques ",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Fri, 25 Dec 2026 03:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
-        "image_url": "https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/large_jpg/1_Facade_Ukara_Studio.jpg?1797858606",
         "impact": 4
       },
       {
@@ -398,6 +376,28 @@
         "published_at": "Wed, 16 Dec 2026 08:00:00 +0000",
         "source_url": "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
         "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
+        "impact": 4
+      },
+      {
+        "title": "HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics",
+        "summary": "Chinese architecture studio HCCH has designed a pavilion in suburban Chongqing, China, topped by foam tiles designed to look like floating rocks. The post HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics appeared first on Dezeen.",
+        "category": "Architecture",
+        "source": "dezeen.com",
+        "journal": "dezeen.com",
+        "published_at": "Wed, 16 Dec 2026 06:00:00 +0000",
+        "source_url": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing/",
+        "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
+        "impact": 4
+      },
+      {
+        "title": "Aleph House / Estudio Galera",
+        "summary": "Aleph House is situated on a plot of land at the entrance to the golf course in Cariló. This lot is the first in a block bordering the course. The irregularly shaped plot is surrounded by three streets facing a parking area that transforms the wooded area into an urban environment during the summer. In contrast, the mi",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Sun, 27 Dec 2026 16:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+        "image_url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5a/large_jpg/Diego_Medina_-_07.jpg?1798059449",
         "impact": 4
       }
     ],
