@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "last_updated": "2026-12-29 04:33 UTC",
+  "date": "2026-12-30",
+  "last_updated": "2026-12-30 03:14 UTC",
   "categories": {
     "science": [
       {
@@ -61,14 +61,47 @@
     ],
     "tech": [
       {
-        "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-        "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+        "title": "How will we know when we’ve found life beyond Earth?",
+        "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, a",
         "category": "Tech",
-        "source": "arstechnica.com",
-        "journal": "arstechnica.com",
-        "published_at": "Wed, 23 Dec 2026 17:22:03 +0000",
-        "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+        "source": "technologyreview.com",
+        "journal": "technologyreview.com",
+        "published_at": "Tue, 29 Dec 2026 10:00:00 +0000",
+        "source_url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+        "image_url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/eso2015f.jpg?resize=1200,600",
+        "impact": 4
+      },
+      {
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Tue, 29 Dec 2026 20:15:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+        "impact": 3
+      },
+      {
+        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Tue, 29 Dec 2026 19:44:30 +0000",
+        "source_url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Future-Ventures-team-e1798573854875.jpg?w=826",
+        "impact": 3
+      },
+      {
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "category": "Tech",
+        "source": "techcrunch.com",
+        "journal": "techcrunch.com",
+        "published_at": "Tue, 29 Dec 2026 16:05:00 +0000",
+        "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
         "impact": 3
       },
       {
@@ -80,39 +113,6 @@
         "published_at": "Mon, 28 Dec 2026 21:24:37 +0000",
         "source_url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
         "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-        "impact": 3
-      },
-      {
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sun, 27 Dec 2026 22:15:00 +0000",
-        "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-        "impact": 3
-      },
-      {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Sat, 26 Dec 2026 21:30:32 +0000",
-        "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
-        "impact": 3
-      },
-      {
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"",
-        "category": "Tech",
-        "source": "theverge.com",
-        "journal": "theverge.com",
-        "published_at": "2026-12-28T10:13:10-05:00",
-        "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "impact": 3
       }
     ],
@@ -129,25 +129,14 @@
         "impact": 5
       },
       {
-        "title": "Scientists develop nanoparticle treatment to activate immune attack on cancer",
-        "summary": "Researchers from the National University of Singapore have developed a novel approach to overcome cancer's immune defenses while attacking tumors directly. The breakthrough could enhance cancer immunotherapy, an emerging treatment that harnesses the body's immune system to fight cancer. By overcoming the mechanisms tha",
+        "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
+        "summary": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part of clinical workflows. There are a few reasons for this, incl",
         "category": "Medicine",
         "source": "medicalxpress.com",
         "journal": "medicalxpress.com",
-        "published_at": "Mon, 28 Dec 2026 11:20:06 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-scientists-nanoparticle-treatment-immune-cancer.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-develop-nan-2.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Q&A: The challenge of developing oral cancer vaccines",
-        "summary": "Cancer immunotherapy involves activating the patient's own immune system to help it attack cancer cells. It has been attracting attention in recent years as the fourth method of treating cancer, after surgery, radiation therapy and chemotherapy (anticancer drugs). Professor Shirakawa Toshiro of the Graduate School of S",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Thu, 24 Dec 2026 12:00:04 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/taking-on-the-challeng-1.jpg",
+        "published_at": "Tue, 29 Dec 2026 07:20:06 EST",
+        "source_url": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
+        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2024/cardiovascular-disease.jpg",
         "impact": 4
       },
       {
@@ -170,6 +159,17 @@
         "published_at": "Sun, 20 Dec 2026 08:24:00 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/woman-with-glass-of-fresh-beetroot-juice.webp",
+        "impact": 4
+      },
+      {
+        "title": "AI can predict your risk of death from just one photo of your face",
+        "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibi",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Sat, 19 Dec 2026 09:42:02 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/ai-facial-recognition-system-face-scan-analysis.webp",
         "impact": 4
       }
     ],
@@ -232,6 +232,17 @@
     ],
     "space": [
       {
+        "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+        "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
+        "category": "Space",
+        "source": "science.nasa.gov",
+        "journal": "science.nasa.gov",
+        "published_at": "Tue, 29 Dec 2026 05:05:00 +0000",
+        "source_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1024&h=740&fit=clip",
+        "impact": 4
+      },
+      {
         "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
         "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
         "category": "Space",
@@ -240,6 +251,28 @@
         "published_at": "Mon, 28 Dec 2026 05:05:00 +0000",
         "source_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
         "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1024&h=946&fit=clip",
+        "impact": 4
+      },
+      {
+        "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+        "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 29 Dec 2026 14:47:07 +0000",
+        "source_url": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
+        "impact": 4
+      },
+      {
+        "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+        "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 29 Dec 2026 13:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/pcyXAuvMqimhzD5t4bbwRa-1920-80.jpg",
         "impact": 4
       },
       {
@@ -252,42 +285,20 @@
         "source_url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
         "image_url": "https://cdn.mos.cms.futurecdn.net/MRc36MGxSMhPzwzEwB23eH-1920-80.jpg",
         "impact": 4
-      },
-      {
-        "title": "NASA's Artemis III SLS 'short stack' rocket arrives at launch pad for fueling test",
-        "summary": "NASA rolled out its Artemis III Space Launch System (SLS) rocket to the launch pad on Monday, Dec. 28, 2026 ahead of a fueling test.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Mon, 28 Dec 2026 11:00:00 +0000",
-        "source_url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/w4SZoj77ebMcpgNUU9epxe-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-        "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sun, 27 Dec 2026 16:30:24 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
-        "impact": 4
-      },
-      {
-        "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-        "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
-        "category": "Space",
-        "source": "space.com",
-        "journal": "space.com",
-        "published_at": "Sat, 26 Dec 2026 16:26:51 +0000",
-        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
-        "image_url": "https://cdn.mos.cms.futurecdn.net/C36MAkwqhNsAw5PDxDzKV9-1920-80.jpg",
-        "impact": 4
       }
     ],
     "astronomy": [
+      {
+        "title": "JWST Spies More of the Earliest Stars in the Universe",
+        "summary": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old. It seems to have a huge number of stars that ver",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Tue, 29 Dec 2026 20:38:59 +0000",
+        "source_url": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+        "image_url": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+        "impact": 4
+      },
       {
         "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
         "summary": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars pok",
@@ -311,82 +322,49 @@
         "impact": 4
       },
       {
-        "title": "How White Dwarf Magnetism Could Power Alien Habitability",
-        "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet orbiting within a star’s habitable zone, that region where temperatures are just right for liquid water to exist, was sufficient for life to emerge. However, recent decades",
+        "title": "The top 10 astronomical discoveries of 2026",
+        "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
         "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Tue, 29 Dec 2026 02:55:43 +0000",
-        "source_url": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
-        "image_url": "https://www.universetoday.com/article_images/TinyWD-A-stars.jpg_750_20261229_025134.jpg",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Tue, 29 Dec 2026 11:00:00 +0000",
+        "source_url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg",
         "impact": 4
       },
       {
-        "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
-        "summary": "Our solar system features a somewhat uniform architecture of smaller, rocky (terrestrial) planets orbiting close to our Sun and larger, gas giant planets orbiting farther out. However, this architecture was almost instantly challenged when the first confirmed exoplanet orbiting a Sun-like star, 51 Pegasi b, was discove",
+        "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
+        "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Sun, 27 Dec 2026 22:49:33 +0000",
-        "source_url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
-        "image_url": "https://www.universetoday.com/article_images/protoplanetary-system-pds-70.png_750_20261227_224528.png",
-        "impact": 4
-      },
-      {
-        "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-        "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced C",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Wed, 23 Dec 2026 15:11:54 +0000",
-        "source_url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-        "image_url": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
+        "published_at": "Tue, 29 Dec 2026 04:28:29 +0000",
+        "source_url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+        "image_url": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
         "impact": 4
       }
     ],
     "architecture": [
       {
-        "title": "[Luke Him Sau Educational Foundation] Call for Entries: Green Journey — The 2nd Subtropical Sustainable Design Competition",
-        "summary": "The 2nd Subtropical Sustainable Design Competition (SSDC), themed \"Green Journey,\" is officially open for entries. Jointly organized by the School of Architecture at South China University of Technology (SCUT) and the State Key Laboratory of Subtropical Building and Urban Science, and funded by the Luke Him Sau Educati",
+        "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
+        "summary": "Danish architecture practice Schmidt Hammer Lassen, together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner Sobek, has won first prize in the competition to redevelop the former Horten department store site at Hanseatenhof in Bremen, Germany. The winning proposal, Stadt",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Mon, 28 Dec 2026 09:25:00 +0000",
-        "source_url": "https://www.archdaily.com/1190996/luke-him-sau-educational-foundation-call-for-entries-green-journey-the-2nd-subtropical-sustainable-design-competition",
-        "image_url": "https://images.adsttc.com/media/images/6b32/7263/3184/a500/0113/b38c/large_jpg/SSDC_2nd-Poster.jpg?1798468212",
+        "published_at": "Tue, 29 Dec 2026 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen",
+        "image_url": "https://images.adsttc.com/media/images/6b33/6c3a/70ad/ec54/dd7f/079d/large_jpg/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen_4.jpg?1798532232",
         "impact": 5
       },
       {
-        "title": "Shizen: Spaces Shaped by Nature in Japan",
-        "summary": "A powerful exploration of the relationship between nature and contemporary Japanese architecture, through the lens of remarkable buildings by Tadao Ando, Sou Fujimoto, Kengo Kuma, nendo, and other architectsFrom architecture to interiors, nature – or shizen – timelessly underpins, informs, and imbues the essence of spa",
+        "title": "Soil & Sea / Spaces by Manah",
+        "summary": "Nestled within a lush, tree-lined parcel of land, the Soil &amp; Sea offers an alternative to the everyday urban setting of The Learning Community at Quest. The site is located 160 m from the shoreline on a 4330 sq.m. plot in Chennai. Originally a farm, the landscape revealed a small, sparsely treed patch where the bui",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Mon, 28 Dec 2026 09:20:00 +0000",
-        "source_url": "https://www.archdaily.com/1190964/shizen-spaces-shaped-by-nature-in-japan",
-        "image_url": "https://images.adsttc.com/media/images/6b32/66a4/3184/a500/0113/b189/large_jpg/shizen-en-9366-3d-overview-3000.jpg?1798465213",
-        "impact": 4
-      },
-      {
-        "title": "Bhairav House / Studio Blank Canvas",
-        "summary": "Architecture and music share one fundamental quality — rhythm. Designed for a family of five on a corner plot in Gandhinagar, Bhairav is an urban oasis that blurs the boundary between inside and outside. Flanked by roads to the south and west in a hot, dry climate, the residence carefully balances transparency with pri",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Mon, 28 Dec 2026 02:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190573/bhairav-house-studio-blank-canvas",
-        "image_url": "https://images.adsttc.com/media/images/6b25/42e2/3184/a500/0113/93b5/large_jpg/1.jpg?1797604162",
-        "impact": 4
-      },
-      {
-        "title": "Yohaku House / Container Design",
-        "summary": "In a dense urban neighborhood of Kobe, Japan, this house was conceived as an attempt to create a sense of openness between architecture and the city.",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Sun, 27 Dec 2026 21:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190708/yohaku-house-container-design",
-        "image_url": "https://images.adsttc.com/media/images/6b2a/7aaf/3184/a500/0113/9f73/large_jpg/014_EijiTomita.jpg?1797946138",
+        "published_at": "Tue, 29 Dec 2026 02:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190799/soil-and-sea-spaces-by-manah",
+        "image_url": "https://images.adsttc.com/media/images/6b2b/d431/3184/a500/0113/a64e/large_jpg/006.jpg?1798034523",
         "impact": 4
       },
       {
@@ -398,6 +376,28 @@
         "published_at": "Mon, 21 Dec 2026 05:00:00 +0000",
         "source_url": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
         "image_url": "https://picsum.photos/seed/architecturefallback/1200/800",
+        "impact": 4
+      },
+      {
+        "title": "Inspire / Agence d’Architecture Bechu & Associés",
+        "summary": "At the entrance to La Défense, INSPIRE replaces a concrete-and-steel tower with a timber-frame office building, opening a new low-carbon path for the business district.",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 29 Dec 2026 06:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+        "image_url": "https://images.adsttc.com/media/images/6b21/1b56/6815/5500/01df/f35a/large_jpg/_Nicolas_Grosmond_-_INSPIRE_-_SEPT2026--13.jpg?1797331832",
+        "impact": 4
+      },
+      {
+        "title": "2027 Color Palettes for Architecture Point to Earthy Greens and Muted Pinks",
+        "summary": "Alongside the Pantone Color Institute's annual announcement, major paint companies have shared their views on the color trends for 2027. These predictions serve both as a statement of intent for the coming year and as an invitation to reflect on the role of color in architecture, its communicative power, and its effect",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Tue, 29 Dec 2026 05:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1191046/2027-color-trends-for-architecture-point-to-earthy-greens-and-muted-pinks",
+        "image_url": "https://images.adsttc.com/media/images/6b33/2ca8/70ad/ec54/dd7f/0758/large_jpg/2027-color-trends_6.jpg?1798515891",
         "impact": 4
       }
     ],
@@ -460,6 +460,17 @@
     ],
     "ai": [
       {
+        "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+        "summary": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, w",
+        "category": "AI",
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.41797",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "impact": 5
+      },
+      {
         "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
         "category": "AI",
@@ -471,47 +482,36 @@
         "impact": 4
       },
       {
-        "title": "A Sonnet for Another Machine",
-        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+        "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- an",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.41563",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 4
       },
       {
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+        "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable ",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.41603",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 4
       },
       {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+        "summary": "arXiv:2612.41656v1 Announce Type: new Abstract: An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractabl",
         "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 18 Dec 2026 11:30:00 GMT",
-        "source_url": "https://openai.com/index/human-oversight-of-ai-research",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-        "impact": 4
-      },
-      {
-        "title": "From better models to faster inference with Etched",
-        "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-        "category": "AI",
-        "source": "openai.com",
-        "journal": "openai.com",
-        "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
-        "source_url": "https://openai.com/index/faster-inference-with-etched",
-        "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+        "source": "arxiv.org",
+        "journal": "arxiv.org",
+        "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.41656",
+        "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 4
       }
     ]
