@@ -1,8 +1,19 @@
 {
-  "date": "2026-12-31",
-  "last_updated": "2026-12-31 03:22 UTC",
+  "date": "2027-01-01",
+  "last_updated": "2027-01-01 03:29 UTC",
   "categories": {
     "science": [
+      {
+        "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+        "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 30 Dec 2026 23:05:50 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+        "impact": 5
+      },
       {
         "title": "Scientists discover a better way to make materials glow in the dark",
         "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
@@ -26,6 +37,17 @@
         "impact": 5
       },
       {
+        "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+        "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Thu, 31 Dec 2026 05:27:35 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+        "impact": 5
+      },
+      {
         "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
         "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
         "category": "Science",
@@ -34,28 +56,6 @@
         "published_at": "Wed, 23 Dec 2026 12:27:40 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
-        "impact": 5
-      },
-      {
-        "title": "This bacteria-powered computer gets more powerful as it grows",
-        "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and mole",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Mon, 21 Dec 2026 22:47:23 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp",
-        "impact": 5
-      },
-      {
-        "title": "Squid Are Hiding a Far More Sophisticated Venom Arsenal Than Scientists Realized",
-        "summary": "New research reveals that squid and cuttlefish possess a far more sophisticated venom system than scientists previously realized. Scientists have discovered an unexpectedly diverse family of venom proteins in squid and cuttlefish, tracing their evolutionary origins to a single ancestral gene. The discovery exposes a la",
-        "category": "Science",
-        "source": "scitechdaily.com",
-        "journal": "scitechdaily.com",
-        "published_at": "Wed, 30 Dec 2026 18:41:51 +0000",
-        "source_url": "https://scitechdaily.com/squid-are-hiding-a-far-more-sophisticated-venom-arsenal-than-scientists-realized/",
-        "image_url": "https://scitechdaily.com/images/Hummingbird-Bobtail-Squids-Venom-Gland-777x437.jpg",
         "impact": 5
       }
     ],
@@ -140,6 +140,17 @@
         "impact": 4
       },
       {
+        "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+        "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+        "category": "Medicine",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Wed, 30 Dec 2026 23:05:50 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/biological-aging-eye-clock.webp",
+        "impact": 4
+      },
+      {
         "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
         "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
         "category": "Medicine",
@@ -159,17 +170,6 @@
         "published_at": "Sat, 19 Dec 2026 09:42:02 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/ai-facial-recognition-system-face-scan-analysis.webp",
-        "impact": 4
-      },
-      {
-        "title": "Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis",
-        "summary": "The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.",
-        "category": "Medicine",
-        "source": "medicalxpress.com",
-        "journal": "medicalxpress.com",
-        "published_at": "Wed, 30 Dec 2026 12:20:01 EST",
-        "source_url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
-        "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/dialysis-equipment.jpg",
         "impact": 4
       }
     ],
@@ -265,6 +265,17 @@
         "impact": 4
       },
       {
+        "title": "Artemis III SLS Short Stack Rolls Out",
+        "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket booster",
+        "category": "Space",
+        "source": "nasa.gov",
+        "journal": "nasa.gov",
+        "published_at": "Thu, 31 Dec 2026 15:38:20 +0000",
+        "source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
+        "impact": 4
+      },
+      {
         "title": "Snowy Chicago",
         "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station a",
         "category": "Space",
@@ -273,17 +284,6 @@
         "published_at": "Wed, 30 Dec 2026 16:33:12 +0000",
         "source_url": "https://www.nasa.gov/image-article/snowy-chicago/",
         "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
-        "impact": 4
-      },
-      {
-        "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-        "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
-        "category": "Space",
-        "source": "science.nasa.gov",
-        "journal": "science.nasa.gov",
-        "published_at": "Tue, 29 Dec 2026 05:05:00 +0000",
-        "source_url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1024&h=740&fit=clip",
         "impact": 4
       }
     ],
@@ -333,18 +333,29 @@
         "impact": 4
       },
       {
-        "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
-        "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the",
+        "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+        "summary": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in bot",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Tue, 29 Dec 2026 04:28:29 +0000",
-        "source_url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
-        "image_url": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
+        "published_at": "Thu, 31 Dec 2026 12:35:38 +0000",
+        "source_url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+        "image_url": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg",
         "impact": 4
       }
     ],
     "architecture": [
+      {
+        "title": "Moving Capitals Across Global Contexts: From Strategic Planning to Environmental Necessity",
+        "summary": "Across history, the relocation of capital cities has often been associated with moments of political rupture, regime change, or symbolic nation-building. From Brasília to Islamabad, new capitals were frequently conceived as instruments of centralized power, territorial control, or ideological projection. In recent deca",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Thu, 31 Dec 2026 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1038561/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity",
+        "image_url": "https://images.adsttc.com/media/images/6985/cabc/4aa7/3c01/80bd/a1af/large_jpg/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity_2.jpg?1770375876",
+        "impact": 4
+      },
       {
         "title": "Prism House / PS | Pascali Semerdjian Arquitetos",
         "summary": "The urban disorder felt when walking along Brigadeiro Faria Lima Avenue gradually dissipates upon entering the adjacent residential streets. It is within this transitional context that Prisma House is located. The main facade draws little attention from passersby, revealing only fragments of its multifaceted interior. ",
@@ -379,25 +390,14 @@
         "impact": 4
       },
       {
-        "title": "SARVASVA Building / SPASM Design Architects",
-        "summary": "Bombay is a tough city in which to build anything of real reckoning. The rapid and random development of the city continued from the late 1970s.",
+        "title": "Radically Collective: The Legacy of Cuba's Microbrigadas Housing Program",
+        "summary": "In the 1970s, Cuba faced a severe nationwide housing shortage due to population growth, rural-to-urban migration, and the degradation of existing housing stock. The government's answer was a system that pulled ordinary workers off their regular jobs and put them on building sites instead. This program, known as the Mic",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Wed, 30 Dec 2026 12:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1020515/sarvasva-building-spasm-design-architects",
-        "image_url": "https://images.adsttc.com/media/images/66cc/cb96/f999/c601/7cdd/a4c1/large_jpg/sarvasva-building-spasm-design-architects_1.jpg?1724697519",
-        "impact": 4
-      },
-      {
-        "title": "Sand-Tucked House / Anders Berensson Architects",
-        "summary": "Anders Berensson Architects has designed a house partly tucked into the sand to preserve the sea views from the buildings behind it.",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 30 Dec 2026 10:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects",
-        "image_url": "https://images.adsttc.com/media/images/6b21/1daa/6815/5500/01df/f399/large_jpg/ABA_Sand_Tucked_House_2_Exterior_From_the_main_building_350_dpi.jpg?1797332494",
+        "published_at": "Thu, 31 Dec 2026 07:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1183812/radically-collective-the-legacy-of-cubas-microbrigadas-housing-program",
+        "image_url": "https://images.adsttc.com/media/images/6a88/bc03/ac8b/af01/892c/e4a6/large_jpg/concrete-and-repetition-the-legacy-of-cubas-microbrigadas-in-havana_3.jpg?1787345964",
         "impact": 4
       }
     ],
@@ -460,57 +460,57 @@
     ],
     "ai": [
       {
-        "title": "Neural-to-Symbolic Web Content Extraction at Billion Scale",
-        "summary": "arXiv:2612.46084v1 Announce Type: new Abstract: Efficient web content extraction remains a fundamental challenge in web data mining. While large language models (LLMs) achieve remarkable extraction quality through their reasoning capabilities, applying them to billions of web pages via per-page inference is computation",
+        "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+        "summary": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies w",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 30 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.46084",
+        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.47277",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-        "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, att",
+        "title": "SQLAct: SQL as the Action Space for Web Agents",
+        "summary": "arXiv:2612.47759v1 Announce Type: new Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the inten",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 30 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.45484",
+        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.47759",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-        "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the",
+        "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+        "summary": "arXiv:2612.47830v1 Announce Type: new Abstract: Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known conseque",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 30 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.45556",
+        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.47830",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-        "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they l",
+        "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
+        "summary": "arXiv:2612.47877v1 Announce Type: new Abstract: Static domain knowledge provides large language model (LLM) agents with relatively stable facts about domain properties, relations, rules, and conditions for action. Existing knowledge augmentation approaches retrieve relevant information, but retrieval relevance alone do",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 30 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.45560",
+        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.47877",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-        "summary": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixtu",
+        "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+        "summary": "arXiv:2612.48039v1 Announce Type: new Abstract: The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs i",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Wed, 30 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.45601",
+        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.48039",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
