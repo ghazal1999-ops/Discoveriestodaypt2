@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "last_updated": "2027-01-01 03:29 UTC",
+  "date": "2027-01-02",
+  "last_updated": "2027-01-02 03:04 UTC",
   "categories": {
     "science": [
       {
@@ -37,6 +37,17 @@
         "impact": 5
       },
       {
+        "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+        "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+        "category": "Science",
+        "source": "sciencedaily.com",
+        "journal": "sciencedaily.com",
+        "published_at": "Fri, 01 Jan 2027 07:53:41 EST",
+        "source_url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+        "image_url": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+        "impact": 5
+      },
+      {
         "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
         "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
         "category": "Science",
@@ -45,17 +56,6 @@
         "published_at": "Thu, 31 Dec 2026 05:27:35 EST",
         "source_url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
         "image_url": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
-        "impact": 5
-      },
-      {
-        "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
-        "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
-        "category": "Science",
-        "source": "sciencedaily.com",
-        "journal": "sciencedaily.com",
-        "published_at": "Wed, 23 Dec 2026 12:27:40 EST",
-        "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-        "image_url": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp",
         "impact": 5
       }
     ],
@@ -94,6 +94,17 @@
         "impact": 4
       },
       {
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+        "category": "Tech",
+        "source": "arstechnica.com",
+        "journal": "arstechnica.com",
+        "published_at": "Fri, 01 Jan 2027 12:00:59 +0000",
+        "source_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+        "impact": 3
+      },
+      {
         "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
         "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
         "category": "Tech",
@@ -102,17 +113,6 @@
         "published_at": "Wed, 30 Dec 2026 13:00:27 +0000",
         "source_url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
         "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-        "impact": 3
-      },
-      {
-        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-        "category": "Tech",
-        "source": "techcrunch.com",
-        "journal": "techcrunch.com",
-        "published_at": "Tue, 29 Dec 2026 20:15:00 +0000",
-        "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
         "impact": 3
       }
     ],
@@ -232,6 +232,17 @@
     ],
     "space": [
       {
+        "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+        "summary": "From NASA's next Artemis mission and a new generation of lunar landers to Mars exploration and asteroid hunting, 2027 is shaping up to be another big year for spaceflight.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 01 Jan 2027 16:00:00 +0000",
+        "source_url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/Nu5bWDwZmhSzFr3qifWiqj-1920-80.jpg",
+        "impact": 5
+      },
+      {
         "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
         "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space",
         "category": "Space",
@@ -240,6 +251,17 @@
         "published_at": "Wed, 30 Dec 2026 19:21:39 +0000",
         "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
         "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg",
+        "impact": 4
+      },
+      {
+        "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+        "summary": "On January 1, 1801, a Sicilian astronomer named Giuseppe Piazzi discovered the dwarf planet Ceres orbiting the sun between Mars and Jupiter. Here's why it mattered.",
+        "category": "Space",
+        "source": "space.com",
+        "journal": "space.com",
+        "published_at": "Fri, 01 Jan 2027 16:33:36 +0000",
+        "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-january-1-2027",
+        "image_url": "https://cdn.mos.cms.futurecdn.net/3zuqyZVTd8tag8YFLqJxXS-1920-80.jpg",
         "impact": 4
       },
       {
@@ -262,28 +284,6 @@
         "published_at": "Wed, 30 Dec 2026 11:00:00 +0000",
         "source_url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
         "image_url": "https://cdn.mos.cms.futurecdn.net/uJDeX7VWjJjQFRq93rDqFd-1920-80.png",
-        "impact": 4
-      },
-      {
-        "title": "Artemis III SLS Short Stack Rolls Out",
-        "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket booster",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Thu, 31 Dec 2026 15:38:20 +0000",
-        "source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg",
-        "impact": 4
-      },
-      {
-        "title": "Snowy Chicago",
-        "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station a",
-        "category": "Space",
-        "source": "nasa.gov",
-        "journal": "nasa.gov",
-        "published_at": "Wed, 30 Dec 2026 16:33:12 +0000",
-        "source_url": "https://www.nasa.gov/image-article/snowy-chicago/",
-        "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
         "impact": 4
       }
     ],
@@ -311,17 +311,6 @@
         "impact": 4
       },
       {
-        "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
-        "summary": "The Hybrid Observatory for Earthlike Exoplanets (HOEE), a starshade that will work with ground-based telescopes to find Earth-like exoplanets, has been selected for NIAC 2026 Phase II development.",
-        "category": "Astronomy",
-        "source": "universetoday.com",
-        "journal": "universetoday.com",
-        "published_at": "Mon, 28 Dec 2026 23:28:33 +0000",
-        "source_url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
-        "image_url": "https://www.universetoday.com/article_images/niac-2026-phase2-mather_20261228_201626.jpg",
-        "impact": 4
-      },
-      {
         "title": "The top 10 astronomical discoveries of 2026",
         "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
         "category": "Astronomy",
@@ -333,14 +322,25 @@
         "impact": 4
       },
       {
-        "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
-        "summary": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in bot",
+        "title": "A Hot Active Star is Sucking the Gas Away from its Planet",
+        "summary": "Life can be tough for a newborn planet circling close to an active young star. Stellar winds can blow the planet's atmosphere into space, leaving behind a forlorn-looking surface. Radiation can bake the landscape, as well. Now, astronomers have spotted a young Neptune-sized planet that's having its atmosphere sucked aw",
         "category": "Astronomy",
         "source": "universetoday.com",
         "journal": "universetoday.com",
-        "published_at": "Thu, 31 Dec 2026 12:35:38 +0000",
-        "source_url": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
-        "image_url": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg",
+        "published_at": "Fri, 01 Jan 2027 21:17:52 +0000",
+        "source_url": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+        "image_url": "https://www.universetoday.com/article_images/heic2615a_20270101_211346.jpg",
+        "impact": 4
+      },
+      {
+        "title": "Why We Still Can’t Agree If We’ve Found Alien Life—And How to Fix It",
+        "summary": "It’s become a recurring theme in recent years: scientists find something that might indicate that there’s life on another planet. The media goes crazy, other scientists start arguing about the claims in public, then the press cycle moves on, the excitement fades away, and most people are unclear about whether we actual",
+        "category": "Astronomy",
+        "source": "universetoday.com",
+        "journal": "universetoday.com",
+        "published_at": "Fri, 01 Jan 2027 15:49:15 +0000",
+        "source_url": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+        "image_url": "https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg",
         "impact": 4
       }
     ],
@@ -354,17 +354,6 @@
         "published_at": "Thu, 31 Dec 2026 06:30:00 +0000",
         "source_url": "https://www.archdaily.com/1038561/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity",
         "image_url": "https://images.adsttc.com/media/images/6985/cabc/4aa7/3c01/80bd/a1af/large_jpg/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity_2.jpg?1770375876",
-        "impact": 4
-      },
-      {
-        "title": "Prism House / PS | Pascali Semerdjian Arquitetos",
-        "summary": "The urban disorder felt when walking along Brigadeiro Faria Lima Avenue gradually dissipates upon entering the adjacent residential streets. It is within this transitional context that Prisma House is located. The main facade draws little attention from passersby, revealing only fragments of its multifaceted interior. ",
-        "category": "Architecture",
-        "source": "archdaily.com",
-        "journal": "archdaily.com",
-        "published_at": "Wed, 30 Dec 2026 17:00:00 +0000",
-        "source_url": "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos",
-        "image_url": "https://images.adsttc.com/media/images/6b32/9b62/3184/a500/0113/b5d3/large_jpg/_DSF3202.jpg?1798478809",
         "impact": 4
       },
       {
@@ -390,14 +379,25 @@
         "impact": 4
       },
       {
-        "title": "Radically Collective: The Legacy of Cuba's Microbrigadas Housing Program",
-        "summary": "In the 1970s, Cuba faced a severe nationwide housing shortage due to population growth, rural-to-urban migration, and the degradation of existing housing stock. The government's answer was a system that pulled ordinary workers off their regular jobs and put them on building sites instead. This program, known as the Mic",
+        "title": "Lakeside Gallery Residence / Atelier Échelle",
+        "summary": "Atelier Échelle reinterprets the vernacular barn architecture of rural Québec for contemporary art collectors' residence. Sitting on the west banks of Lake Memphremagog, the Lakeside Gallery Residence is a contemporary reinterpretation of the traditional barn volume typical to rural Québec. The design repeats this prot",
         "category": "Architecture",
         "source": "archdaily.com",
         "journal": "archdaily.com",
-        "published_at": "Thu, 31 Dec 2026 07:30:00 +0000",
-        "source_url": "https://www.archdaily.com/1183812/radically-collective-the-legacy-of-cubas-microbrigadas-housing-program",
-        "image_url": "https://images.adsttc.com/media/images/6a88/bc03/ac8b/af01/892c/e4a6/large_jpg/concrete-and-repetition-the-legacy-of-cubas-microbrigadas-in-havana_3.jpg?1787345964",
+        "published_at": "Fri, 01 Jan 2027 10:00:00 +0000",
+        "source_url": "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
+        "image_url": "https://images.adsttc.com/media/images/67d3/28ce/5165/5001/7bc8/8ec5/large_jpg/lakeside-gallery-residence-atelier-echelle_1.jpg?1741891813",
+        "impact": 4
+      },
+      {
+        "title": "CCA's Exhibition Exploring Álvaro Siza's Approach to City-Making on View Until February 2027",
+        "summary": "The Canadian Centre for Architecture (CCA) is presenting \"The fortune of the city is that it has never been perfect,\" an exhibition dedicated to the urban work of Portuguese architect Álvaro Siza. Now extended until February 28, 2027, the exhibition remains on view in the institution's Main Galleries, exploring Siza's ",
+        "category": "Architecture",
+        "source": "archdaily.com",
+        "journal": "archdaily.com",
+        "published_at": "Fri, 01 Jan 2027 06:30:00 +0000",
+        "source_url": "https://www.archdaily.com/1182366/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making",
+        "image_url": "https://images.adsttc.com/media/images/6a75/9802/ab59/ca01/8994/3a5d/large_jpg/cca-presents-new-exhibition-exploring-alvaro-sizas-approach-to-city-making_9.jpg?1786091539",
         "impact": 4
       }
     ],
@@ -460,57 +460,57 @@
     ],
     "ai": [
       {
-        "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-        "summary": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies w",
+        "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+        "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.47277",
+        "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.49335",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "SQLAct: SQL as the Action Space for Web Agents",
-        "summary": "arXiv:2612.47759v1 Announce Type: new Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the inten",
+        "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+        "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, a",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.47759",
+        "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.49412",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
-        "summary": "arXiv:2612.47830v1 Announce Type: new Abstract: Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known conseque",
+        "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+        "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.47830",
+        "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.49496",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "From Static Knowledge to Adaptive Decisions: Knowledge-Augmented LLM Decision-Making in StarCraft II",
-        "summary": "arXiv:2612.47877v1 Announce Type: new Abstract: Static domain knowledge provides large language model (LLM) agents with relatively stable facts about domain properties, relations, rules, and conditions for action. Existing knowledge augmentation approaches retrieve relevant information, but retrieval relevance alone do",
+        "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+        "summary": "arXiv:2612.49864v1 Announce Type: new Abstract: Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read ",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.47877",
+        "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.49864",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       },
       {
-        "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
-        "summary": "arXiv:2612.48039v1 Announce Type: new Abstract: The emergence of large language models (LLMs) and AI agents has enabled investors to develop quantitative trading strategies through natural-language interaction, a practice referred to as Vibe Trading. An important challenge is that the uncertainties introduced by LLMs i",
+        "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+        "summary": "arXiv:2612.49909v1 Announce Type: new Abstract: Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved no",
         "category": "AI",
         "source": "arxiv.org",
         "journal": "arxiv.org",
-        "published_at": "Thu, 31 Dec 2026 00:00:00 -0500",
-        "source_url": "https://arxiv.org/abs/2612.48039",
+        "published_at": "Fri, 01 Jan 2027 00:00:00 -0500",
+        "source_url": "https://arxiv.org/abs/2612.49909",
         "image_url": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
         "impact": 5
       }
